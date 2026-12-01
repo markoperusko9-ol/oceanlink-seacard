@@ -152,6 +152,20 @@
   ]
  },
  {
+  "slug": "dsc-test-call-stations",
+  "name": "DSC test stations",
+  "guides": [
+   [
+    "/guides/systems/gmdss-equipment/",
+    "GMDSS equipment on ships"
+   ],
+   [
+    "/guides/certificates/gmdss-general-operators-certificate-goc/",
+    "GMDSS General Operator's Certificate (GOC)"
+   ]
+  ]
+ },
+ {
   "slug": "propeller-slip-calculator",
   "name": "Propeller slip",
   "guides": [

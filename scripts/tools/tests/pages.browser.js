@@ -5,7 +5,7 @@ const puppeteer = require('puppeteer-core');
 const ROOT = path.join(__dirname, '../../..');
 const C = require(path.join(ROOT, 'tools/assets/calc.js'));
 const SHOTS = process.argv[2];
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.xml': 'text/xml', '.jpg': 'image/jpeg' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.xml': 'text/xml', '.jpg': 'image/jpeg', '.json': 'application/json', '.gz': 'application/gzip' };
 const server = http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
   if (p === '/__app') { res.writeHead(200, { 'content-type': 'text/html' }); return res.end(HARNESS); }
@@ -54,7 +54,7 @@ const brg = (x, dp = 1) => { let r = parseFloat(C.norm360(x).toFixed(dp)); if (r
 
   // ---- hub ----
   await open('');
-  eq(await page.evaluate(() => document.querySelectorAll('a.tool').length), 20, 'tool cards on the hub');
+  eq(await page.evaluate(() => document.querySelectorAll('a.tool').length), 21, 'tool cards on the hub');
   const links = await page.evaluate(() => [...document.querySelectorAll('a.tool')].map(a => a.getAttribute('href')));
   for (const l of links) ok(fs.existsSync(path.join(ROOT, l, 'index.html')), 'hub link target missing ' + l);
   await done('');
@@ -83,7 +83,7 @@ const brg = (x, dp = 1) => { let r = parseFloat(C.norm360(x).toFixed(dp)); if (r
   ok((await spill()) === 0, 'tool fits the frame with nothing left to scroll (spills ' + (await spill()) + ' px)');
   ok(await page.evaluate(() => Math.abs(document.getElementById('oltools').getBoundingClientRect().top - 80) < 3), 'app scrolls back to the top of the tool');
   eq(await frame().evaluate(() => document.getElementById('r_main').textContent), '135°T', 'tool works inside the frame');
-  ok(await frame().evaluate(() => [...document.querySelectorAll('a[href^="/guides/"]')].every(a => a.target === '_blank')), 'guide links open outside the frame');
+  ok(await frame().evaluate(() => [...document.querySelectorAll('a[href^="/guides/"]')].every(a => a.target !== '_blank' && a.getAttribute('href').includes('?embed=1'))), 'guide links stay inside the app frame');
   ok(await frame().evaluate(() => { const b = document.querySelector('a.back'); const r = b.getBoundingClientRect(); return getComputedStyle(b).display !== 'none' && b.textContent === '‹ All tools' && r.height >= 44 && r.top < 60; }), 'a back link sits at the top of the tool, big enough to tap');
   await page.evaluate(() => window.scrollTo(0, 1200));
   await frame().evaluate(() => document.querySelector('a.back').click());
@@ -468,6 +468,35 @@ const brg = (x, dp = 1) => { let r = parseFloat(C.norm360(x).toFixed(dp)); if (r
   await set('heat', '47'); ok((await res()).includes('47.5 to 60.1 MJ/kg'), 'heating value limits quoted in MJ/kg are the ones applied'); await set('heat', '47.5'); ok(!(await res()).includes('Enter the heating value'), '47.5 MJ/kg is accepted');
   await set('heat', '60.1'); ok(!(await res()).includes('Enter the heating value'), '60.1 MJ/kg is accepted'); await set('heat', '60.2'); ok((await res()).includes('Enter the heating value'), '60.2 MJ/kg is refused');
   await done('lng-limits');
+
+  // DSC test stations. Ship reports are served from a fixed list here, so the result does not depend on what ships report.
+  await page.setRequestInterception(true);
+  let posted = null;
+  const api = r => {
+    const u = r.url();
+    if (!u.startsWith('https://oceanlinkai.com/api/')) return r.continue();
+    const h = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'Content-Type' };
+    if (r.method() === 'OPTIONS') return r.respond({ status: 200, headers: h });
+    if (u.includes('dsc_test_reports')) return r.respond({ status: 200, headers: h, contentType: 'text/plain', body: JSON.stringify([{ m: '002371000', b: '8', a: true, t: new Date(Date.now() - 3600e3).toISOString(), la: '36.5', lo: '22' }]) });
+    posted = JSON.parse(r.postData()); return r.respond({ status: 200, headers: h, contentType: 'application/json', body: '{"status":"success","response":{}}' });
+  };
+  page.on('request', api);
+  await open('dsc-test-call-stations');
+  for (const [id, v] of [['latd', '36'], ['latm', '30'], ['lond', '022'], ['lonm', '00'], ['date', '2026-11-27'], ['hh', '10'], ['mm', '00']]) await set(id, v);
+  await page.waitForSelector('#r_first', { timeout: 15000 });
+  eq(await txt('#r_first'), 'Olympia Radio NOC', 'nearest station with a band in reach is suggested');
+  ok((await txt('#r_firstsub')).startsWith('8 MHz, 8414.5 kHz · MMSI 002371000'), 'the band ships report answering is suggested first: ' + await txt('#r_firstsub'));
+  eq(await page.evaluate(() => document.querySelector('.chip[data-b="8"]').className), 'chip ans', 'a band answered lately is cyan');
+  eq(await page.evaluate(() => document.querySelector('.chip[data-b="16"]').className), 'chip out', '16 MHz over 70 nm by day is faded (skips over)');
+  await page.evaluate(() => document.querySelector('.chip[data-b="8"]').click());
+  ok((await txt('.bandinfo')).includes('1 answered, 0 no answer'), 'tapping a band shows its reports');
+  await page.evaluate(() => { document.querySelector('.rep').click(); document.querySelector('.rb[data-b="4"]').click(); document.querySelector('.ra[data-a="0"]').click(); document.querySelector('.send').click(); });
+  await page.waitForSelector('.thanks', { timeout: 10000 });
+  ok(posted && posted.mmsi === '002371000' && posted.band === '4' && posted.answered === false && posted.test_time === '2026-11-27T10:00:00.000Z' && posted.lat === 36.5 && posted.lon === 22, 'report sent as entered: ' + JSON.stringify(posted));
+  eq(await page.evaluate(() => document.querySelector('.chip[data-b="4"]').className.includes(' no')), true, 'the new report colours its band at once');
+  await set('latd', '95'); eq(await res(), 'Enter your position, or use the phone\'s GPS.', 'a latitude over 90 is refused');
+  await done('dsc-test-call-stations');
+  page.off('request', api); await page.setRequestInterception(false);
 
   await browser.close(); server.close();
   console.log(`\n${checks - fails} of ${checks} page checks passed`);

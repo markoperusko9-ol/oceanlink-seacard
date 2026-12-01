@@ -1,0 +1,19 @@
+{
+ "_about": "Facts from national maritime authorities that the ITU MARS list does not carry. Each entry names its source.",
+ "add": [
+  {"id": 900001, "n": "USCG Communications Command (NMN)", "c": "USA", "cn": "United States", "u": "2026-11-27",
+   "s": [["003669995", 36.7333, -76.0167, "Chesapeake, VA", {"4": "H24", "6": "H24", "8": "H24", "12": "H24", "16": "H24"}]],
+   "nt": ["Listed by the USCG Navigation Center as an HF DSC station (navcen.uscg.gov). Site position from the IMO GMDSS Master Plan, GMDSS.1/Circ.22."]}
+ ],
+ "notes": {
+  "003669990": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669991": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669993": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669995": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669997": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669998": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "003669899": "USCG: DSC test calls on 4207.5 kHz are acknowledged automatically (Navigation Center).",
+  "005030001": "AMSA: HF DSC test calls to 005030001 are an automated service and are acknowledged when received. No reply after 5 minutes: try another band or another station."
+ },
+ "noTestPatterns": ["not allowed to provide the acknowledgement", "only in case of search and rescue"]
+}

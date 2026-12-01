@@ -1,0 +1,2326 @@
+[
+{
+"mmsi": "002050480",
+"lat": 51.334,
+"lon": 3.2,
+"range": 155,
+"status": "Operational"
+},
+{
+"mmsi": "002191000",
+"lat": 55.657,
+"lon": 8.671333333333333,
+"range": 170,
+"status": "Operational"
+},
+{
+"mmsi": "002191000",
+"lat": 55.55783333333333,
+"lon": 8.083333333333334,
+"range": 153,
+"status": "Operational"
+},
+{
+"mmsi": "002191000",
+"lat": 57.733333333333334,
+"lon": 10.566666666666666,
+"range": 148,
+"status": "Operational"
+},
+{
+"mmsi": "002761000",
+"lat": 58.506166666666665,
+"lon": 21.923166666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002760100",
+"lat": 59.4,
+"lon": 24.666666666666668,
+"range": 150,
+"status": "Planned"
+},
+{
+"mmsi": "002760120",
+"lat": 58.25,
+"lon": 22.483333333333334,
+"range": 150,
+"status": "Planned"
+},
+{
+"mmsi": "002301000",
+"lat": 65.02616666666667,
+"lon": 24.586,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002301000",
+"lat": 63.10066666666667,
+"lon": 21.572666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002301000",
+"lat": 60.10783333333333,
+"lon": 19.943166666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002275300",
+"lat": 48.46666666666667,
+"lon": -5.05,
+"range": 140,
+"status": "Operational"
+},
+{
+"mmsi": "002275300",
+"lat": 48.4,
+"lon": -4.783333333333333,
+"range": 140,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 64.08333333333333,
+"lon": -21.85,
+"range": 216,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 66.08333333333333,
+"lon": -23.033333333333335,
+"range": 227,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 66.18333333333334,
+"lon": -18.95,
+"range": 216,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 65.15,
+"lon": -13.7,
+"range": 194,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 64.25,
+"lon": -15.216666666666667,
+"range": 194,
+"status": "Operational"
+},
+{
+"mmsi": "002510100",
+"lat": 63.43333333333333,
+"lon": -20.266666666666666,
+"range": 194,
+"status": "Operational"
+},
+{
+"mmsi": "002500100",
+"lat": 55.35,
+"lon": -7.333333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002500200",
+"lat": 51.916666666666664,
+"lon": -10.333333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002750100",
+"lat": 57.03333333333333,
+"lon": 24.083333333333332,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002750100",
+"lat": 57.21666666666667,
+"lon": 21.433333333333334,
+"range": 120,
+"status": "Operational"
+},
+{
+"mmsi": "002750100",
+"lat": 56.833333333333336,
+"lon": 21.05,
+"range": 120,
+"status": "Operational"
+},
+{
+"mmsi": "002770330",
+"lat": 56.016666666666666,
+"lon": 21.083333333333332,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "002442000",
+"lat": null,
+"lon": null,
+"range": 240,
+"status": "Operational"
+},
+{
+"mmsi": "002442000",
+"lat": 53.33466666666667,
+"lon": 6.855499999999999,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002442000",
+"lat": 53.35433333333334,
+"lon": 5.2085,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002442000",
+"lat": 52.28916666666667,
+"lon": 4.469833333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002570100",
+"lat": 59.43516666666666,
+"lon": 10.589166666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570300",
+"lat": 58.65,
+"lon": 5.6,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570300",
+"lat": 58.07016666666667,
+"lon": 6.74,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570300",
+"lat": 60.70516666666667,
+"lon": 4.873666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570500",
+"lat": 61.583333333333336,
+"lon": 5.0,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570500",
+"lat": 63.6765,
+"lon": 9.5875,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 67.26666666666667,
+"lon": 14.383333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 66.01666666666667,
+"lon": 12.616666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 69.3,
+"lon": 16.066666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 70.95,
+"lon": -8.666833333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 74.51666666666667,
+"lon": 19.016666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570700",
+"lat": 78.03333333333333,
+"lon": 13.666666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570800",
+"lat": 70.36666666666666,
+"lon": 31.1,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570800",
+"lat": 69.65,
+"lon": 18.95,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570800",
+"lat": 70.66466666666668,
+"lon": 23.6785,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002570800",
+"lat": 70.86666666666666,
+"lon": 29.066666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002610210",
+"lat": 54.47366666666667,
+"lon": 16.505333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002734417",
+"lat": 54.75,
+"lon": 20.583333333333332,
+"range": 125,
+"status": "Operational"
+},
+{
+"mmsi": "002733700",
+"lat": 59.88333333333333,
+"lon": 30.216666666666665,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002653000",
+"lat": 64.46666666666667,
+"lon": 21.6,
+"range": 210,
+"status": "Operational"
+},
+{
+"mmsi": "002653000",
+"lat": 62.7,
+"lon": 18.116666666666667,
+"range": 210,
+"status": "Operational"
+},
+{
+"mmsi": "002653000",
+"lat": 57.68333333333333,
+"lon": 18.583333333333332,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002653000",
+"lat": 55.46666666666667,
+"lon": 14.3,
+"range": 210,
+"status": "Operational"
+},
+{
+"mmsi": "002653000",
+"lat": 57.1,
+"lon": 12.383333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320001",
+"lat": 60.53333333333333,
+"lon": -1.3841666666666665,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320001",
+"lat": 60.13483333333333,
+"lon": -1.1338333333333332,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320001",
+"lat": 59.317,
+"lon": -2.951,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320004",
+"lat": 57.117666666666665,
+"lon": -2.050333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320004",
+"lat": 57.484833333333334,
+"lon": -1.8013333333333335,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320007",
+"lat": 55.06733333333334,
+"lon": -1.4513333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320007",
+"lat": 52.93416666666666,
+"lon": 0.9503333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320007",
+"lat": 54.11683333333333,
+"lon": -0.08366666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320007",
+"lat": 55.516666666666666,
+"lon": -1.617,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320009",
+"lat": 51.850500000000004,
+"lon": 1.268,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320014",
+"lat": 49.918,
+"lon": -6.300333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320014",
+"lat": 50.134166666666665,
+"lon": -5.033666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320017",
+"lat": 51.68333333333333,
+"lon": -5.167666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320024",
+"lat": 56.50033333333333,
+"lon": -6.9515,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320024",
+"lat": 58.45116666666667,
+"lon": -6.218166666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320024",
+"lat": 58.20133333333334,
+"lon": -7.000666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002320024",
+"lat": 56.61816666666667,
+"lon": -6.118166666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002311000",
+"lat": 62.0145,
+"lon": -6.7908333333333335,
+"range": 225,
+"status": "Operational"
+},
+{
+"mmsi": "006100001",
+"lat": 6.466666666666667,
+"lon": 2.3333333333333335,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "006170000",
+"lat": 16.850166666666667,
+"lon": -25.0005,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006191000",
+"lat": 5.322333333333333,
+"lon": -4.017,
+"range": 500,
+"status": "Operational"
+},
+{
+"mmsi": "002275300",
+"lat": 48.46666666666667,
+"lon": -5.05,
+"range": 140,
+"status": "Operational"
+},
+{
+"mmsi": "002275300",
+"lat": 48.4,
+"lon": -4.783333333333333,
+"range": 140,
+"status": "Operational"
+},
+{
+"mmsi": "006630005",
+"lat": 14.65,
+"lon": -17.466666666666665,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002241021",
+"lat": 43.45033333333333,
+"lon": -2.752,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241022",
+"lat": null,
+"lon": null,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241022",
+"lat": null,
+"lon": null,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241022",
+"lat": 43.653666666666666,
+"lon": -5.8421666666666665,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241023",
+"lat": 36.67183333333333,
+"lon": -6.404666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241023",
+"lat": 36.038666666666664,
+"lon": -5.553999999999999,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241026",
+"lat": null,
+"lon": null,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241026",
+"lat": 29.133333333333333,
+"lon": -13.508666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241026",
+"lat": 28.421666666666667,
+"lon": -16.3235,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "006052110",
+"lat": 36.733333333333334,
+"lon": 3.1666666666666665,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006054117",
+"lat": 35.7,
+"lon": 0.6333333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006053814",
+"lat": 36.9,
+"lon": 7.75,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004231000",
+"lat": 40.353500000000004,
+"lon": 49.831,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004231000",
+"lat": 40.32716666666667,
+"lon": 50.61233333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002070810",
+"lat": 43.066833333333335,
+"lon": 27.7865,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002387010",
+"lat": 45.31666666666667,
+"lon": 14.45,
+"range": 160,
+"status": "Operational"
+},
+{
+"mmsi": "002091000",
+"lat": 34.738,
+"lon": 32.65866666666667,
+"range": 300,
+"status": "Operational"
+},
+{
+"mmsi": "006221111",
+"lat": 31.2,
+"lon": 29.9,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006221113",
+"lat": 31.25,
+"lon": 32.31666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002275400",
+"lat": 42.984500000000004,
+"lon": 6.206666666666667,
+"range": 110,
+"status": "Operational"
+},
+{
+"mmsi": "002275400",
+"lat": 43.105333333333334,
+"lon": 5.989166666666667,
+"range": 110,
+"status": "Operational"
+},
+{
+"mmsi": "002130100",
+"lat": 41.65033333333333,
+"lon": 41.62916666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002371000",
+"lat": 35.333333333333336,
+"lon": 25.116666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002371000",
+"lat": 39.61666666666667,
+"lon": 19.916666666666668,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002371000",
+"lat": 39.86666666666667,
+"lon": 25.066666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002371000",
+"lat": 36.43333333333333,
+"lon": 28.25,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002391000",
+"lat": 38.05,
+"lon": 23.583333333333332,
+"range": 130,
+"status": "Operational"
+},
+{
+"mmsi": "004225500",
+"lat": 37.46666666666667,
+"lon": 49.45,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004225601",
+"lat": 36.85,
+"lon": 48.28333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004280001",
+"lat": 32.90083333333333,
+"lon": 35.117666666666665,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002470001",
+"lat": 45.666666666666664,
+"lon": 13.766666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470001",
+"lat": 43.6,
+"lon": 13.466666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470001",
+"lat": 39.21666666666667,
+"lon": 9.233333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470001",
+"lat": 41.61666666666667,
+"lon": 12.483333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470001",
+"lat": 44.416666666666664,
+"lon": 8.933333333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470002",
+"lat": 38.18333333333333,
+"lon": 13.1,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470002",
+"lat": 37.65,
+"lon": 12.6,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470002",
+"lat": 37.233333333333334,
+"lon": 15.233333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "002470002",
+"lat": 40.43333333333333,
+"lon": 17.416666666666668,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004501000",
+"lat": 33.833333333333336,
+"lon": 35.516666666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002150100",
+"lat": 35.855000000000004,
+"lon": 14.488333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002620001",
+"lat": 42.052499999999995,
+"lon": 19.153333333333332,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002640570",
+"lat": 44.1,
+"lon": 28.633333333333333,
+"range": 400,
+"status": "Operational"
+},
+{
+"mmsi": "002734411",
+"lat": 44.68333333333333,
+"lon": 37.78333333333333,
+"range": 173,
+"status": "Operational"
+},
+{
+"mmsi": "002734487",
+"lat": 47.2,
+"lon": 38.95,
+"range": 86,
+"status": "Operational"
+},
+{
+"mmsi": "002734446",
+"lat": 45.31666666666667,
+"lon": 37.21666666666667,
+"range": 70,
+"status": "Operational"
+},
+{
+"mmsi": "002734419",
+"lat": 46.3,
+"lon": 47.96666666666667,
+"range": 120,
+"status": "Operational"
+},
+{
+"mmsi": "002734423",
+"lat": 42.983333333333334,
+"lon": 47.5,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241024",
+"lat": 39.352000000000004,
+"lon": 2.9728333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241024",
+"lat": 38.720666666666666,
+"lon": -0.15666666666666665,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241024",
+"lat": null,
+"lon": null,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002241024",
+"lat": 39.634166666666665,
+"lon": 2.6686666666666663,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002713000",
+"lat": 36.151666666666664,
+"lon": 32.4405,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002711000",
+"lat": 40.983333333333334,
+"lon": 25.816666666666666,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002715000",
+"lat": 38.2755,
+"lon": 26.267166666666665,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002712000",
+"lat": 41.38516666666666,
+"lon": 36.187,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "002723660",
+"lat": 46.3775,
+"lon": 30.747833333333336,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "003100001",
+"lat": 32.38333333333333,
+"lon": -64.68333333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "007300401",
+"lat": 11.25,
+"lon": -74.2305,
+"range": 141,
+"status": "Operational"
+},
+{
+"mmsi": "003061000",
+"lat": 12.166666666666666,
+"lon": -68.86666666666666,
+"range": 400,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 66.921,
+"lon": -53.6665,
+"range": 270,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 64.06883333333333,
+"lon": -52.007,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 60.68333333333333,
+"lon": -46.6,
+"range": 220,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 62.0,
+"lon": -49.71666666666667,
+"range": 230,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 60.056999999999995,
+"lon": -43.159166666666664,
+"range": 220,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 65.6,
+"lon": -37.63333333333333,
+"range": 280,
+"status": "Operational"
+},
+{
+"mmsi": "003450110",
+"lat": 22.209166666666665,
+"lon": -97.85749999999999,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "007010001",
+"lat": -34.602833333333336,
+"lon": -58.36716666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "007703870",
+"lat": -34.86666666666667,
+"lon": -56.31666666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004192203",
+"lat": 18.916666666666668,
+"lon": 72.83333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004194401",
+"lat": 13.1,
+"lon": 80.3,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004194409",
+"lat": 11.683333333333334,
+"lon": 92.76666666666667,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004192202",
+"lat": 21.633333333333333,
+"lon": 69.61666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004194404",
+"lat": 22.033333333333335,
+"lon": 88.1,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004194406",
+"lat": 9.283333333333333,
+"lon": 79.08333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004192201",
+"lat": 20.416666666666668,
+"lon": 72.86666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006452700",
+"lat": -20.15,
+"lon": 57.46666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "006452700",
+"lat": -20.183333333333334,
+"lon": 57.766666666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "005060100",
+"lat": 16.7,
+"lon": 96.28333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "006221112",
+"lat": 26.1,
+"lon": 34.28333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004225300",
+"lat": 27.1,
+"lon": 56.05,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004225100",
+"lat": 30.416666666666668,
+"lon": 49.05,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004250001",
+"lat": null,
+"lon": null,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004030000",
+"lat": 21.233333333333334,
+"lon": 39.15,
+"range": 500,
+"status": "Operational"
+},
+{
+"mmsi": "004123600",
+"lat": 19.1,
+"lon": 108.61666666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004123400",
+"lat": 21.483333333333334,
+"lon": 109.06666666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004121300",
+"lat": 38.833333333333336,
+"lon": 121.51666666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122600",
+"lat": 26.016666666666666,
+"lon": 119.3,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004123100",
+"lat": 23.133333333333333,
+"lon": 113.48333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122300",
+"lat": 34.7,
+"lon": 119.3,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122400",
+"lat": 30.016666666666666,
+"lon": 121.5,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122200",
+"lat": 36.166666666666664,
+"lon": 120.46666666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004123700",
+"lat": 18.233333333333334,
+"lon": 109.5,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004123200",
+"lat": 23.35,
+"lon": 116.66666666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004121100",
+"lat": 39.0,
+"lon": 117.41666666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122700",
+"lat": 24.583333333333332,
+"lon": 118.1,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122500",
+"lat": 28.016666666666666,
+"lon": 120.63333333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004121400",
+"lat": 37.53333333333333,
+"lon": 121.36666666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004123300",
+"lat": 21.15,
+"lon": 110.35,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004122100",
+"lat": 31.1,
+"lon": 121.53333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251532",
+"lat": -5.535,
+"lon": 138.12333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251558",
+"lat": 0.20333333333333334,
+"lon": 99.36999999999999,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250006",
+"lat": -3.6928333333333336,
+"lon": 128.17333333333332,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250009",
+"lat": -1.2515,
+"lon": 116.13866666666668,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251520",
+"lat": -3.3233333333333333,
+"lon": 114.58916666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250012",
+"lat": 1.1544999999999999,
+"lon": 104.00866666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251526",
+"lat": -5.485666666666667,
+"lon": 122.57183333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250003",
+"lat": 3.7195,
+"lon": 98.668,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250034",
+"lat": 1.4731666666666667,
+"lon": 102.10566666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251512",
+"lat": -3.8931666666666667,
+"lon": 102.30533333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250014",
+"lat": -8.739999999999998,
+"lon": 115.20533333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250031",
+"lat": -1.1853333333333333,
+"lon": 136.08333333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251516",
+"lat": -8.4425,
+"lon": 118.70866666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250098",
+"lat": -2.1185,
+"lon": 133.50066666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250005",
+"lat": 1.4505,
+"lon": 125.18383333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250033",
+"lat": -5.934166666666667,
+"lon": 106.00383333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250030",
+"lat": -7.752833333333333,
+"lon": 109.03716666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250032",
+"lat": -6.716666666666667,
+"lon": 108.57,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251559",
+"lat": -0.5016666666666667,
+"lon": 104.56666666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250004",
+"lat": 1.685,
+"lon": 101.45333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251517",
+"lat": -8.841333333333333,
+"lon": 121.67083333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250026",
+"lat": -2.933666666666667,
+"lon": 132.29266666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251555",
+"lat": -8.173499999999999,
+"lon": 114.43416666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251556",
+"lat": 2.2755,
+"lon": 97.61933333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250000",
+"lat": -6.121333333333333,
+"lon": 106.85266666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250007",
+"lat": -2.518333333333333,
+"lon": 140.72033333333334,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250019",
+"lat": -3.966666666666667,
+"lon": 122.57,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251503",
+"lat": -1.8073333333333335,
+"lon": 109.95400000000001,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251562",
+"lat": 4.523,
+"lon": 98.0175,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250010",
+"lat": -10.208166666666665,
+"lon": 123.61749999999999,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250022",
+"lat": -8.7235,
+"lon": 116.0705,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251503",
+"lat": 5.237666666666667,
+"lon": 97.0395,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250002",
+"lat": -5.105666666666666,
+"lon": 119.437,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250023",
+"lat": -0.8593333333333333,
+"lon": 134.0725,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250021",
+"lat": -8.4745,
+"lon": 140.38966666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250096",
+"lat": 2.2728333333333333,
+"lon": 128.19216666666668,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251505",
+"lat": 3.6668333333333334,
+"lon": 108.124,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251507",
+"lat": -2.968,
+"lon": 104.774,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251508",
+"lat": -2.1016666666666666,
+"lon": 106.12483333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251563",
+"lat": 4.116666666666666,
+"lon": 98.17166666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250013",
+"lat": -5.4705,
+"lon": 105.31716666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250018",
+"lat": -0.659,
+"lon": 119.74083333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250016",
+"lat": -0.020999999999999998,
+"lon": 109.31766666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251527",
+"lat": -1.3751666666666666,
+"lon": 120.75316666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251560",
+"lat": -0.47150000000000003,
+"lon": 102.685,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251501",
+"lat": 5.875000000000001,
+"lon": 95.32633333333332,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251524",
+"lat": -0.505,
+"lon": 117.152,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251521",
+"lat": -2.5366666666666666,
+"lon": 112.94116666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251531",
+"lat": -7.969166666666667,
+"lon": 131.30316666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250029",
+"lat": 0.8506666666666667,
+"lon": 104.60516666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251561",
+"lat": 1.0191666666666666,
+"lon": 102.71833333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250008",
+"lat": -6.9725,
+"lon": 110.3395,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251567",
+"lat": -1.8853333333333333,
+"lon": 136.23783333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250028",
+"lat": 1.7375,
+"lon": 98.76916666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251565",
+"lat": 1.1903333333333332,
+"lon": 109.05633333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251047",
+"lat": -1.5083333333333333,
+"lon": 100.03666666666666,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250011",
+"lat": -0.8838333333333332,
+"lon": 131.2715,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250001",
+"lat": -7.2175,
+"lon": 112.73466666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251502",
+"lat": 3.269833333333333,
+"lon": 97.158,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005250017",
+"lat": 3.288,
+"lon": 117.58749999999999,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251075",
+"lat": -1.0016666666666667,
+"lon": 100.35916666666667,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251557",
+"lat": 0.5586666666666668,
+"lon": 97.8175,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251566",
+"lat": 0.6666666666666666,
+"lon": 127.33333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251552",
+"lat": 2.966666666666667,
+"lon": 99.804,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251553",
+"lat": -2.739666666666667,
+"lon": 107.6245,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251528",
+"lat": 1.0513333333333335,
+"lon": 120.8005,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251530",
+"lat": -5.624333333333333,
+"lon": 132.74099999999999,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "005251564",
+"lat": -1.0366666666666668,
+"lon": 120.73333333333333,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004310101",
+"lat": 43.333333333333336,
+"lon": 140.53333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310101",
+"lat": 41.75,
+"lon": 140.71666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310101",
+"lat": 43.0,
+"lon": 144.88333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310101",
+"lat": 45.516666666666666,
+"lon": 141.93333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310201",
+"lat": 38.3,
+"lon": 141.53333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310201",
+"lat": 40.483333333333334,
+"lon": 141.61666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310201",
+"lat": 39.266666666666666,
+"lon": 141.9,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310201",
+"lat": 40.0,
+"lon": 139.7,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310301",
+"lat": 34.93333333333333,
+"lon": 139.93333333333334,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310301",
+"lat": 35.733333333333334,
+"lon": 140.86666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310301",
+"lat": 34.666666666666664,
+"lon": 138.95,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310401",
+"lat": 34.45,
+"lon": 136.81666666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310501",
+"lat": 33.43333333333333,
+"lon": 135.78333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310501",
+"lat": 33.61666666666667,
+"lon": 133.51666666666668,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310501",
+"lat": 34.36666666666667,
+"lon": 134.83333333333334,
+"range": 60,
+"status": "Operational"
+},
+{
+"mmsi": "004310601",
+"lat": 34.25,
+"lon": 132.66666666666666,
+"range": 60,
+"status": "Operational"
+},
+{
+"mmsi": "004310701",
+"lat": 34.13333333333333,
+"lon": 129.2,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310801",
+"lat": 35.516666666666666,
+"lon": 133.53333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004310901",
+"lat": 37.46666666666667,
+"lon": 137.13333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004311001",
+"lat": 31.316666666666666,
+"lon": 130.81666666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004311001",
+"lat": 31.583333333333332,
+"lon": 131.41666666666666,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004311001",
+"lat": 28.383333333333333,
+"lon": 129.5,
+"range": 100,
+"status": "Operational"
+},
+{
+"mmsi": "004311101",
+"lat": 26.15,
+"lon": 127.76666666666667,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "004311101",
+"lat": 24.366666666666667,
+"lon": 124.2,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "005330008",
+"lat": 4.1,
+"lon": 103.38333333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005330011",
+"lat": 1.8166666666666667,
+"lon": 109.76666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005330013",
+"lat": 5.95,
+"lon": 116.03333333333333,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005330002",
+"lat": 5.366666666666666,
+"lon": 100.3,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005480020",
+"lat": 14.5,
+"lon": 121.06666666666666,
+"range": 300,
+"status": "Operationnal"
+},
+{
+"mmsi": "004401001",
+"lat": 37.45,
+"lon": 126.6,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004401002",
+"lat": 37.483333333333334,
+"lon": 129.11666666666667,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004401003",
+"lat": 34.78333333333333,
+"lon": 126.53333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004401004",
+"lat": 35.11666666666667,
+"lon": 129.05,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004401005",
+"lat": 33.516666666666666,
+"lon": 126.53333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004400002",
+"lat": 37.53333333333333,
+"lon": 127.08333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004400004",
+"lat": 37.416666666666664,
+"lon": 126.63333333333334,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004400101",
+"lat": 35.06666666666667,
+"lon": 129.06666666666666,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "004400701",
+"lat": 33.28333333333333,
+"lon": 126.33333333333333,
+"range": 250,
+"status": "Operational"
+},
+{
+"mmsi": "005671000",
+"lat": null,
+"lon": null,
+"range": 162,
+"status": "Operational"
+},
+{
+"mmsi": "005743030",
+"lat": 10.388666666666666,
+"lon": 107.14283333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005741040",
+"lat": 20.842499999999998,
+"lon": 106.68650000000001,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005742030",
+"lat": 16.055333333333333,
+"lon": 108.20533333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005742080",
+"lat": 12.266666666666667,
+"lon": 109.16666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005742005",
+"lat": 10.345333333333334,
+"lon": 107.0945,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005741010",
+"lat": 21.523,
+"lon": 107.96983333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005741020",
+"lat": 21.018666666666665,
+"lon": 107.40016666666668,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005741030",
+"lat": 20.9525,
+"lon": 107.07033333333332,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005741070",
+"lat": 18.5095,
+"lon": 105.7035,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005742020",
+"lat": 16.53966666666667,
+"lon": 107.63733333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005743080",
+"lat": 9.366666666666667,
+"lon": 104.43333333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005743070",
+"lat": 9.200166666666666,
+"lon": 105.17466666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "005742013",
+"lat": 12.889999999999999,
+"lon": 109.452,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "004773500",
+"lat": 22.2095,
+"lon": 114.2505,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "007300101",
+"lat": null,
+"lon": null,
+"range": 27,
+"status": "Operational"
+},
+{
+"mmsi": "007300201",
+"lat": null,
+"lon": null,
+"range": 35,
+"status": "Operational"
+},
+{
+"mmsi": "007354757",
+"lat": null,
+"lon": null,
+"range": 80,
+"status": "Operational"
+},
+{
+"mmsi": "003450810",
+"lat": 23.167166666666667,
+"lon": -106.4405,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002734412",
+"lat": 42.75,
+"lon": 133.03333333333333,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002734442",
+"lat": 44.769999999999996,
+"lon": 136.32,
+"range": 160,
+"status": "Operational"
+},
+{
+"mmsi": "002734421",
+"lat": 49.09016666666667,
+"lon": 140.27566666666667,
+"range": 72,
+"status": "Operational"
+},
+{
+"mmsi": "002733733",
+"lat": null,
+"lon": null,
+"range": 165,
+"status": "Operational"
+},
+{
+"mmsi": "002733733",
+"lat": 46.833333333333336,
+"lon": 144.43333333333334,
+"range": 170,
+"status": "Operational"
+},
+{
+"mmsi": "002733737",
+"lat": null,
+"lon": null,
+"range": 150,
+"status": "Operational"
+},
+{
+"mmsi": "002733728",
+"lat": null,
+"lon": null,
+"range": 62,
+"status": "Under"
+},
+{
+"mmsi": "005201100",
+"lat": -18.133333333333333,
+"lon": 178.43333333333334,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "007250020",
+"lat": -20.211333333333332,
+"lon": -70.15366666666667,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250010",
+"lat": -18.485,
+"lon": -70.31933333333333,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250050",
+"lat": -23.677833333333336,
+"lon": -70.408,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007251860",
+"lat": -33.07833333333333,
+"lon": -71.61333333333333,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250080",
+"lat": -27.05966666666667,
+"lon": -70.8205,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250100",
+"lat": -27.149666666666665,
+"lon": -109.437,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250110",
+"lat": -29.938333333333333,
+"lon": -71.335,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250140",
+"lat": -33.56666666666667,
+"lon": -71.61666666666666,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250130",
+"lat": -33.6185,
+"lon": -78.82316666666667,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250170",
+"lat": -36.69133333333333,
+"lon": -73.10866666666666,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250230",
+"lat": -41.4805,
+"lon": -72.96116666666667,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250300",
+"lat": -45.40483333333333,
+"lon": -72.7175,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250380",
+"lat": -53.16533333333333,
+"lon": -70.90466666666667,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250420",
+"lat": -54.92616666666667,
+"lon": -67.60449999999999,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250320",
+"lat": -47.706500000000005,
+"lon": -74.88916666666667,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250370",
+"lat": -52.95716666666667,
+"lon": -74.07516666666666,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007250390",
+"lat": -52.452000000000005,
+"lon": -69.5525,
+"range": 180,
+"status": "Operational"
+},
+{
+"mmsi": "007600121",
+"lat": -5.083333333333333,
+"lon": -81.11666666666666,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "007600125",
+"lat": -12.05,
+"lon": -77.15,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "007600129",
+"lat": -17.016666666666666,
+"lon": -72.01666666666667,
+"range": 200,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 72.78333333333333,
+"lon": -56.166666666666664,
+"range": 280,
+"status": "Operational"
+},
+{
+"mmsi": "003313000",
+"lat": 69.23333333333333,
+"lon": -53.516666666666666,
+"range": 280,
+"status": "Operational"
+},
+{
+"mmsi": "002734420",
+"lat": 68.86666666666666,
+"lon": 33.083333333333336,
+"range": 170,
+"status": "Operational"
+}
+]

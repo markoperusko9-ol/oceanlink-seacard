@@ -107,3 +107,35 @@ html.embed{scrollbar-width:none}html.embed::-webkit-scrollbar{display:none}
 /* fields side by side share their rows, so a label that wraps to two lines does not push its input below its neighbour's */
 @supports (grid-template-rows:subgrid){.fields{grid-auto-rows:auto}.f{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}.f>span,.f>.l{align-self:end}}
 .row select{padding-left:10px;padding-right:26px;background-position:right 10px center}
+/* DSC test stations: station cards and band chips */
+.stlist{margin:14px 0 4px}
+.st{border-top:1px solid var(--div);padding:16px 0}
+.sth{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.sth b{display:block;font-size:16px;font-weight:600;letter-spacing:-.25px;color:var(--t1)}
+.sth small{display:block;font-size:13px;color:var(--t3)}
+.dist{text-align:right;font-weight:600;font-size:16px;white-space:nowrap;letter-spacing:-.25px}.dist small{display:block;font-weight:500;font-size:13px;color:var(--t3)}
+.mmsi{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.copy{background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--t2);font:500 13px/1.2 Inter,system-ui,sans-serif;padding:7px 10px;min-height:34px;cursor:pointer;letter-spacing:-.1px}
+.copy b{color:var(--t1);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.2px}.copy:hover{border-color:var(--emph)}
+.copy.done{border-color:var(--accl)}.copy.done::after{content:" copied";color:var(--acc2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:38px;padding:0 8px;border-radius:8px;background:var(--card);border:1px solid var(--emph);color:var(--t1);font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:-.1px;cursor:pointer}
+button.chip:hover{border-color:var(--t4)}
+.chip.ans{background:#00B0D21F;border-color:#00B0D2;color:#F2F4F7}
+.chip.no{background:var(--warnt);border-color:var(--warn);color:var(--warn)}
+.chip.out{opacity:.32}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--t3);margin:14px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend .chip{min-width:28px;min-height:24px;padding:0 6px;font-size:12px;font-style:normal;cursor:default}
+.bandinfo{font-size:14px;line-height:1.55;margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--fill);border:1px solid var(--line)}.bandinfo b{color:var(--t1);font-weight:600}
+.nt{margin:10px 0 0;padding-left:18px}.nt li{font-size:13px;line-height:1.5;color:var(--t3);margin:2px 0}
+.notest .sth b{color:var(--t2)}
+.repwrap{margin-top:12px}
+.btn.sm{min-height:38px;padding:6px 14px;font-size:14px}
+.repf{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.repf .label{margin:10px 0 6px}.repf .label:first-child{margin-top:0}
+.repf .seg{flex-wrap:wrap}.repf .seg button{flex:1 1 60px}
+.repf .btn{margin-top:12px}.repf small{display:block;font-size:13px;color:var(--warn);margin-top:6px}
+.thanks{font-size:14px;color:var(--acc2);margin:0}
+.more{margin:4px 0 12px}
+#gps{width:auto}#gpsmsg{font-size:12px;color:var(--t3);margin-top:6px}
