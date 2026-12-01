@@ -1,6 +1,11 @@
 {
- "updated": "2026-11-30T13:49:29Z",
+ "updated": "2026-12-01T13:31:44Z",
  "items": [
+  {
+   "source_url": "https://www.marineinsight.com/fourteen-european-nations-warn-russia-linked-shadow-fleet-of-tougher-action/",
+   "image": "https://card.oceanlinkai.com/media/news/ai/fourteen-european-nations-warn-russia-linked-shadow-fleet-of-tougher-action.jpg",
+   "added": "2026-12-01T13:31:44Z"
+  },
   {
    "source_url": "https://www.marineinsight.com/electric-hydrofoil-pilot-boat-brabo/",
    "image": "https://card.oceanlinkai.com/media/news/ai/electric-hydrofoil-pilot-boat-brabo.jpg",
@@ -295,11 +300,6 @@
    "source_url": "https://www.marineinsight.com/cargo-ship-aground-off-ireland/",
    "image": "https://card.oceanlinkai.com/media/news/ai/cargo-ship-aground-off-ireland.jpg",
    "added": "2026-11-18T13:43:45Z"
-  },
-  {
-   "source_url": "https://www.marineinsight.com/lpg-tanker-suffers-engine-room-fire-after-attack-in-hormuz-all-25-aboard-safe/",
-   "image": "https://card.oceanlinkai.com/media/news/ai/lpg-tanker-suffers-engine-room-fire-after-attack-in-hormuz-all-25-aboard-safe.jpg",
-   "added": "2026-11-17T13:50:13Z"
   }
  ]
 }
