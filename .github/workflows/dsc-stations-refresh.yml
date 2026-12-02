@@ -1,11 +1,13 @@
 # DSC test stations: monthly refresh of the coast-station list (ITU MARS) and the sunspot forecast (NOAA SWPC).
 # The refresh script refuses to write a short or broken crawl, and the data tests must pass before anything is committed.
 # Commits pushed with GITHUB_TOKEN do not start a GitHub Pages build on their own, so the last step asks for one.
+# GitHub's scheduler sometimes drops a run, so it checks every day and refreshes once per calendar month:
+# a missed or failed day is picked up the next day.
 name: Refresh DSC test stations
 
 on:
   schedule:
-    - cron: '17 3 2 * *'   # 03:17 UTC on the 2nd of every month
+    - cron: '17 3 * * *'   # 03:17 UTC every day; does the refresh only if this month's is not done yet
   workflow_dispatch:
 
 permissions:
@@ -23,16 +25,26 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - name: Already refreshed this month?
+        id: due
+        run: |
+          done=$(python3 -c "import json; print(json.load(open('tools/assets/dsc/stations.json'))['retrieved'][:7])")
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$done" != "$(date -u +%Y-%m)" ]; then echo run=yes >> "$GITHUB_OUTPUT"; else echo "Done this month ($done)"; echo run=no >> "$GITHUB_OUTPUT"; fi
+
       - name: Install pdftotext (reads the ITU station notes)
+        if: steps.due.outputs.run == 'yes'
         run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
 
       - name: Refresh stations and sunspot forecast
+        if: steps.due.outputs.run == 'yes'
         run: python3 scripts/tools/dsc/update_stations.py
 
       - name: Check the new data
+        if: steps.due.outputs.run == 'yes'
         run: node --test scripts/tools/tests/dsc.test.js
 
       - name: Commit and publish
+        if: steps.due.outputs.run == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
