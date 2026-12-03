@@ -9,6 +9,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, HERE)
 SITE = 'https://card.oceanlinkai.com'
 PLAY = 'https://play.google.com/store/apps/details?id=com.oceanlinkai.app'
+APPSTORE = 'https://apps.apple.com/app/ocean-link-ai/id6832347519'
 V = '10'            # bump to refresh cached css/js
 TODAY = '2026-11-27'
 
@@ -17,7 +18,7 @@ LOGO = ('<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rec
         '<rect x="19.6" y="6.6" width="6.6" height="6.6" rx="2" fill="#00E5FF"/><rect x="23.4" y="13.8" width="5.4" height="5.4" rx="1.7" fill="#00B0D2"/>'
         '<rect x="18.4" y="18.6" width="4.8" height="4.8" rx="1.5" fill="#0E86A6"/></svg>')
 ORG = {"@type": "Organization", "name": "Ocean Link", "url": "https://oceanlinkai.com",
-       "sameAs": ["https://www.linkedin.com/company/oceanlinkapp", "https://www.instagram.com/oceanlink_ai", PLAY]}
+       "sameAs": ["https://www.linkedin.com/company/oceanlinkapp", "https://www.instagram.com/oceanlink_ai", PLAY, APPSTORE]}
 
 CATEGORIES = ['Navigation', 'Bridge watch', 'Engine', 'Stability and cargo', 'Converters']
 
@@ -102,11 +103,15 @@ BAR = ('<div class="bar"><div class="in"><a class="brand" href="/tools/">%s<span
 CTA = ('<div class="card cta"><div class="label">Ocean Link — free for seafarers</div><h3>Your career in one app</h3>'
        '<p>Keep your certificates, sea time and CV in one place, and apply for jobs for your rank with one tap. Built by a serving 2nd Officer.</p>'
        '<div class="feat">Certificate manager with expiry alerts · Sea time tracker · Free professional CV · Jobs for your rank · One-tap apply · Micro-lessons &amp; quizzes · Seafarer network (SeaFeed) · Crew messaging</div>'
-       '<a class="btn" href="%s">Get it on Google Play</a> <a class="btn ghost" href="https://oceanlinkai.com">Open oceanlinkai.com</a></div>' % PLAY)
+       '<a class="btn" href="%s">Get it on Google Play</a> <a class="btn" href="%s">Download on the App Store</a> '
+       '<a class="btn ghost" href="https://oceanlinkai.com">Open oceanlinkai.com</a></div>' % (PLAY, APPSTORE))
 
-FOOT = ('</main>\n<footer>Ocean Link Seafarer Tools · <a href="/tools/">All tools</a><span class="out"> · <a href="/guides/">Seafarer guides</a> · <a href="https://oceanlinkai.com">oceanlinkai.com</a></span> · '
+FOOT = ('</main>\n<footer>Ocean Link Seafarer Tools · <a href="/tools/">All tools</a><span class="out"> · <a href="/guides/">Seafarer guides</a> · <a href="/app/">About the app</a> · <a href="https://oceanlinkai.com">oceanlinkai.com</a></span> · '
         '<a href="mailto:oceanlinksupport@gmail.com">oceanlinksupport@gmail.com</a><br>\n'
-        'A planning and learning aid. Your ship\'s approved instruments, stability data, company SMS and the official publications always prevail.</footer>\n')
+        'A planning and learning aid. Your ship\'s approved instruments, stability data, company SMS and the official publications always prevail.</footer>\n'
+        # the header button stays one tap from a store: Google Play by default, the App Store on an iPhone
+        '<script>/*ol-store*/if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.querySelectorAll(\'.bar a.btn\')'
+        '.forEach(function(a){a.href=\'%s\'})</script>\n' % APPSTORE)
 
 
 def tool_page(t, tools):
