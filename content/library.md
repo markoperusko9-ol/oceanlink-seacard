@@ -32,7 +32,7 @@ Animated lessons from the Learn tab, 4–6 MB, 1:48–2:23 (all under 3 min). Do
 - **Per network:** Instagram Reel, TikTok, YouTube Short and LinkedIn take the full video. Facebook: `facebookData.type "POST"` with a `title` (over 90 s, not a Reel). Story: `cover.jpg` (over 60 s).
 - Host at `media/showcase/<lesson>/` like every other video.
 
-Used: l13 Rule 19 (5 Nov PM) · l07 Rule 13 (2 Nov AM) · l03 Rule 8 (3 Nov PM) · l09 Rules 15–16 (4 Nov AM) · l11 Rule 18 (6 Nov AM) · l08 Rule 14 (7 Nov PM) · l02 Rule 7 (8 Nov AM). · l01 Rules 5–6 (8 Dec AM) · l04 Rule 9 (10 Dec AM) · l05 Rule 10 TSS (14 Dec AM) · l06 Rule 10 impede (15 Dec PM) · l10 Rule 17 (19 Dec PM) · l12 Rule 12 (22 Dec AM): hooked cuts built by /home/claude/lessons/build.py (5 Dec 2026).
+Used: l13 Rule 19 (5 Nov PM) · l07 Rule 13 (2 Nov AM) · l03 Rule 8 (3 Nov PM) · l09 Rules 15–16 (4 Nov AM) · l11 Rule 18 (6 Nov AM) · l08 Rule 14 (7 Nov PM) · l02 Rule 7 (8 Nov AM). · l01 Rules 5–6 (8 Dec AM) · l04 Rule 9 (10 Dec AM) · l05 Rule 10 TSS (14 Dec AM) · l06 Rule 10 impede (15 Dec PM) · l10 Rule 17 (19 Dec PM) · l12 Rule 12 (22 Dec AM): hooked cuts built by social/lesson_hook.py + social/lesson_story.py (5 Dec 2026; footage clips from Drive Raw Ship Footage, lesson MP4/SRT from Drive).
 All 13 COLREG lessons are now used. The Drive files' end cards say Google Play only: patch the button (as the Dec cuts did) before reusing any of them.
 
 ## 3. COLREG quick-check quizzes (Drive folder `1xFIJGaqIxqYa0xZ8YSRwu8DriyyNikul`, query `title contains 's2_l'`)
