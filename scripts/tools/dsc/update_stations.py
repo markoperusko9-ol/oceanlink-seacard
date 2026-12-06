@@ -15,7 +15,7 @@ Sources
 
 The crawl is polite (one request at a time with a pause) and refuses to overwrite good data with a short or
 broken result."""
-import html, http.cookiejar, json, math, os, re, sys, time, urllib.parse, urllib.request, datetime
+import html, http.cookiejar, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -27,7 +27,9 @@ FREQS = ['2187.5', '4207.5', '6312', '8414.5', '12577', '16804.5']
 BAND = {'2187.5': 'MF', '4207.5': '4', '6312': '6', '8414.5': '8', '12577': '12', '16804.5': '16'}
 HDR = ['Call Sign', 'Sel Call', 'MMSI', 'Latitude', 'Longitude', 'Tx Freq', 'Unit', 'Rx Freq.', 'Channel', 'Emission Class',
        'Freq. Band', 'Tx Power', 'Watch Hours', 'Remote Name', 'Num. Note', 'Remarks']
-PAUSE = 1.2
+PAUSE = 3.0
+FREQ_PAUSE = 20  # extra rest between the six frequency searches; ITU's firewall blocked a faster crawl (403, Dec 2026)
+KEEP_DAYS = 60  # if ITU blocks the crawl, keep the last good list this long, then fail loudly
 UA = 'Mozilla/5.0 (compatible; OceanLinkSeafarerTools/1.0; +https://card.oceanlinkai.com/tools/)'
 
 jar = http.cookiejar.CookieJar()
@@ -119,7 +121,7 @@ def crawl():
             time.sleep(PAUSE)
             page = fetch(BASE, st).decode('utf-8')
         print(f, 'kHz: running total', len(found), 'stations', flush=True)
-        time.sleep(PAUSE)
+        time.sleep(FREQ_PAUSE)
     base = form_state(page)
     base.pop('viewCommand', None)
     details = {}
@@ -308,7 +310,21 @@ def main():
         print('R12 not updated:', e)
     if '--r12-only' in sys.argv:
         return
-    found, details, names = crawl()
+    try:
+        found, details, names = crawl()
+    except (urllib.error.HTTPError, IOError) as e:
+        blocked = getattr(e, 'code', None) in (403, 429) or 'bot check' in str(e)
+        if not blocked:
+            raise
+        try:
+            last = json.load(open(os.path.join(OUT, 'stations.json')))['retrieved']
+            age = (datetime.date.today() - datetime.date.fromisoformat(last)).days
+        except Exception:  # noqa: BLE001 - no usable old list
+            age = None
+        if age is None or age > KEEP_DAYS:
+            sys.exit('ITU blocked the crawl (%s) and the station list is %s days old: refresh it by hand.' % (e, age))
+        print('::warning::ITU blocked the crawl (%s). Keeping the station list from %s (%d days old); the daily run tries again tomorrow.' % (e, last, age))
+        return
     syms = set()
     for sid in found:
         p = parse_detail(details[sid], found[sid])
