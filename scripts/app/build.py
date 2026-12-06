@@ -210,9 +210,9 @@ def app_page():
              'noticing until just before joining. Ocean Link is the tool I needed then.<cite>Marko Peruško, 2nd Officer and founder, Ocean Link</cite></blockquote>'
              '<p>Ocean Link passed 1,000 downloads on Google Play in November 2026. <a href="/press/">Read the press release</a>.</p>')
 
-    b.append('<h2 id="compare">How it compares</h2><p>Ocean Link is not the only app for seafarers. We read the store listings of twelve others and set out what each one offers.</p>'
-             '<div class="grid"><a href="/app/best-apps-for-seafarers/">Seafarer apps compared<small>13 apps side by side</small></a>%s%s</div>'
-             % (''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in C.JOB_PAGES),
+    b.append('<h2 id="compare">How it compares</h2><p>Ocean Link is not the only app for seafarers. We read the store listings of %d others and set out what each one offers.</p>'
+             '<div class="grid"><a href="/app/best-apps-for-seafarers/">Seafarer apps compared<small>%d apps side by side</small></a>%s%s</div>'
+             % (len(C.RIVALS), len(C.RIVALS) + 1, ''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in C.JOB_PAGES),
                 ''.join('<a href="/app/vs/%s/">Ocean Link vs %s<small>%s</small></a>' % (r['slug'], e(r['name']), e(r['focus'])) for r in C.RIVALS)))
 
     b.append('<h2 id="faq">Questions and answers</h2>' + faq_html(C.FAQ))
@@ -276,9 +276,10 @@ def names(rs):
 # ---------------------------------------------------------------- /app/best-apps-for-seafarers/
 def best_page():
     path = '/app/best-apps-for-seafarers/'
-    title = 'Best Apps for Seafarers: 13 Compared (Certificates, Sea Time, CV, Jobs)'
-    desc = ('Thirteen seafarer apps compared from their own store listings, checked %s: Ocean Link, Maritime Zone, OceanCrew, CrewBase, NavalGuru, 10ure, '
-            'CHIEF., Seafarr, SAIL, eMariner, Seaman Log, Seafarers App and SeaSmart.' % C.CHECKED_TEXT)
+    n = len(C.RIVALS) + 1
+    title = 'Best Apps for Seafarers: %d Compared (Certificates, Sea Time, CV, Jobs)' % n
+    desc = ('%d seafarer apps compared from their own store listings, checked %s: %s.'
+            % (n, C.CHECKED_TEXT, names(['Ocean Link'] + [r['name'] for r in C.RIVALS])))
     by = {r['slug']: r for r in C.RIVALS}
     every = [dict(C.OL, slug='ocean-link', cells={})] + C.RIVALS
 
@@ -310,7 +311,7 @@ def best_page():
          '10ure covers certificates, sea time and jobs.'),
     ]
 
-    b = ['<div class="crumbs"><a href="/app/">Ocean Link app</a></div>', '<h1>Best apps for seafarers: 13 compared</h1>']
+    b = ['<div class="crumbs"><a href="/app/">Ocean Link app</a></div>', '<h1>Best apps for seafarers: %d compared</h1>' % n]
     b.append('<div class="card sum"><div class="label">Quick answer</div><p>There is no single best app; it depends on the job. For certificates, sea time, a CV, jobs and lessons '
              'in one free app, <a href="/app/">Ocean Link</a>. For the biggest network of seafarers and employers, Maritime Zone. For Philippine documents, Seafarr. For courses with certificates, SAIL. '
              'For offshore pay tracking, Seaman Log. For yacht crew expenses, SeaSmart. The details below come from each app\'s own store listing, read on %s.</p></div>' % C.CHECKED_TEXT)
@@ -322,7 +323,7 @@ def best_page():
                  e(need), slug, e('Ocean Link' if slug == 'ocean-link' else by[slug]['name']), e(why)) for need, slug, why in C.PICKS)
              + '<p>One job at a time: %s.</p>' % ' · '.join('<a href="/app/%s/">%s</a>' % (j[0], e(j[3])) for j in C.JOB_PAGES))
 
-    b.append('<h2 id="table">All 13 at a glance</h2><div class="tw"><table><thead><tr><th>App</th><th>Main focus</th><th>Price (US App Store)</th><th>Android</th><th>Listing updated</th></tr></thead><tbody>%s</tbody></table></div>'
+    b.append('<h2 id="table">All %d at a glance</h2>' % n + '<div class="tw"><table><thead><tr><th>App</th><th>Main focus</th><th>Price (US App Store)</th><th>Android</th><th>Listing updated</th></tr></thead><tbody>%s</tbody></table></div>'
              % ''.join('<tr><td><a href="#%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
                  a['slug'], e(a['name']), e(a['focus']), e(a['price']), 'Yes' if a.get('android_id') or a['slug'] == 'ocean-link' else 'Not found', e(a['updated'])) for a in every))
 
@@ -359,7 +360,7 @@ def best_page():
 
     items = {'@type': 'ItemList', 'name': 'Apps for seafarers', 'numberOfItems': len(every), 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': a['name'], 'url': SITE + path + '#' + a['slug']} for i, a in enumerate(every)]}
-    graph = [org(), article_ld('Best apps for seafarers: 13 compared', desc, path), items, faq_ld(faq),
+    graph = [org(), article_ld('Best apps for seafarers: %d compared' % n, desc, path), items, faq_ld(faq),
              crumbs_ld([('Ocean Link app', '/app/'), ('Seafarer apps compared', path)])]
     return page(path, title, desc, graph, ''.join(b))
 
@@ -408,8 +409,8 @@ def vs_page(r):
          '<p>Nothing stops you using both.</p>' % (e(n), e(r['pick_them']), e(r['pick_ol'])),
          '<h2 id="faq">Questions and answers</h2>' + faq_html(faq),
          source_note([r]),
-         '<h2 id="more">More comparisons</h2><div class="grid"><a href="/app/best-apps-for-seafarers/">All 13 apps compared<small>One table, one page</small></a>%s</div>'
-         % ''.join('<a href="/app/vs/%s/">Ocean Link vs %s<small>%s</small></a>' % (x['slug'], e(x['name']), e(x['focus'])) for x in C.RIVALS if x['slug'] != r['slug']),
+         '<h2 id="more">More comparisons</h2><div class="grid"><a href="/app/best-apps-for-seafarers/">All %d apps compared<small>One table, one page</small></a>%s</div>'
+         % (len(C.RIVALS) + 1, ''.join('<a href="/app/vs/%s/">Ocean Link vs %s<small>%s</small></a>' % (x['slug'], e(x['name']), e(x['focus'])) for x in C.RIVALS if x['slug'] != r['slug'])),
          cta('Try Ocean Link')]
     graph = [org(), article_ld('Ocean Link vs %s' % n, desc, path), faq_ld(faq),
              crumbs_ld([('Ocean Link app', '/app/'), ('Seafarer apps compared', '/app/best-apps-for-seafarers/'), ('Ocean Link vs %s' % n, path)])]
@@ -479,8 +480,8 @@ def job_page(spec):
     b.append('<h2 id="read">Read next</h2><div class="related">%s</div>' % ''.join('<a href="%s">%s</a>' % (u, e(t)) for u, t in related))
     b.append(source_note([a[3] for a in apps if a[3]]))
     others = [j for j in C.JOB_PAGES if j[0] != slug]
-    b.append('<h2 id="more">More comparisons</h2><div class="grid"><a href="/app/best-apps-for-seafarers/">All 13 apps compared<small>Every job, one page</small></a>%s</div>'
-             % ''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in others))
+    b.append('<h2 id="more">More comparisons</h2><div class="grid"><a href="/app/best-apps-for-seafarers/">All %d apps compared<small>Every job, one page</small></a>%s</div>'
+             % (len(C.RIVALS) + 1, ''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in others)))
     b.append(cta('Try Ocean Link'))
     items = {'@type': 'ItemList', 'name': h1, 'numberOfItems': len(apps), 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': a[1], 'url': SITE + path + '#' + a[0]} for i, a in enumerate(apps)]}

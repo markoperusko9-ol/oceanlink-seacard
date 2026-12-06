@@ -9,10 +9,10 @@ Rules for editing the rival entries:
   - re-check price, stores and dates against the listing before changing CHECKED
 """
 
-CHECKED = '2026-12-03'          # day the rival listings were read
-CHECKED_TEXT = '3 December 2026'
-UPDATED = '2026-12-03'          # dateModified for the pages
-UPDATED_TEXT = '3 December 2026'
+CHECKED = '2026-12-06'          # day the rival listings were read
+CHECKED_TEXT = '6 December 2026'
+UPDATED = '2026-12-06'          # dateModified for the pages
+UPDATED_TEXT = '6 December 2026'
 
 PLAY = 'https://play.google.com/store/apps/details?id=com.oceanlinkai.app'
 APPSTORE = 'https://apps.apple.com/app/ocean-link-ai/id6832347519'
@@ -258,6 +258,24 @@ RIVALS = [
      'pick_them': 'you are a Croatian seafarer who wants tax and pension figures, or you need to count DP days.',
      'pick_ol': 'you want a free app that also finds you jobs and fills in records from photos.'},
 
+    {'slug': 'myvessel', 'name': 'MyVessel', 'store_name': 'MyVessel: Sea Log', 'group': 'record',
+     'focus': 'Private sea time and certificate logbook',
+     'ios': 'https://apps.apple.com/us/app/myvessel-sea-log/id6770293456', 'android_id': None,
+     'price': 'Free', 'updated': '13 October 2026',
+     'flags': ['expiry', 'seatime'],
+     'cells': {},
+     'best_for': 'French seafarers who want their records imported from the French seafarers\' portal and kept only on their iPhone',
+     'says': ['Imports the service record and the seafarer record from the French seafarers\' portal, with nothing written without your approval',
+              'Sea time counted under the French rule of 10 August 2015, with overlaps flagged',
+              'Progress towards the next STCW certificate, with a simulator for the sea days still needed',
+              'Reminders 90, 30 and 7 days before each certificate expires',
+              'Passages drawn on a 3D globe, and the discharge book exported as a PDF',
+              'No account and no server: everything stays on the iPhone',
+              'The listing says it is not an official maritime administration app'],
+     'differ': 'MyVessel is a private logbook built around French records: it imports from the French seafarers\' portal, counts sea time under the French rule and keeps everything on the iPhone with no account. Ocean Link works for seafarers under any flag, reads documents from a photo, runs on Android, iPhone and the web, and adds a CV, a job board, an agency directory and lessons. MyVessel\'s listing does not mention a CV builder or a job board.',
+     'pick_them': 'you sail under the French flag and want your records imported from the French portal and kept only on your iPhone.',
+     'pick_ol': 'you want your records on Android, iPhone and the web, with a CV and jobs built from them.'},
+
     {'slug': 'maritime-zone', 'name': 'Maritime Zone', 'store_name': 'Maritime Zone: Seafarer Jobs', 'group': 'jobs',
      'focus': 'Job board',
      'ios': 'https://apps.apple.com/us/app/maritime-zone-seafarer-jobs/id6737504570', 'android_id': 'com.maritime.app',
@@ -347,22 +365,25 @@ RIVALS = [
      'pick_them': 'you want full online courses that end in a certificate.',
      'pick_ol': 'you want a free career record with jobs, and short lessons rather than full courses.'},
 
-    {'slug': 'seaman-log', 'name': 'Seaman Log', 'store_name': 'Seaman Log: Marine CV & Pay', 'group': 'specialist',
-     'focus': 'Logbook and pay tracker for offshore crew',
-     'ios': 'https://apps.apple.com/us/app/seaman-log-marine-cv-pay/id6763678684', 'android_id': 'com.seamanlog.app',
-     'price': 'Free', 'updated': '27 November 2026',
-     'flags': ['seatime', 'cv'],
-     'cells': {'photo': 'Logbook pages and receipts'},
-     'best_for': 'offshore crew on day rates who want pay and rotations in one log',
-     'says': ['Rotation and trip logging with sign-on and sign-off dates, vessel and location',
-              'Earnings, expenses and day rates in any currency',
-              'An IMCA-style digital marine CV, shared as a link or a PDF',
+    {'slug': 'seaman-log', 'name': 'Seaman Log', 'store_name': 'Seaman Log: Jobs, CV & Pay', 'group': 'specialist',
+     'focus': 'Logbook, pay, CV and jobs for offshore crew',
+     'ios': 'https://apps.apple.com/us/app/seaman-log-jobs-cv-pay/id6763678684', 'android_id': 'com.seamanlog.app',
+     'price': 'Free', 'updated': '5 December 2026',
+     'flags': ['expiry', 'seatime', 'cv', 'jobs', 'community'],
+     'cells': {'photo': 'Logbook pages and receipts', 'jobs': 'Offshore jobs from checked companies and crew', 'community': 'Yes, Crew'},
+     'best_for': 'offshore crew on rotation who want days, pay, a CV and offshore jobs in one log',
+     'says': ['Built for offshore crew on rotation, from ROV pilots and DP operators to riggers and offshore wind technicians; the listing says merchant seafarers use it for sea time and a CV too',
+              'Every rotation logged day by day: sign-on, sign-off, vessel, location and role',
+              'Earnings from your day rate, and expenses in more than 160 currencies',
+              'A Marine CV built from the logbook, shared as a link or a PDF',
+              'Offshore jobs from checked companies plus jobs shared by crew, and an open-to-work post',
+              'Crew, a community for people who work at sea',
               'Logbook pages and receipts read from a photo',
-              'Works offline and syncs when you are back online',
-              'Seven languages'],
-     'differ': 'Seaman Log is aimed at offshore crew such as ROV pilots and DP operators, and tracks pay as well as days. Ocean Link is aimed at merchant seafarers of every rank and adds certificate reminders, a job board, an agency directory and lessons. Seaman Log\'s listing does not mention expiry reminders or a job board.',
-     'pick_them': 'you work offshore on day rates and want pay and rotations in the same log.',
-     'pick_ol': 'you sail on merchant ships and want certificate reminders and jobs with your sea time.'},
+              'Certificate and document expiry reminders, with a warning when one expires during the next rotation',
+              'Works offline, in seven languages; the listing says it is free with no subscription and no ads'],
+     'differ': 'Seaman Log is built for offshore crew on rotation and tracks pay alongside the days; its latest listing adds offshore jobs and a crew community. Ocean Link is built for merchant seafarers of every rank: it reads certificates and discharge book pages from a photo, totals sea time by rank, and adds an agency directory from nine official registers and lessons. Seaman Log\'s listing does not mention lessons or an agency directory.',
+     'pick_them': 'you work offshore on rotation and want days, pay, a CV and offshore jobs in one log.',
+     'pick_ol': 'you sail on merchant ships and want certificates read from a photo, sea time by rank and vacancies by rank.'},
 
     {'slug': 'seasmart', 'name': 'SeaSmart', 'store_name': 'SeaSmart - Seafarer Assistant', 'group': 'specialist',
      'focus': 'Expenses, sea time and documents for yacht crew',
@@ -398,9 +419,10 @@ PICKS = [
     ('Shoreside roles as well as seagoing ones', '10ure', 'Its job search covers both.'),
     ('Offers you can accept inside the app', 'navalguru', 'Its listing describes job offers with pay and ship details.'),
     ('Full courses that end in a certificate', 'sail', 'Courses with exams are its core.'),
-    ('Pay and rotations for offshore crew', 'seaman-log', 'It tracks earnings and day rates with the sea days.'),
+    ('Pay, rotations and offshore jobs for offshore crew', 'seaman-log', 'It tracks earnings and day rates with the days, and lists offshore jobs.'),
     ('Expense claims for yacht crew', 'seasmart', 'Receipts and purser reports are its main job.'),
     ('Tax and pension figures for Croatian seafarers', 'emariner', 'Its listing includes those calculations.'),
+    ('Records imported from the French seafarers\' portal', 'myvessel', 'It imports the service and seafarer records and keeps them on the iPhone.'),
     ('Only sea time, a CV and expiry alerts', 'seafarers-app', 'Its listing covers exactly those three.'),
 ]
 
@@ -439,6 +461,10 @@ JOB = {
         'seatime': 'Time on board set against salary, with income statistics and DP day counting.',
         'cv': 'A matrix and a CV built from your data.',
     },
+    'myvessel': {
+        'expiry': 'Reminders 90, 30 and 7 days before each expiry, with certificates and STCW endorsements imported from the French seafarers\' portal.',
+        'seatime': 'Sea time counted under the French rule, with service lines imported from the French seafarers\' portal and a simulator for the sea days your next certificate needs.',
+    },
     'maritime-zone': {
         'cv': 'A seafarer CV you can create and share, with paid extras to promote it.',
         'jobs': 'Job search by rank, vessel type, salary, flag and contract length, with one-tap applications and job alerts that its listing says are free. Its listing gives 250,000+ registered seafarers and 1,500+ verified employers.',
@@ -460,8 +486,10 @@ JOB = {
         'jobs': 'Job vacancies filtered by rank, vessel type and salary, alongside paid courses.',
     },
     'seaman-log': {
+        'expiry': 'Certificate and document expiry reminders, with a warning when a document expires during your next rotation.',
         'seatime': 'Rotation and trip logging with sign-on and sign-off dates, vessel and location, alongside earnings and day rates.',
-        'cv': 'An IMCA-style digital marine CV, shared as a link or a PDF.',
+        'cv': 'A Marine CV built from your logbook, shared as a link or a PDF.',
+        'jobs': 'Offshore jobs from checked companies plus jobs shared by crew, filtered by region and department, and an open-to-work post companies can answer.',
     },
     'seasmart': {
         'expiry': 'Documents with reminders before they expire.',
@@ -474,11 +502,11 @@ JOB_PAGES = [
     ('best-seafarer-cv-apps', 'cv',
      'Best Seafarer CV Apps: 8 Maritime CV Makers Compared',
      'Best seafarer CV apps',
-     'For a free CV that builds itself from your certificates and sea time, Ocean Link. For a choice of CV designs, NavalGuru, whose listing offers four templates. For offshore crew who want an IMCA-style CV, Seaman Log. Maritime Zone pairs its CV with a job board whose listing gives 250,000+ registered seafarers.',
+     'For a free CV that builds itself from your certificates and sea time, Ocean Link. For a choice of CV designs, NavalGuru, whose listing offers four templates. For offshore crew, Seaman Log builds a Marine CV from its logbook. Maritime Zone pairs its CV with a job board whose listing gives 250,000+ registered seafarers.',
      [('What should a seafarer CV include?',
        'Crewing managers look first at availability date, rank and vessel types, then sea service by vessel and rank, and every certificate with its expiry date. A CV built from your actual records keeps those three parts in step.'),
       ('Is there a free seafarer CV maker?',
-       'Yes. Ocean Link\'s CV is free for seafarers. On the US App Store on 3 December 2026, CHIEF., Seafarers App, NavalGuru and Seaman Log were also free with no in-app purchases shown. Maritime Zone and CrewBase were free to download with in-app purchases, and eMariner cost $3.99.'),
+       'Yes. Ocean Link\'s CV is free for seafarers. On the US App Store on 6 December 2026, CHIEF., Seafarers App, NavalGuru and Seaman Log were also free with no in-app purchases shown. Maritime Zone and CrewBase were free to download with in-app purchases, and eMariner cost $3.99.'),
       ('Can an app build my CV from my certificates and sea time?',
        'Ocean Link does: the CV builds itself from the certificates and sea service already in the app, and it reads both from photos. CrewBase\'s listing says its PDF CV is generated from your profile.')],
      [('/guides/career/writing-a-seafarer-cv-that-crewing-agencies-read/', 'Writing a seafarer CV that crewing agencies read'),
@@ -510,7 +538,7 @@ JOB_PAGES = [
     ('best-maritime-job-apps', 'jobs',
      'Best Maritime Job Apps for Seafarers: 8 Compared',
      'Best maritime job apps for seafarers',
-     'For the biggest network of seafarers and employers, Maritime Zone: its listing gives 250,000+ registered seafarers and 1,500+ verified employers. For jobs alongside your certificates, sea time and CV in one free app, Ocean Link. For offshore, drilling, cruise and yachts, OceanCrew. For applications sent automatically on a paid plan, CrewBase. For shoreside roles too, 10ure.',
+     'For the biggest network of seafarers and employers, Maritime Zone: its listing gives 250,000+ registered seafarers and 1,500+ verified employers. For jobs alongside your certificates, sea time and CV in one free app, Ocean Link. For offshore, drilling, cruise and yachts, OceanCrew. For offshore crew on rotation, Seaman Log. For applications sent automatically on a paid plan, CrewBase. For shoreside roles too, 10ure.',
      [('Which app has the most seafarer jobs?',
        'No app publishes a figure you can compare like for like. Maritime Zone\'s listing gives 250,000+ registered seafarers and 1,500+ verified employers; CrewBase\'s gives 5,000+ active vacancies.'),
       ('Is it free to apply for jobs through these apps?',

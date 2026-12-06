@@ -44,7 +44,7 @@ PRESS = [
      '<a class="btn btn-primary" href="%s">Get it on Google Play <svg class="ico"><use href="#i-arrow"/></svg></a>\n        '
      '<a class="btn btn-primary" href="%s">Download on the App Store <svg class="ico"><use href="#i-arrow"/></svg></a>' % (PLAY, APPSTORE)),
     ('<p class="eyebrow">Press release · 15 November 2026</p>',
-     '<p class="eyebrow">Press release · 15 November 2026 · App Store link added 3 December 2026</p>'),
+     '<p class="eyebrow">Press release · 15 November 2026 · App Store link added 6 December 2026</p>'),
     ('<p class="plan-price">Android <small>and any browser</small></p>', '<p class="plan-price">Android, iPhone <small>and any browser</small></p>'),
     ('<span>Any browser at oceanlinkai.com, including Safari on iPhone</span>', '<span>Any browser at oceanlinkai.com</span>'),
     ('<span>An iOS app is being prepared</span>', '<span>iPhone app on the App Store, added after this release</span>'),
@@ -52,7 +52,7 @@ PRESS = [
      'The iOS app has since launched on the App Store. More lessons are being added to the Learn section.'),
     ('available as Ocean Link AI on <a href="%s">Google Play</a> and at' % PLAY,
      'available as Ocean Link AI on <a href="%s">Google Play</a>, the <a href="%s">App Store</a> and at' % (PLAY, APPSTORE)),
-    ('"dateModified": "2026-11-15"', '"dateModified": "2026-12-03"'),
+    ('"dateModified": "2026-11-15"', '"dateModified": "2026-12-06"'),
 ]
 
 
