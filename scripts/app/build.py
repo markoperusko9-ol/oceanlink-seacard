@@ -38,7 +38,12 @@ h3{font-size:19px;line-height:1.35;font-weight:600;letter-spacing:-.025em;margin
 p,li{color:#D5D9E0}strong{color:#F2F4F7;font-weight:600}ul{padding-left:20px}li{margin:6px 0}
 .card{background:#0F1217;border:1px solid #FFFFFF14;border-radius:12px;padding:20px 22px;margin:22px 0}
 .sum{border-color:#00E5FF1A}.sum p{margin:8px 0 0}.label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#4FD9EE;font-weight:600}
-.stores{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px;scroll-margin-top:80px}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 6px;scroll-margin-top:80px}
+.stores .badge{display:block;line-height:0;border-radius:8px}.stores .badge img{height:46px;width:auto;display:block}.stores .badge:hover{text-decoration:none;opacity:.9}
+.stores .web{font-size:15px;color:#8B93A0;padding:0 4px}.tm{display:block;font-size:11px;color:#4A505A;margin-top:8px}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding:4px 0 10px 44px;margin:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:4px;width:28px;height:28px;border-radius:8px;background:#0F1217;border:1px solid #00E5FF40;color:#00E5FF;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center}
+.related a{display:block;padding:6px 0}.jt{min-width:640px}.jt td:nth-child(2){min-width:300px}
 .note{font-size:14px;color:#8B93A0}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0 8px}
 .shots img,.feat img,.doc img,.wide img{width:100%;border-radius:14px;border:1px solid #FFFFFF14}
@@ -106,12 +111,12 @@ def page(path, title, desc, graph, body, og_type='article'):
             '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>%s</style>%s</head>\n'
             % (e(title), attr(desc), url, attr(title), attr(desc), og_type, url, OG, CSS,
                ld({'@context': 'https://schema.org', '@graph': graph})))
-    get = '#get' if path == '/app/' else '/app/#get'
     bar = ('<body>\n<div class="bar"><div class="in"><a class="brand" href="/app/">%s<span>OCEAN <b>LINK</b></span></a>'
-           '<a class="btn" href="%s">Get the app</a></div></div>\n' % (LOGO, get))
+           '<a class="btn" href="/get/">Get the app</a></div></div>\n' % LOGO)
     foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="/app/best-apps-for-seafarers/">Seafarer apps compared</a> · '
+            '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · '
             '<a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · <a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · '
-            '<a href="mailto:%s">%s</a><br>Page updated %s.</footer>\n</body></html>\n' % (C.WEB, C.EMAIL, C.EMAIL, C.UPDATED_TEXT))
+            '<a href="mailto:%s">%s</a><br>Page updated %s.<span class="tm">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></footer>\n</body></html>\n' % (C.WEB, C.EMAIL, C.EMAIL, C.UPDATED_TEXT))
     out = os.path.join(ROOT, path.strip('/'), 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(head + bar + '<main class="wrap">' + body + '</main>\n' + foot)
@@ -119,8 +124,9 @@ def page(path, title, desc, graph, body, og_type='article'):
 
 
 def stores(id_attr=''):
-    return ('<div class="stores"%s><a class="btn" href="%s">Get it on Google Play</a><a class="btn" href="%s">Download on the App Store</a>'
-            '<a class="btn ghost" href="%s">Open in a browser</a></div>' % (id_attr, C.PLAY, C.APPSTORE, C.WEB))
+    return ('<div class="stores"%s><a class="badge" href="%s"><img src="/assets/badges/app-store.svg" alt="Download on the App Store" width="138" height="46"></a>'
+            '<a class="badge" href="%s"><img src="/assets/badges/google-play.svg" alt="Get it on Google Play" width="155" height="46"></a>'
+            '<a class="web" href="%s">or open it in a browser</a></div>' % (id_attr, C.APPSTORE, C.PLAY, C.WEB))
 
 
 def cta(heading='Get Ocean Link'):
@@ -193,7 +199,7 @@ def app_page():
 
     b.append('<h2 id="agencies">For crewing agencies</h2><p>Recruitment desk is the agency side of Ocean Link. It answers the question a crewing manager '
              'asks first: who can join on this date and stay valid until sign-off?</p><ul>%s</ul><figure class="wide">%s<figcaption>Recruitment desk in Ocean Link. '
-             'Sample candidates shown.</figcaption></figure>' % (''.join('<li>%s</li>' % x for x in C.AGENCY),
+             'Sample candidates shown.</figcaption></figure><p><a href="/app/for-crewing-agencies/">More on Ocean Link for crewing agencies</a></p>' % (''.join('<li>%s</li>' % x for x in C.AGENCY),
              img('desk.jpg', 'Recruitment desk: candidates listed with joining date, rank, vessel type, time in rank and first expiry, and how many stay valid to sign-off', 2466, 1020)))
 
     b.append('<h2 id="privacy">Privacy and how AI is used</h2><ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in C.PRIVACY))
@@ -205,8 +211,9 @@ def app_page():
              '<p>Ocean Link passed 1,000 downloads on Google Play in November 2026. <a href="/press/">Read the press release</a>.</p>')
 
     b.append('<h2 id="compare">How it compares</h2><p>Ocean Link is not the only app for seafarers. We read the store listings of twelve others and set out what each one offers.</p>'
-             '<div class="grid"><a href="/app/best-apps-for-seafarers/">Seafarer apps compared<small>13 apps side by side</small></a>%s</div>'
-             % ''.join('<a href="/app/vs/%s/">Ocean Link vs %s<small>%s</small></a>' % (r['slug'], e(r['name']), e(r['focus'])) for r in C.RIVALS))
+             '<div class="grid"><a href="/app/best-apps-for-seafarers/">Seafarer apps compared<small>13 apps side by side</small></a>%s%s</div>'
+             % (''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in C.JOB_PAGES),
+                ''.join('<a href="/app/vs/%s/">Ocean Link vs %s<small>%s</small></a>' % (r['slug'], e(r['name']), e(r['focus'])) for r in C.RIVALS)))
 
     b.append('<h2 id="faq">Questions and answers</h2>' + faq_html(C.FAQ))
     b.append(cta())
@@ -283,7 +290,7 @@ def best_page():
     paid = ['%s (%s)' % (a['name'], a['price'].split(',')[0]) for a in every if a['price'].startswith('$')]
     faq = [
         ('What is the best app for seafarers?',
-         'It depends on what you need it for. For certificates, sea time, a CV, jobs and lessons in one free app, Ocean Link. For the largest job board, Maritime Zone, '
+         'It depends on what you need it for. For certificates, sea time, a CV, jobs and lessons in one free app, Ocean Link. For the biggest network of seafarers and employers, Maritime Zone, '
          'whose listing gives 250,000+ registered seafarers and 1,500+ verified employers. For Philippine documents such as MARINA, PRC and OWWA, Seafarr. '
          'For full courses with certificates, SAIL. This comparison is published by Ocean Link and is based on each app\'s own store listing, read on %s.' % C.CHECKED_TEXT),
         ('Which seafarer apps track certificate expiry dates?',
@@ -293,7 +300,7 @@ def best_page():
         ('Which seafarer apps build a CV?',
          'The listings of %s mention a CV or resume builder. In Ocean Link the CV is free and builds itself from the certificates and sea time already in the app.' % names(has('cv'))),
         ('Which app has the most seafarer jobs?',
-         'Going by published figures, Maritime Zone: its listing gives 250,000+ registered seafarers and 1,500+ verified employers. CrewBase\'s listing gives 5,000+ active vacancies. '
+         'No app publishes a figure you can compare like for like. Maritime Zone\'s listing gives 250,000+ registered seafarers and 1,500+ verified employers, and CrewBase\'s gives 5,000+ active vacancies. '
          'Ocean Link does not publish a vacancy count; its job board is filtered by rank and vessel type.'),
         ('Which seafarer apps are free?',
          'On the US App Store on %s, %s were free with no in-app purchases shown. %s were free to download with in-app purchases. Paid downloads: %s.'
@@ -305,14 +312,15 @@ def best_page():
 
     b = ['<div class="crumbs"><a href="/app/">Ocean Link app</a></div>', '<h1>Best apps for seafarers: 13 compared</h1>']
     b.append('<div class="card sum"><div class="label">Quick answer</div><p>There is no single best app; it depends on the job. For certificates, sea time, a CV, jobs and lessons '
-             'in one free app, <a href="/app/">Ocean Link</a>. For the largest job board, Maritime Zone. For Philippine documents, Seafarr. For courses with certificates, SAIL. '
+             'in one free app, <a href="/app/">Ocean Link</a>. For the biggest network of seafarers and employers, Maritime Zone. For Philippine documents, Seafarr. For courses with certificates, SAIL. '
              'For offshore pay tracking, Seaman Log. For yacht crew expenses, SeaSmart. The details below come from each app\'s own store listing, read on %s.</p></div>' % C.CHECKED_TEXT)
     b.append('<p class="note">Published by Ocean Link. We have tried to describe every app, including our own, by what its listing actually says. '
              '<a href="#method">How this was checked</a>.</p>')
 
     b.append('<h2 id="pick">Pick by what you need</h2><div class="tw"><table><thead><tr><th>If you want</th><th>Look at</th><th>Why</th></tr></thead><tbody>%s</tbody></table></div>'
              % ''.join('<tr><td>%s</td><td><a href="#%s">%s</a></td><td>%s</td></tr>' % (
-                 e(need), slug, e('Ocean Link' if slug == 'ocean-link' else by[slug]['name']), e(why)) for need, slug, why in C.PICKS))
+                 e(need), slug, e('Ocean Link' if slug == 'ocean-link' else by[slug]['name']), e(why)) for need, slug, why in C.PICKS)
+             + '<p>One job at a time: %s.</p>' % ' · '.join('<a href="/app/%s/">%s</a>' % (j[0], e(j[3])) for j in C.JOB_PAGES))
 
     b.append('<h2 id="table">All 13 at a glance</h2><div class="tw"><table><thead><tr><th>App</th><th>Main focus</th><th>Price (US App Store)</th><th>Android</th><th>Listing updated</th></tr></thead><tbody>%s</tbody></table></div>'
              % ''.join('<tr><td><a href="#%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
@@ -408,8 +416,118 @@ def vs_page(r):
     return page(path, title, desc, graph, ''.join(b))
 
 
+# ---------------------------------------------------------------- one job at a time: /app/<job page>/
+import re as _re
+
+JOB_ANCHOR = {'cv': 'cv', 'expiry': 'certificates', 'seatime': 'sea-time', 'jobs': 'jobs'}
+JOB_SHOT = {'cv': ('cv-view.jpg', 'An Ocean Link CV for a sample 2nd Officer', 1500, 3136),
+            'expiry': ('app-certificates.jpg', 'Ocean Link Certificates screen with expired, expiring and valid documents', 780, 1800),
+            'seatime': ('app-sea-time.jpg', 'Ocean Link Sea time screen with contracts grouped by rank', 780, 1800),
+            'jobs': ('app-jobs.jpg', 'Ocean Link Jobs screen with vacancies listed by rank', 780, 1800)}
+
+
+def job_apps(key):
+    """Ocean Link first, then every rival whose own listing covers this job, in the order of C.RIVALS."""
+    out = [('ocean-link', 'Ocean Link', C.JOB['ocean-link'][key], None)]
+    out += [(r['slug'], r['name'], C.JOB[r['slug']][key], r) for r in C.RIVALS if key in C.JOB.get(r['slug'], {})]
+    return out
+
+
+def plain(s):
+    return _re.sub(r'<[^>]+>', '', s)
+
+
+def faq_raw(pairs):
+    return ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), a) for q, a in pairs)
+
+
+def job_page(spec):
+    slug, key, title, h1, quick, faq, related = spec
+    path = '/app/%s/' % slug
+    apps = job_apps(key)
+    names_list = names([a[1] for a in apps])
+    desc = ('%d seafarer apps compared from their own store listings, checked %s: %s.' % (len(apps), C.CHECKED_TEXT, names_list))
+    b = ['<div class="crumbs"><a href="/app/">Ocean Link app</a> › <a href="/app/best-apps-for-seafarers/">Seafarer apps compared</a></div>',
+         '<h1>%s</h1>' % e(h1),
+         '<div class="card sum"><div class="label">Quick answer</div><p>%s</p></div>' % e(quick),
+         '<p class="note">Published by Ocean Link. What we say about other apps comes from each one\'s own store listing, read on %s. '
+         '<a href="#method">How this was checked</a>.</p>' % C.CHECKED_TEXT]
+    rows = []
+    for aslug, name, line, r in apps:
+        price = 'Free' if r is None else r['price']
+        android = 'Yes' if (r is None or r['android_id']) else 'Not found'
+        rows.append('<tr><td><a href="#%s">%s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (aslug, e(name), e(line), e(price), android))
+    b.append('<h2 id="table">%d apps at a glance</h2><div class="tw"><table class="jt"><thead><tr><th>App</th><th>What it offers for this</th>'
+             '<th>Price (US App Store)</th><th>Android</th></tr></thead><tbody>%s</tbody></table></div>' % (len(apps), ''.join(rows)))
+    b.append('<h2 id="apps">The apps one by one</h2>')
+    for aslug, name, line, r in apps:
+        if r is None:
+            shot, alt, w, h = JOB_SHOT[key]
+            fig = ('<figure class="doc" style="max-width:420px">%s</figure>' if key == 'cv' else '<figure style="max-width:230px;margin-top:14px">%s</figure>') % img(shot, alt, w, h)
+            b.append('<section class="app" id="ocean-link"><h3>Ocean Link</h3><p class="for">In Ocean Link</p><p>%s</p>%s'
+                     '<p class="meta">Free · Android, iPhone and web · <a href="/app/#%s">More on this in Ocean Link</a></p>%s</section>'
+                     % (e(line), fig, JOB_ANCHOR[key], stores()))
+        else:
+            links = '<a href="%s" rel="nofollow noopener">App Store listing</a>' % r['ios']
+            if r['android_id']:
+                links += ' · <a href="https://play.google.com/store/apps/details?id=%s" rel="nofollow noopener">Google Play listing</a>' % r['android_id']
+            b.append('<section class="app" id="%s"><h3>%s</h3><p class="for">What its listing says</p><p>%s</p>'
+                     '<p class="meta">%s on the US App Store · Android: %s · Listing updated %s.</p><p class="meta">%s · <a href="/app/vs/%s/">Ocean Link vs %s</a></p></section>'
+                     % (aslug, e(name), e(line), e(r['price']), 'yes' if r['android_id'] else 'not found on Google Play when checked',
+                        e(r['updated']), links, r['slug'], e(name)))
+    b.append('<h2 id="faq">Questions and answers</h2>' + faq_raw(faq))
+    b.append('<h2 id="read">Read next</h2><div class="related">%s</div>' % ''.join('<a href="%s">%s</a>' % (u, e(t)) for u, t in related))
+    b.append(source_note([a[3] for a in apps if a[3]]))
+    others = [j for j in C.JOB_PAGES if j[0] != slug]
+    b.append('<h2 id="more">More comparisons</h2><div class="grid"><a href="/app/best-apps-for-seafarers/">All 13 apps compared<small>Every job, one page</small></a>%s</div>'
+             % ''.join('<a href="/app/%s/">%s<small>%d apps compared</small></a>' % (j[0], e(j[3][0].upper() + j[3][1:]), len(job_apps(j[1]))) for j in others))
+    b.append(cta('Try Ocean Link'))
+    items = {'@type': 'ItemList', 'name': h1, 'numberOfItems': len(apps), 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': a[1], 'url': SITE + path + '#' + a[0]} for i, a in enumerate(apps)]}
+    graph = [org(), article_ld(h1[0].upper() + h1[1:], desc, path), items, faq_ld([(q, plain(a)) for q, a in faq]),
+             crumbs_ld([('Ocean Link app', '/app/'), ('Seafarer apps compared', '/app/best-apps-for-seafarers/'), (h1[0].upper() + h1[1:], path)])]
+    return page(path, title, desc, graph, ''.join(b))
+
+
+# ---------------------------------------------------------------- /app/for-crewing-agencies/
+def agency_page():
+    path = '/app/for-crewing-agencies/'
+    title = 'Ocean Link for Crewing Agencies: Turn Emailed CVs into a Searchable Candidate List'
+    desc = ('Recruitment desk by Ocean Link: import the CVs your crewing agency already has, see rank, sea time and certificates for each candidate, '
+            'and who stays valid to sign-off for your joining date. Free to try on 20 CVs.')
+    b = ['<div class="crumbs"><a href="/app/">Ocean Link app</a></div>',
+         '<h1>Ocean Link for crewing agencies</h1>',
+         '<div class="card sum"><div class="label">Quick answer</div><p>%s</p></div>' % e(C.AGENCY_SUMMARY),
+         '<div class="stores"><a class="btn" href="%s/book_demo">Book a demo</a><a class="btn ghost" href="mailto:%s?subject=Recruitment%%20desk%%20trial">Send us 20 CVs to try it</a></div>'
+         % (C.WEB, C.EMAIL),
+         '<h2 id="how">How it works</h2><ol class="steps">%s</ol>' % ''.join('<li><strong>%s.</strong> %s</li>' % (e(t), e(d)) for t, d in C.AGENCY_STEPS),
+         '<figure class="wide">%s<figcaption>Recruitment desk in Ocean Link. Sample candidates shown.</figcaption></figure>'
+         % img('desk.jpg', 'Recruitment desk: candidates listed with joining date, rank, vessel type, time in rank and first expiry, and how many stay valid to sign-off', 2466, 1020),
+         '<h2 id="what">What the desk gives you</h2><ul>%s</ul>' % ''.join('<li>%s</li>' % x for x in C.AGENCY),
+         '<h2 id="not">What it does not do</h2><ul><li>It does not rank, score or match candidates. Ocean Link uses AI only to read documents.</li>'
+         '<li>It does not replace your checks. Your team still verifies the original documents and makes every recruitment decision.</li></ul>',
+         '<h2 id="current">Records that stay current</h2><p>Seafarers on Ocean Link keep their own certificates and sea time up to date, because the app reminds them '
+         'before a certificate expires and reads each new contract from the discharge book. When one of them applies to you, the CV you open is a live link to that record, not a file from months ago.</p>',
+         '<h2 id="directory">Your agency page</h2><p>Ocean Link\'s agency directory is taken from the official registers of nine countries: India, the Philippines, Ukraine, '
+         'Bulgaria, Romania, Croatia, Latvia, Lithuania and Georgia. Each page shows the licence details and the register they come from. Claim your page at no cost '
+         'and post vacancies on it; seafarers apply with their Ocean Link CV from their own email. <a href="%s/agencies">Find your agency</a>.</p>' % C.WEB,
+         '<h2 id="privacy">Privacy</h2><ul><li>Imported candidates are visible only to the agency that imported them.</li>'
+         '<li>Seafarers choose in Settings whether crewing agencies can see their profile.</li><li>Ocean Link does not sell personal data.</li></ul>',
+         '<h2 id="faq">Questions and answers</h2>' + faq_html(C.AGENCY_FAQ),
+         '<h2 id="read">Read next</h2><div class="related"><a href="/guides/career/how-crewing-agencies-shortlist-candidates/">How crewing agencies shortlist candidates</a>'
+         '<a href="/app/">Everything in the Ocean Link app</a></div>',
+         '<div class="card cta"><div class="label">Recruitment desk · free to try</div><h3>Send 20 CVs, get a searchable candidate list</h3>'
+         '<p>Rank, sea time and every certificate with its dates, for the CVs already in your inbox.</p><div class="stores">'
+         '<a class="btn" href="%s/book_demo">Book a demo</a><a class="btn ghost" href="mailto:%s">%s</a></div></div>' % (C.WEB, C.EMAIL, C.EMAIL)]
+    web = {'@type': 'WebPage', '@id': SITE + path, 'url': SITE + path, 'name': title, 'description': desc, 'dateModified': C.UPDATED,
+           'about': {'@id': SITE + '/app/#app'}, 'audience': {'@type': 'BusinessAudience', 'audienceType': 'Crewing and manning agencies'},
+           'publisher': {'@id': ORG_ID}}
+    graph = [org(), web, faq_ld(C.AGENCY_FAQ), crumbs_ld([('Ocean Link app', '/app/'), ('For crewing agencies', path)])]
+    return page(path, title, desc, graph, ''.join(b), og_type='website')
+
+
 def main():
-    paths = [app_page(), best_page()] + [vs_page(r) for r in C.RIVALS]
+    paths = [app_page(), best_page()] + [job_page(j) for j in C.JOB_PAGES] + [agency_page()] + [vs_page(r) for r in C.RIVALS]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += ['  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>' % (SITE, p, C.UPDATED) for p in paths]
     open(os.path.join(ROOT, 'app', 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm + ['</urlset>', '']))

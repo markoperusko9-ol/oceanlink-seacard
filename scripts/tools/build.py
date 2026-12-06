@@ -98,7 +98,7 @@ def head(title, desc, path, ld):
 
 
 BAR = ('<div class="bar"><div class="in"><a class="brand" href="/tools/">%s<span>OCEAN <b>LINK</b></span></a>'
-       '<a class="btn" href="%s">Get the app</a></div></div>\n' % (LOGO, PLAY))
+       '<a class="btn" href="/get/">Get the app</a></div></div>\n' % LOGO)
 
 CTA = ('<div class="card cta"><div class="label">Ocean Link — free for seafarers</div><h3>Your career in one app</h3>'
        '<p>Keep your certificates, sea time and CV in one place, and apply for jobs for your rank with one tap. Built by a serving 2nd Officer.</p>'
@@ -108,10 +108,7 @@ CTA = ('<div class="card cta"><div class="label">Ocean Link — free for seafare
 
 FOOT = ('</main>\n<footer>Ocean Link Seafarer Tools · <a href="/tools/">All tools</a><span class="out"> · <a href="/guides/">Seafarer guides</a> · <a href="/app/">About the app</a> · <a href="https://oceanlinkai.com">oceanlinkai.com</a></span> · '
         '<a href="mailto:oceanlinksupport@gmail.com">oceanlinksupport@gmail.com</a><br>\n'
-        'A planning and learning aid. Your ship\'s approved instruments, stability data, company SMS and the official publications always prevail.</footer>\n'
-        # the header button stays one tap from a store: Google Play by default, the App Store on an iPhone
-        '<script>/*ol-store*/if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.querySelectorAll(\'.bar a.btn\')'
-        '.forEach(function(a){a.href=\'%s\'})</script>\n' % APPSTORE)
+        'A planning and learning aid. Your ship\'s approved instruments, stability data, company SMS and the official publications always prevail.</footer>\n')
 
 
 def tool_page(t, tools):

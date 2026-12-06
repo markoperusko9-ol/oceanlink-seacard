@@ -264,7 +264,7 @@ RIVALS = [
      'price': 'Free, with in-app purchases', 'updated': '2 December 2026',
      'flags': ['cv', 'jobs'],
      'cells': {},
-     'best_for': 'the widest choice of vacancies and employers',
+     'best_for': 'the biggest network of seafarers and employers',
      'says': ['Job search by rank, vessel type, salary, flag and contract length',
               'One-tap applications and job alerts, which the listing says are free',
               'A seafarer CV you can create and share',
@@ -272,7 +272,7 @@ RIVALS = [
               'Paid extras to promote your CV or apply automatically',
               'The listing gives 250,000+ registered seafarers and 1,500+ verified employers, and says it has run since 2008'],
      'differ': 'Maritime Zone is a job marketplace first and, by its own figures, a much larger one. Ocean Link is a career record first: certificates with expiry reminders, sea time read from the discharge book and a CV built from both, with a job board attached. Maritime Zone\'s listing does not mention expiry reminders, sea time totals or lessons.',
-     'pick_them': 'you want the widest choice of vacancies and employers.',
+     'pick_them': 'you want the biggest network of seafarers and employers.',
      'pick_ol': 'you want certificates, sea time and CV kept current in one free app, and to apply for jobs from that record.'},
 
     {'slug': 'oceancrew', 'name': 'OceanCrew', 'store_name': 'OceanCrew - Job at sea', 'group': 'jobs',
@@ -390,7 +390,7 @@ GROUPS = [('record', 'Career record apps', 'Apps whose main job is to hold your 
 # (need, slug or 'ocean-link', reason)
 PICKS = [
     ('Certificates, sea time, CV, jobs and lessons in one free app', 'ocean-link', 'It covers all five and is free for seafarers.'),
-    ('The largest job board', 'maritime-zone', 'Its listing gives 250,000+ registered seafarers and 1,500+ verified employers.'),
+    ('The biggest network of seafarers and employers', 'maritime-zone', 'Its listing gives 250,000+ registered seafarers and 1,500+ verified employers.'),
     ('Jobs across offshore, drilling, cruise and yachts', 'oceancrew', 'Its listing covers those sectors as well as merchant shipping.'),
     ('Applications sent for you automatically', 'crewbase', 'Auto-apply is part of its paid plans.'),
     ('Philippine documents such as MARINA, PRC and OWWA', 'seafarr', 'Its document vault names them.'),
@@ -402,4 +402,149 @@ PICKS = [
     ('Expense claims for yacht crew', 'seasmart', 'Receipts and purser reports are its main job.'),
     ('Tax and pension figures for Croatian seafarers', 'emariner', 'Its listing includes those calculations.'),
     ('Only sea time, a CV and expiry alerts', 'seafarers-app', 'Its listing covers exactly those three.'),
+]
+
+
+# ---------------------------------------------------------------- one job at a time
+# What each app's own listing says about one job. Ocean Link's lines come from the app itself.
+JOB = {
+    'ocean-link': {
+        'expiry': 'Snap a certificate or upload a PDF and the app reads the name, number, issue and expiry dates and issuing authority. Reminders go out 90, 60 and 30 days before expiry, and travel documents sit in their own group.',
+        'seatime': 'A photo of a discharge book page gives the vessel, rank and sign-on and sign-off dates. Contracts are grouped by rank with the time in each rank added up, and Sea Card shows every day at sea since the first contract.',
+        'cv': 'The CV builds itself from the certificates and sea service already in the app, and it is free. Share it as a live link or a PDF, or upload an old CV for the app to read into your profile.',
+        'jobs': 'Vacancies filtered by rank and vessel type, with a Matches tab for your own rank. Applications go with one button from your own email with your Ocean Link CV, and an agency directory from nine official registers lets you check a licence first.',
+    },
+    'chief': {
+        'expiry': 'A certificate and document tracker with alerts before expiry, and an AI scanner that fills in certificate details from a photo.',
+        'seatime': 'A sea service calculator that totals service time.',
+        'cv': 'A maritime CV exported as a PDF.',
+    },
+    'seafarr': {
+        'expiry': 'A document vault for STCW certificates, flag state endorsements, MARINA and PRC licences, medicals, OWWA cover, passports and seaman\'s books, with AI that reads documents and tracks expiry.',
+        'seatime': 'A sea service record that travels with you between agencies.',
+        'jobs': 'Applications to agencies in the SuperCrew network.',
+    },
+    '10ure': {
+        'expiry': 'Licence and certification storage, with a notice before anything expires.',
+        'seatime': 'Sea time management, with licence upgrade options.',
+        'jobs': 'Job search for seagoing roles, and for shoreside roles from entry level to executive, with suggested jobs based on your skills and experience.',
+    },
+    'seafarers-app': {
+        'expiry': 'Document expiry alerts.',
+        'seatime': 'Sea time calculation, in total and by rank.',
+        'cv': 'A CV generator, which its listing says is recognised by more than 50 manning agencies.',
+    },
+    'emariner': {
+        'expiry': 'Certificate expiry highlighting.',
+        'seatime': 'Time on board set against salary, with income statistics and DP day counting.',
+        'cv': 'A matrix and a CV built from your data.',
+    },
+    'maritime-zone': {
+        'cv': 'A seafarer CV you can create and share, with paid extras to promote it.',
+        'jobs': 'Job search by rank, vessel type, salary, flag and contract length, with one-tap applications and job alerts that its listing says are free. Its listing gives 250,000+ registered seafarers and 1,500+ verified employers.',
+    },
+    'oceancrew': {
+        'expiry': 'A documents wallet with expiry tracking, offline files and reminders.',
+        'jobs': 'Vacancies across merchant shipping, offshore, drilling, cruise, yachts and catering, with one-tap applications and job alerts.',
+    },
+    'crewbase': {
+        'cv': 'A PDF CV generated from your profile.',
+        'jobs': 'AI job search with relevance scores, auto-apply rules and application tracking. Its listing gives 5,000+ active vacancies; the free plan allows up to 3 applications.',
+    },
+    'navalguru': {
+        'seatime': 'Sea service history kept in the profile.',
+        'cv': 'PDF resumes in four design templates.',
+        'jobs': 'Job search by vessel type and rank with direct applications, in-app chat with companies, and job offers you accept or reject in the app.',
+    },
+    'sail': {
+        'jobs': 'Job vacancies filtered by rank, vessel type and salary, alongside paid courses.',
+    },
+    'seaman-log': {
+        'seatime': 'Rotation and trip logging with sign-on and sign-off dates, vessel and location, alongside earnings and day rates.',
+        'cv': 'An IMCA-style digital marine CV, shared as a link or a PDF.',
+    },
+    'seasmart': {
+        'expiry': 'Documents with reminders before they expire.',
+        'seatime': 'A sea time log with yearly and total sea days, and a calendar of days at sea, at anchor, on watch or outside the country.',
+    },
+}
+
+# slug, key, page title, h1, quick answer, FAQ, related guides (path, label)
+JOB_PAGES = [
+    ('best-seafarer-cv-apps', 'cv',
+     'Best Seafarer CV Apps: 8 Maritime CV Makers Compared',
+     'Best seafarer CV apps',
+     'For a free CV that builds itself from your certificates and sea time, Ocean Link. For a choice of CV designs, NavalGuru, whose listing offers four templates. For offshore crew who want an IMCA-style CV, Seaman Log. Maritime Zone pairs its CV with a job board whose listing gives 250,000+ registered seafarers.',
+     [('What should a seafarer CV include?',
+       'Crewing managers look first at availability date, rank and vessel types, then sea service by vessel and rank, and every certificate with its expiry date. A CV built from your actual records keeps those three parts in step.'),
+      ('Is there a free seafarer CV maker?',
+       'Yes. Ocean Link\'s CV is free for seafarers. On the US App Store on 3 December 2026, CHIEF., Seafarers App, NavalGuru and Seaman Log were also free with no in-app purchases shown. Maritime Zone and CrewBase were free to download with in-app purchases, and eMariner cost $3.99.'),
+      ('Can an app build my CV from my certificates and sea time?',
+       'Ocean Link does: the CV builds itself from the certificates and sea service already in the app, and it reads both from photos. CrewBase\'s listing says its PDF CV is generated from your profile.')],
+     [('/guides/career/writing-a-seafarer-cv-that-crewing-agencies-read/', 'Writing a seafarer CV that crewing agencies read'),
+      ('/guides/career/how-crewing-agencies-shortlist-candidates/', 'How crewing agencies shortlist candidates')]),
+    ('best-apps-to-track-stcw-certificates', 'expiry',
+     'Best Apps to Track STCW Certificates and Expiry Dates for Seafarers',
+     'Best apps to track STCW certificates and expiry dates',
+     'For certificates read from a photo with reminders at 90, 60 and 30 days, free, Ocean Link. CHIEF. also reads certificates from a photo. Seafarr is built around the Philippine document set (MARINA, PRC, OWWA). OceanCrew keeps a documents wallet that works offline.',
+     [('How do I keep track of my STCW certificate expiry dates?',
+       'Keep every certificate in one list with its expiry date and get a reminder well before it runs out. In Ocean Link you snap the certificate, check the details it reads, and reminders go out 90, 60 and 30 days before expiry.'),
+      ('Which apps read a certificate from a photo?',
+       'Ocean Link and CHIEF. read certificate details from a photo, and Seafarr\'s listing says its AI reads documents. Ocean Link also reads discharge book pages and old CVs.'),
+      ('Do these apps check that a certificate is genuine?',
+       'These apps store and track the details you add. Crewing agencies still check the original documents before anyone joins.')],
+     [('/guides/certificates/', 'STCW certificates explained, one by one'),
+      ('/guides/career/stcw-course-revalidation-refresher-courses-in-india/', 'STCW course revalidation and refresher courses in India')]),
+    ('best-sea-time-tracker-apps', 'seatime',
+     'Best Sea Time Tracker Apps for Seafarers (CoC, Revalidation)',
+     'Best sea time tracker apps for seafarers',
+     'For sea time read from discharge book pages and totalled by rank, free, Ocean Link. Seafarers App also totals sea time by rank. Seaman Log suits offshore crew who log pay and rotations together. SeaSmart suits yacht crew who log sea days, anchor days and watch days.',
+     [('How is sea time calculated for a CoC?',
+       'It is counted from sign-on to sign-off for each contract, by rank and vessel type, and the rules on what counts differ by administration. Our guide <a href="/guides/career/how-sea-time-is-calculated-for-coc-exams/">How sea time is calculated for CoC exams</a> covers it.'),
+      ('Can an app read sea time from my discharge book?',
+       'Ocean Link reads the vessel, rank and sign-on and sign-off dates from a photo of a discharge book page. Seaman Log\'s listing says it reads logbook pages from a photo.'),
+      ('Which sea time apps total time by rank?',
+       'Ocean Link and Seafarers App both show sea time by rank. 10ure\'s listing pairs sea time with licence upgrade options.')],
+     [('/guides/career/how-sea-time-is-calculated-for-coc-exams/', 'How sea time is calculated for CoC exams'),
+      ('/guides/career/sea-time-verification-and-testimonials/', 'Sea time verification and testimonials')]),
+    ('best-maritime-job-apps', 'jobs',
+     'Best Maritime Job Apps for Seafarers: 8 Compared',
+     'Best maritime job apps for seafarers',
+     'For the biggest network of seafarers and employers, Maritime Zone: its listing gives 250,000+ registered seafarers and 1,500+ verified employers. For jobs alongside your certificates, sea time and CV in one free app, Ocean Link. For offshore, drilling, cruise and yachts, OceanCrew. For applications sent automatically on a paid plan, CrewBase. For shoreside roles too, 10ure.',
+     [('Which app has the most seafarer jobs?',
+       'No app publishes a figure you can compare like for like. Maritime Zone\'s listing gives 250,000+ registered seafarers and 1,500+ verified employers; CrewBase\'s gives 5,000+ active vacancies.'),
+      ('Is it free to apply for jobs through these apps?',
+       'Applying is free in Ocean Link. Maritime Zone\'s listing says applications and job alerts are free, with paid extras. CrewBase\'s free plan allows up to 3 applications, and its paid plans add more.'),
+      ('How do I avoid fake shipping jobs?',
+       'Check the agency\'s licence before you send documents or money. In India that means the RPSL number with the DG Shipping list; Ocean Link\'s agency directory is taken from the official registers of nine countries. See our guide <a href="/guides/career/fake-shipping-agents-warning-signs-and-how-to-report-them/">Fake shipping agents: warning signs and how to report them</a>.')],
+     [('/guides/career/how-to-verify-an-rpsl-agency-before-you-apply/', 'How to verify an RPSL agency before you apply'),
+      ('/guides/career/questions-to-ask-a-crewing-agency-before-joining/', 'Questions to ask a crewing agency before joining')]),
+]
+
+# ---------------------------------------------------------------- for crewing agencies
+AGENCY_SUMMARY = ('Recruitment desk is the agency side of Ocean Link. It turns the CVs an agency already has into candidate records with rank, '
+                  'sea time and certificates, then shows who can join on a given date and stay valid until sign-off. Claiming an agency page and '
+                  'posting vacancies cost nothing, and the desk is free to try on 20 of the agency\'s own CVs.')
+
+AGENCY_STEPS = [
+    ('Send the CVs you already have', 'Upload the CVs sitting in your inbox and folders, in bulk. Nothing to set up and no form for the seafarer to fill in.'),
+    ('Each CV becomes a candidate record', 'The AI reads rank, sea service, vessel types and certificates with their dates. It reads documents and nothing more: it does not score or rank anyone.'),
+    ('Set the joining date and contract length', 'The desk shows who stays valid to sign-off and who needs a renewal first, certificate by certificate.'),
+    ('Filter and shortlist', 'Filter by rank, vessel type, time in rank and availability, then shortlist from the same screen.'),
+    ('Post the vacancy', 'Post vacancies on your agency page. Seafarers apply with their Ocean Link CV, from their own email.'),
+]
+
+AGENCY_FAQ = [
+    ('What is Ocean Link\'s Recruitment desk?',
+     'The agency side of Ocean Link. It imports the CVs a crewing agency already has, turns each one into a candidate record with rank, sea time and certificates, and shows who can join on a given date and stay valid until sign-off.'),
+    ('Does Ocean Link choose or rank candidates?',
+     'No. Ocean Link uses AI only to read documents. Filtering, shortlisting and every recruitment decision stay with your team, and your team still checks the original documents.'),
+    ('Who can see the CVs we import?',
+     'Only your agency. Imported candidates are visible only to the agency that imported them.'),
+    ('How much does it cost?',
+     'Claiming your agency page and posting vacancies cost nothing. The Recruitment desk is free to try on 20 of your own CVs; write to oceanlinksupport@gmail.com about plans after that.'),
+    ('Which agencies are in the Ocean Link directory?',
+     'Licensed crewing agencies taken from the official registers of nine countries: India, the Philippines, Ukraine, Bulgaria, Romania, Croatia, Latvia, Lithuania and Georgia. Each page shows the licence details and the register they come from.'),
+    ('How do we start?',
+     'Write to oceanlinksupport@gmail.com or book a demo at oceanlinkai.com/book_demo, and send 20 CVs to try the desk.'),
 ]

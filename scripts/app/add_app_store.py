@@ -21,9 +21,9 @@ CSS_OLD = '.cta{border-color:#00E5FF40;text-align:left}'
 CSS_NEW = CSS_OLD + '.cta .btn{margin:0 6px 8px 0}'
 FOOT_OLD = '<footer>Ocean Link Seafarer Guides · <a href="/guides/">All guides</a> · '
 FOOT_NEW = FOOT_OLD + '<a href="/app/">About the app</a> · '
-# The header button stays one tap from a store: Google Play by default, the App Store on an iPhone.
-IOS_JS = ('<script>/*ol-store*/if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.querySelectorAll(\'.bar a.btn\')'
-          '.forEach(function(a){a.href=\'%s\'})</script>\n' % APPSTORE)
+# The header button goes to /get/, which sends iPhone to the App Store, Android to Google Play and shows both on a computer.
+BAR_OLD = '<a class="btn" href="%s">Get the app</a></div></div>' % PLAY
+BAR_NEW = '<a class="btn" href="/get/">Get the app</a></div></div>'
 
 
 def guide(d):
@@ -34,8 +34,7 @@ def guide(d):
         d = d.replace(CSS_OLD, CSS_NEW)
     if FOOT_NEW not in d:
         d = d.replace(FOOT_OLD, FOOT_NEW)
-    if '/*ol-store*/' not in d:
-        d = d.replace('</body></html>', IOS_JS + '</body></html>')
+    d = d.replace(BAR_OLD, BAR_NEW)
     return d
 
 
