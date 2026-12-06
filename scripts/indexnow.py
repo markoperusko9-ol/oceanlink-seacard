@@ -15,8 +15,9 @@ SKIP = ('media/', 'social/', 'content/', 'scripts/', '.github/', 'assets/')
 
 
 def url_for(path):
-    if not path.endswith('.html') or path.startswith(SKIP) or os.path.basename(path).startswith('_'):
-        return None
+    name = os.path.basename(path)
+    if not path.endswith('.html') or path.startswith(SKIP) or name.startswith('_') or re.fullmatch(r'google[0-9a-f]+\.html', name):
+        return None  # not a page: build files, drafts, search console verification files
     if path == 'index.html':
         return 'https://%s/' % HOST
     if path.endswith('/index.html'):
