@@ -27,6 +27,7 @@ jobs:
           sparse-checkout: |
             robots.txt
             sitemap.xml
+            sitemap-jobs.xml
             guides/sitemap.xml
             tools/sitemap.xml
             app/sitemap.xml
