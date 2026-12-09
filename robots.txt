@@ -8,3 +8,5 @@ Sitemap: https://card.oceanlinkai.com/guides/sitemap.xml
 Sitemap: https://card.oceanlinkai.com/tools/sitemap.xml
 
 Sitemap: https://card.oceanlinkai.com/app/sitemap.xml
+
+Sitemap: https://card.oceanlinkai.com/sitemap-jobs.xml

@@ -43,7 +43,9 @@ def changed_urls():
     files = set()
     for c in commits:
         files.update(c.get('added', []) + c.get('modified', []))
-    return [u for u in map(url_for, sorted(files)) if u]
+    urls = [u for u in map(url_for, sorted(files)) if u]
+    # A merged pull request arrives as a merge commit whose file lists are empty: send everything instead.
+    return urls or sitemap_urls()
 
 
 def submit(urls):
