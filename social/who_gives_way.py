@@ -312,7 +312,7 @@ def answer_layer(sc):
     return im
 
 
-def end_layer():
+def end_layer(sub='Full lesson and quiz in the Learn tab'):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([70, 430, 1010, 1290], radius=22, fill=(8, 9, 12, 246), outline=(255, 255, 255, 40), width=2)
     k = 9.5; ox, oy = (W - 32 * k) / 2, 520
@@ -321,7 +321,7 @@ def end_layer():
         d.rounded_rectangle([ox + x * k, oy + y * k, ox + (x + s) * k, oy + (y + s) * k], radius=r * k, fill=col)
     f = F(84); a, b = 'OCEAN ', 'LINK'; tw = f.getlength(a + b); x = (W - tw) / 2
     d.text((x, 850), a, font=f, fill=(242, 244, 247, 255)); d.text((x + f.getlength(a), 850), b, font=f, fill=CYAN + (255,))
-    s = 'Full lesson and quiz in the Learn tab'; f2 = F(44, True)
+    s = sub; f2 = F(44, True)
     d.text(((W - f2.getlength(s)) / 2, 982), s, font=f2, fill=(201, 206, 214, 255))
     d.rounded_rectangle([138, 1090, 942, 1194], radius=10, fill=CYAN + (255,))
     s = 'Free on App Store & Google Play'; f3 = F(40); a3, d3 = f3.getmetrics()
