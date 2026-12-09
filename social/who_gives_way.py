@@ -5,6 +5,8 @@
   python3 social/who_gives_way.py <scenario> <footage.mp4> <out_dir> [seed] [start_s] [slow]
 
 scenario   crossing (Rule 15) | head-on (Rule 14) | overtaking (Rule 13) | stand-on (Rules 15 and 17) | fog (Rule 19)
+           overtaken (Rule 13, she comes up on your quarter) | doubt (Rule 14, head-on or crossing?)
+           no-action (Rule 17, the give-way ship does nothing) | fog-quarter (Rule 19, target abaft your beam)
 footage    real ship clip for the hook; start_s = where to start in it, slow = 2 plays it at half speed
            (short 60 fps clips need slowing to fill the 3.2 s hook)
 
@@ -81,6 +83,9 @@ OWN_A, OWN_B = (540, 1560), (540, 1040)  # your own approach in the crossing sce
 # a ship from your port side that alters to starboard and passes astern of you
 PORT_TGT = track((-235, 720), (245, 720), bez((245, 720), (300, 720), (340, 780), (350, 880)),
                  bez((350, 880), (358, 960), (430, 1000), (560, 1000)), [(560, 1000), (1700, 1000)], k=2.2)
+# a faster ship coming up from 36 deg abaft your starboard beam on a steady bearing (you make half her speed)
+SLOW_A, SLOW_B = (540, 1280), (540, 1000)
+QTR_A, QTR_B = (1100, 1690), (820, 1205)
 # box = side of the countdown box in the plan view, lab = side of the OTHER SHIP label (None = above her)
 SC = {
     'crossing': dict(
@@ -140,6 +145,50 @@ SC = {
         own=track(OWN_A, OWN_B, bez((540, 1040), (540, 930), (640, 900), (730, 840)),
                   bez((730, 840), (790, 800), (810, 740), (810, 640)), [(810, 640), (810, -900)], k=2.2),
         tgt=PORT_TGT,
+    ),
+    'overtaken': dict(
+        rule='COLREG Rule 13',
+        hook=[('Faster ship on your', 'S'), ('QUARTER', 'K'), ('Who keeps clear?', 'S')],
+        pin='On your starboard quarter. Who keeps clear?',
+        answer='SHE DOES.',
+        why=['More than 22.5° abaft your beam she is', 'overtaking, not crossing. She keeps', 'clear. You hold course and speed.'],
+        risk=True, box='l', lab=None, lab_dx=120, sector='own', note='More than 22.5° abaft your beam',
+        own=track(SLOW_A, SLOW_B, [(540, 1000), (540, -900)], k=2.2),
+        tgt=track(QTR_A, QTR_B, bez(QTR_B, (790, 1153), (900, 1060), (900, 960)), [(900, 960), (900, -900)], k=2.2),
+    ),
+    'doubt': dict(
+        rule='COLREG Rule 14',
+        hook=[('Fine on your bow.', 'S'), ('HEAD-ON', 'K'), ('or crossing?', 'S')],
+        pin='Fine on your starboard bow. Head-on or crossing?',
+        answer='HEAD-ON.',
+        why=['If you are in any doubt, assume it is', 'head-on. Both alter course to starboard', 'and pass port to port.'],
+        risk=True, box='l', lab='r',
+        own=Track([(0, T_ANS, [(540, 1525), (540, 960)]),
+                   (T_ANS, 12.4, bez((540, 960), (540, 860), (700, 840), (700, 700))),
+                   (12.4, T_ALL, [(700, 700), (700, 300)])]),
+        tgt=Track([(0, T_ANS, [(705, -73), (590, 480)]),
+                   (T_ANS, 12.4, bez((590, 480), (572, 568), (380, 600), (380, 740))),
+                   (12.4, T_ALL, [(380, 740), (380, 1140)])]),
+    ),
+    'no-action': dict(
+        rule='COLREG Rule 17',
+        hook=[('She must give way.', 'S'), ('NOT TURNING', 'K'), ('Keep standing on?', 'S')],
+        pin="She's on your port bow and not altering. Stand on?",
+        answer='NO. ACT.',
+        why=['Once it is clear she is not acting, you', 'may manoeuvre. Do not turn to port for', 'a ship on your own port side.'],
+        risk=True, box='r', lab=None, note='Bearing steady · she is not altering',
+        own=track(OWN_A, OWN_B, bez((540, 1040), (540, 950), (610, 890.75), (700, 920)), [(700, 920), (1500, 1180)], k=2.2),
+        tgt=track((-235, 720), (245, 720), [(245, 720), (1700, 720)], k=2.2),
+    ),
+    'fog-quarter': dict(
+        rule='COLREG Rule 19',
+        hook=[('Thick fog. Radar target', 'S'), ('ABAFT', 'K'), ('your beam. Turn where?', 'S')],
+        pin='Fog. Target on your starboard quarter. Turn which way?',
+        answer='TO PORT.',
+        why=['Not in sight, so the overtaking rule', 'does not apply. Avoid turning towards', 'a ship abeam or abaft your beam.'],
+        risk=True, box='l', lab=None, lab_dx=150, fog=True, tgt_name='RADAR TARGET', note='Radar only · closing from your quarter',
+        own=track(SLOW_A, SLOW_B, bez((540, 1000), (540, 910), (470, 840), (380, 800)), [(380, 800), (-900, 231)], k=2.2),
+        tgt=track(QTR_A, QTR_B, bez(QTR_B, (790, 1153), (880, 1070), (910, 980)), [(910, 980), (1270, -100)], k=2.2),
     ),
 }
 
@@ -293,6 +342,9 @@ def scene(sc, t, base, noise):
     wake(d, sc['own'], t); wake(d, sc['tgt'], t)
     if t < T_ANS:
         bow = lambda x, y, h, k=160: (x + math.sin(h) * k, y - math.cos(h) * k)
+        if sc.get('sector') == 'own':  # your sternlight sector: she is overtaking when she comes up from inside it
+            r = 430
+            d.pieslice([(ox - r) * S, (oy - r) * S, (ox + r) * S, (oy + r) * S], 22.5, 157.5, fill=(255, 255, 255, 34), outline=(255, 255, 255, 150), width=3 * S)
         if sc['risk']:
             dashed(d, bow(ox, oy, oh), CP, (255, 255, 255, 170), 4); dashed(d, bow(tx, ty, th), CP, (255, 255, 255, 170), 4)
             p = 0.5 + 0.5 * math.sin(t * 7); r = 26 + 10 * p
@@ -325,10 +377,12 @@ def scene(sc, t, base, noise):
     if sc['lab'] in ('l', 'r'):  # beside her, never up under the pinned question
         chip(d, (tx + (54 if sc['lab'] == 'r' else -54), max(ty - 30, 330)), lab, lfg, lbg, 32, 'l' if sc['lab'] == 'r' else 'r')
     else:
-        chip(d, (min(max(tx, 150), W - 20), ty - 104 - 150 * abs(math.cos(th))), lab, lfg, lbg, 32, 'r' if tx > W - 240 else 'c')
+        lx = tx + sc.get('lab_dx', 0)  # nudged sideways when she runs close alongside your own label
+        chip(d, (min(max(lx, 150), W - 20), ty - 104 - 150 * abs(math.cos(th))), lab, lfg, lbg, 32, 'r' if lx > W - 240 else 'c')
     if t < T_ANS:
         note = sc.get('note', 'Bearing steady · range closing' if sc['risk'] else 'More than 22.5° abaft her beam')
-        chip(d, (W / 2, 1500 - 66), note, (255, 255, 255, 255), (15, 18, 23, 225), 34, 'c')
+        nx, na = sc.get('note_at', (W / 2, 'c'))  # to one side when a ship comes up through the middle of the bottom band
+        chip(d, (nx, 1500 - 66), note, (255, 255, 255, 255), (15, 18, 23, 225), 34, na)
     return im
 
 
@@ -401,8 +455,8 @@ def render(name, footage, out, seed=3, start=0.0, slow=1.0):
     from music import make_bed
     wav = os.path.join(out, 'bed.wav'); make_bed(T_ALL, [T_HOOK, T_ANS, T_END], wav, seed)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', wav, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11',
-                    '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', os.path.join(out, 'video.mp4')], check=True)
-    os.remove(silent); os.remove(wav)
+                    '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', os.path.join(out, 'video.mp4')], check=True)
+    os.remove(silent); os.remove(wav)  # audio is written at 48 kHz: loudnorm leaves 96 kHz, above what Instagram and Facebook accept
 
 
 if __name__ == '__main__':
