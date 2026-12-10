@@ -45,6 +45,18 @@ REELS = {  # beat = (clip, start_s, seconds on screen, caption lines)
         ('w0220.mp4', 0.0, 3.0, [('"Port stay."', 'S'), ('REST?', 'K'), ('Said no seafarer ever', 'S')]),
         ('f1016.mp4', 0.5, 3.0, [('In port it is', 'S'), ('6 ON 6 OFF', 'K'), ('until she sails', 'S')]),
     ],
+    'one-day': [  # one day on board, hour by hour: the clock is the thread, the 120 days are the payoff
+        ('a0115.mp4', 0.0, 2.8, [('24 hours on an', 'S'), ('LNG TANKER', 'K'), ('in 27 seconds', 'S')]),
+        ('w0123.mp4', 0.0, 2.6, [('The phone rings at', 'S'), ('11:40', 'K'), ('Watch in 20 minutes', 'S')]),
+        ('a1011b.mp4', 0.0, 2.8, [('You take the watch at', 'S'), ('12:00', 'K'), ('The bridge is yours', 'S')]),
+        ('w0212.mp4', 0.0, 2.6, [('First things first:', 'S'), ('COFFEE', 'K'), ('Then radar, then position', 'S')]),
+        ('a1011c.mp4', 0.3, 2.8, [('Traffic on the radar at', 'S'), ('14:00', 'K'), ('Who gives way? Your call', 'S')]),
+        ('w0122.mp4', 1.6, 1.6, [('16:00. Watch over.', 'S'), ('PAPERWORK', 'K'), ('Charts, logs, checklists', 'S')]),
+        ('a0319.mp4', 0.0, 2.8, [('Deck round at', 'S'), ('17:30', 'K'), ('The deck never sleeps', 'S')]),
+        ('w0220.mp4', 0.0, 2.8, [('In port it gets harder:', 'S'), ('6 ON 6 OFF', 'K'), ('Cargo watch, day and night', 'S')]),
+        ('f1016.mp4', 0.5, 2.8, [('Still going at', 'S'), ('00:00', 'K'), ('The ship does not stop', 'S')]),
+        ('w0401.mp4', 0.0, 1.9, [('Now do that for', 'S'), ('120 DAYS', 'K'), ('Then: bags packed. Home.', 'S')]),
+    ],
     'sign-off': [
         ('w0401.mp4', 0.0, 1.9, [('Bags packed.', 'S'), ('SIGN-OFF', 'K'), ('tomorrow morning', 'S')]),
         ('a1011a.mp4', 2.4, 3.0, [('Office: "Your reliever', 'S'), ('MISSED', 'K'), ('his flight." One more week', 'S')]),
@@ -70,15 +82,9 @@ def clip_frames(path, start, n):
 
 def render(name, out, seed=5):
     beats = REELS[name]; os.makedirs(out, exist_ok=True)
-    shots, cuts, t = [], [], 0.0
-    for bi, (clip, start, secs, lines) in enumerate(beats):
-        n = int(round(secs * g.FPS)); fr = clip_frames(os.path.join(FOOT, clip), start, n); lay = g.hook_layer(lines)
-        shots += [(f, lay, 1.0 if bi == 0 else min(1.0, (i + 1) / 4)) for i, f in enumerate(fr[:n])]  # later captions snap in over 4 frames
-        t += secs; cuts.append(t)
-    end, back = g.end_layer(SUB), shots[-1][0].filter(ImageFilter.GaussianBlur(16))
-    total = t + T_END; silent = os.path.join(out, 'silent.mp4')
+    silent = os.path.join(out, 'silent.mp4')
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (g.W, g.H), '-r', str(g.FPS), '-i', '-',
-                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', silent], stdin=subprocess.PIPE)
+                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p', silent], stdin=subprocess.PIPE)
 
     def put(im, layer, a):
         im = im.convert('RGBA'); c = layer
@@ -86,14 +92,21 @@ def render(name, out, seed=5):
             c = layer.copy(); c.putalpha(c.getchannel('A').point(lambda v: int(v * a)))
         im.alpha_composite(c); return im.convert('RGB')
 
-    for i, (f, lay, a) in enumerate(shots):
-        im = put(f, lay, a)
-        if i == 6:
-            im.save(os.path.join(out, 'cover.jpg'), quality=90)
-        enc.stdin.write(im.tobytes())
+    cuts, t, k, back = [], 0.0, 0, None
+    for bi, (clip, start, secs, lines) in enumerate(beats):  # one beat in memory at a time: a long reel does not fit otherwise
+        n = int(round(secs * g.FPS)); fr = clip_frames(os.path.join(FOOT, clip), start, n); lay = g.hook_layer(lines)
+        for i, f in enumerate(fr[:n]):
+            im = put(f, lay, 1.0 if bi == 0 else min(1.0, (i + 1) / 4))  # later captions snap in over 4 frames
+            if k == 6:
+                im.save(os.path.join(out, 'cover.jpg'), quality=90)
+            enc.stdin.write(im.tobytes()); k += 1
+        back = fr[n - 1]; del fr
+        t += secs; cuts.append(round(t, 3))
+    end, back = g.end_layer(SUB), back.filter(ImageFilter.GaussianBlur(16))
     for i in range(int(round(T_END * g.FPS))):
         enc.stdin.write(put(back, end, min(1.0, (i + 1) / 9)).tobytes())
     enc.stdin.close(); enc.wait()
+    total = t + T_END
     from music import make_bed
     wav = os.path.join(out, 'bed.wav'); make_bed(total, cuts, wav, seed)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', wav, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11',

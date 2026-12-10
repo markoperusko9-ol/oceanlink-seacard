@@ -39,7 +39,7 @@ def make_bed(duration, cuts, out_wav, seed=1):
         buf[i:j] += g * sig[:j - i]
 
     def env(n, att, rel):
-        e = np.ones(n); a = int(att * SR); r = int(rel * SR)
+        e = np.ones(n); a = min(int(att * SR), n); r = min(int(rel * SR), n)  # a note shorter than its own fade (odd cut times) used to crash here
         if a: e[:a] = np.linspace(0, 1, a)
         if r: e[-r:] *= np.linspace(1, 0, r)
         return e
