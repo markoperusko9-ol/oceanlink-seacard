@@ -11,8 +11,8 @@ Rules for editing the rival entries:
 
 CHECKED = '2026-12-06'          # day the rival listings were read
 CHECKED_TEXT = '6 December 2026'
-UPDATED = '2026-12-06'          # dateModified for the pages
-UPDATED_TEXT = '6 December 2026'
+UPDATED = '2026-12-14'          # dateModified for the pages
+UPDATED_TEXT = '14 December 2026'
 
 PLAY = 'https://play.google.com/store/apps/details?id=com.oceanlinkai.app'
 APPSTORE = 'https://apps.apple.com/app/ocean-link-ai/id6832347519'

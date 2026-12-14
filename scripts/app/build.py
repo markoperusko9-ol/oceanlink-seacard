@@ -115,7 +115,7 @@ def page(path, title, desc, graph, body, og_type='article'):
            '<a class="btn" href="/get/">Get the app</a></div></div>\n' % LOGO)
     foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="/app/best-apps-for-seafarers/">Seafarer apps compared</a> · '
             '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · '
-            '<a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · <a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · '
+            '<a href="/seafarer-jobs-report/">Jobs report</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · <a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · '
             '<a href="mailto:%s">%s</a><br>Page updated %s.<span class="tm">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></footer>\n</body></html>\n' % (C.WEB, C.EMAIL, C.EMAIL, C.UPDATED_TEXT))
     out = os.path.join(ROOT, path.strip('/'), 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -195,7 +195,8 @@ def app_page():
 
     b.append('<h2 id="free-on-the-web">Free on the web, no account needed</h2><p>Ocean Link also publishes reference material that anyone can open in a browser.</p>'
              '<div class="grid"><a href="/guides/">Seafarer Guides<small>%d guides on COLREGs, ranks, STCW certificates, vessel types, ship systems and more, each with a quiz</small></a>'
-             '<a href="/tools/">Seafarer Tools<small>%d calculators: true wind, CPA and TCPA, squat and UKC, compass error, draft survey and more</small></a></div>' % (guides, tools))
+             '<a href="/tools/">Seafarer Tools<small>%d calculators: true wind, CPA and TCPA, squat and UKC, compass error, draft survey and more</small></a>'
+             '<a href="/seafarer-jobs-report/">Seafarer Jobs Report<small>Open vacancies in India by rank and ship type, and the pay agencies show. Recounted every week</small></a></div>' % (guides, tools))
 
     b.append('<h2 id="agencies">For crewing agencies</h2><p>Recruitment desk is the agency side of Ocean Link. It answers the question a crewing manager '
              'asks first: who can join on this date and stay valid until sign-off?</p><ul>%s</ul><figure class="wide">%s<figcaption>Recruitment desk in Ocean Link. '
