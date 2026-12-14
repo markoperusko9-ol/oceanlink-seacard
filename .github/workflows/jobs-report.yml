@@ -1,0 +1,69 @@
+# Seafarer jobs report: weekly recount of the vacancies open on Ocean Link (card.oceanlinkai.com/seafarer-jobs-report/).
+# The build script refuses to write a short or broken download, and the checks must pass before anything is committed,
+# so a bad day leaves last week's page in place.
+# Commits pushed with GITHUB_TOKEN do not start a GitHub Pages build or the IndexNow workflow on their own, so the last steps do both.
+# GitHub's scheduler sometimes drops a run, so it checks every day and recounts once the last count is 7 days old:
+# a missed or failed day is picked up the next day.
+name: Seafarer jobs report
+
+on:
+  schedule:
+    - cron: '41 4 * * *'   # 04:41 UTC every day; recounts only when the last count is 7 or more days old
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: jobs-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Is a new count due?
+        id: due
+        run: |
+          last=$(python3 -c "import json; print(json.load(open('seafarer-jobs-report/data.json'))['date'])")
+          age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 86400 ))
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$age" -ge 7 ]; then echo run=yes >> "$GITHUB_OUTPUT"; else echo "Last count $last, $age days ago"; echo run=no >> "$GITHUB_OUTPUT"; fi
+
+      - name: Count the open vacancies and rebuild the page
+        if: steps.due.outputs.run == 'yes'
+        run: python3 scripts/jobs/build_report.py
+
+      - name: Check the numbers
+        if: steps.due.outputs.run == 'yes'
+        run: python3 scripts/jobs/check_report.py
+
+      - name: Commit and publish
+        id: publish
+        if: steps.due.outputs.run == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git add seafarer-jobs-report sitemap.xml
+          if git diff --cached --quiet; then echo 'No change'; exit 0; fi
+          git commit -m 'Seafarer jobs report: weekly recount'
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push; then ok=1; break; fi
+            sleep 10
+          done
+          [ "$ok" = 1 ] || { echo 'Could not publish after 3 tries'; exit 1; }
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          echo pushed=yes >> "$GITHUB_OUTPUT"
+
+      - name: Tell Bing the page changed (IndexNow)
+        if: steps.publish.outputs.pushed == 'yes'
+        continue-on-error: true
+        run: |
+          sleep 150
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import indexnow; indexnow.submit(['https://card.oceanlinkai.com/seafarer-jobs-report/'])"
