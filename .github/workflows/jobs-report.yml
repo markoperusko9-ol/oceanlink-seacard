@@ -2,6 +2,7 @@
 # The build script refuses to write a short or broken download, and the checks must pass before anything is committed,
 # so a bad day leaves last week's page in place.
 # Commits pushed with GITHUB_TOKEN do not start a GitHub Pages build or the IndexNow workflow on their own, so the last steps do both.
+# Started by hand with "test_only" ticked, it counts and checks on GitHub's servers but publishes nothing.
 # GitHub's scheduler sometimes drops a run, so it checks every day and recounts once the last count is 7 days old:
 # a missed or failed day is picked up the next day.
 name: Seafarer jobs report
@@ -10,6 +11,11 @@ on:
   schedule:
     - cron: '41 4 * * *'   # 04:41 UTC every day; recounts only when the last count is 7 or more days old
   workflow_dispatch:
+    inputs:
+      test_only:
+        description: 'Count and check only. Publish nothing.'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -43,7 +49,7 @@ jobs:
 
       - name: Commit and publish
         id: publish
-        if: steps.due.outputs.run == 'yes'
+        if: steps.due.outputs.run == 'yes' && inputs.test_only != true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
