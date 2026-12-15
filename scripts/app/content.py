@@ -24,7 +24,7 @@ EMAIL = 'oceanlinksupport@gmail.com'
 SUMMARY = ('Ocean Link is a free career app for merchant seafarers. It keeps certificates, sea time, a professional CV '
            'and job applications in one place, and fills in the records from a photo of a certificate or a discharge book page. '
            'It also has an agency directory, crew ratings and a wage check, short lessons with quizzes and a seafarer network. '
-           'It runs on Android, iPhone and in any browser, and was built by a serving 2nd Officer on LNG tankers.')
+           'It runs on Android, iPhone and in any browser, and was built by a serving Chief Officer on LNG tankers.')
 
 KEY_FACTS = [
     ('Name', 'Ocean Link. The app is listed as <strong>Ocean Link AI</strong> on Google Play and the App Store.'),
@@ -33,7 +33,7 @@ KEY_FACTS = [
     ('Where it runs', 'Android (Google Play), iPhone (App Store) and any browser at oceanlinkai.com.'),
     ('What is in it', 'Certificate manager, sea time tracker, Sea Card, digital CV, job board, agency directory, crew ratings and wage check, lessons, and the SeaFeed network with chat.'),
     ('How records are added', 'From a photo or PDF. The app reads the document and the seafarer checks every field before saving.'),
-    ('Founder', 'Marko Peruško, a serving 2nd Officer on LNG tankers.'),
+    ('Founder', 'Marko Peruško, a serving Chief Officer on LNG tankers.'),
     ('Downloads', 'Passed 1,000 on Google Play in November 2026.'),
     ('Language', 'English.'),
     ('Contact', '<a href="mailto:%s">%s</a>' % (EMAIL, EMAIL)),
@@ -142,7 +142,7 @@ FAQ = [
     ('What can crewing agencies do with Ocean Link?',
      'Agencies can claim their page and post vacancies at no cost. The Recruitment desk imports the CVs an agency already has, turns each one into a candidate record with rank, sea time and certificates, and shows who stays valid until sign-off for a given joining date. It is free to try on 20 CVs.'),
     ('Who built Ocean Link?',
-     'Ocean Link was founded by Marko Peruško, a serving 2nd Officer on LNG tankers, who built it while at sea. It passed 1,000 downloads on Google Play in November 2026.'),
+     'Ocean Link was founded by Marko Peruško, a serving Chief Officer on LNG tankers, who built it while at sea. It passed 1,000 downloads on Google Play in November 2026.'),
     ('Is Ocean Link the same as Ocean Link AI?',
      'Yes. Ocean Link is the product and Ocean Link AI is the name it is listed under on Google Play and the App Store. The website is oceanlinkai.com.'),
 ]

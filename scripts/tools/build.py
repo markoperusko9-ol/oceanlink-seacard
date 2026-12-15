@@ -101,7 +101,7 @@ BAR = ('<div class="bar"><div class="in"><a class="brand" href="/tools/">%s<span
        '<a class="btn" href="/get/">Get the app</a></div></div>\n' % LOGO)
 
 CTA = ('<div class="card cta"><div class="label">Ocean Link — free for seafarers</div><h3>Your career in one app</h3>'
-       '<p>Keep your certificates, sea time and CV in one place, and apply for jobs for your rank with one tap. Built by a serving 2nd Officer.</p>'
+       '<p>Keep your certificates, sea time and CV in one place, and apply for jobs for your rank with one tap. Built by a serving Chief Officer.</p>'
        '<div class="feat">Certificate manager with expiry alerts · Sea time tracker · Free professional CV · Jobs for your rank · One-tap apply · Micro-lessons &amp; quizzes · Seafarer network (SeaFeed) · Crew messaging</div>'
        '<a class="btn" href="%s">Get it on Google Play</a> <a class="btn" href="%s">Download on the App Store</a> '
        '<a class="btn ghost" href="https://oceanlinkai.com">Open oceanlinkai.com</a></div>' % (PLAY, APPSTORE))

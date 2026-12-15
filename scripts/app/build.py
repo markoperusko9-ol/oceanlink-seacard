@@ -82,7 +82,7 @@ def ld(obj):
 
 def org():
     return {'@type': 'Organization', '@id': ORG_ID, 'name': 'Ocean Link', 'alternateName': 'Ocean Link AI', 'url': C.WEB + '/',
-            'email': C.EMAIL, 'founder': {'@type': 'Person', 'name': 'Marko Peruško', 'jobTitle': '2nd Officer'},
+            'email': C.EMAIL, 'founder': {'@type': 'Person', 'name': 'Marko Peruško', 'jobTitle': 'Chief Officer'},
             'sameAs': [C.PLAY, C.APPSTORE, C.LINKEDIN, C.INSTAGRAM]}
 
 
@@ -205,10 +205,10 @@ def app_page():
 
     b.append('<h2 id="privacy">Privacy and how AI is used</h2><ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in C.PRIVACY))
 
-    b.append('<h2 id="founder">Who built it</h2><p>Ocean Link was founded by Marko Peruško, a serving 2nd Officer on LNG tankers. He built it while at sea, '
+    b.append('<h2 id="founder">Who built it</h2><p>Ocean Link was founded by Marko Peruško, a serving Chief Officer on LNG tankers. He built it while at sea, '
              'to fix two problems he had lived through himself: retyping the same career details for every agency, and certificates that expire without warning.</p>'
              '<blockquote>As a fresh 3rd Officer I typed the same details into about 50 agency websites by hand. Later, certificates expired on board without me '
-             'noticing until just before joining. Ocean Link is the tool I needed then.<cite>Marko Peruško, 2nd Officer and founder, Ocean Link</cite></blockquote>'
+             'noticing until just before joining. Ocean Link is the tool I needed then.<cite>Marko Peruško, Chief Officer and founder, Ocean Link</cite></blockquote>'
              '<p>Ocean Link passed 1,000 downloads on Google Play in November 2026. <a href="/press/">Read the press release</a>.</p>')
 
     b.append('<h2 id="compare">How it compares</h2><p>Ocean Link is not the only app for seafarers. We read the store listings of %d others and set out what each one offers.</p>'

@@ -47,7 +47,7 @@ Stories: every slot is also posted as an Instagram + Facebook Story 30 min after
 - **Sea life** (entertain): relatable humour, watch life, sign-off, ship Wi-Fi, mess food, shipmates. No faces, no ship or company names.
 - **Know-how** (educate): COLREGs, STCW/certificate validity, sign-off paperwork, CV and interview tips for crewing agencies.
 - **Ocean Link** (sell, soft): Sea Card, certificate tracker, CV in one tap, sea time tracker, Learn tab COLREG quizzes, licensed agencies (RPSL) shown in the app.
-- **Founder** (trust): built at sea by a serving 2nd Officer.
+- **Founder** (trust): built at sea by a serving Chief Officer.
 - **Community** (engage): questions and polls that get seafarers commenting.
 
 ## Hard rules
@@ -61,7 +61,7 @@ Stories: every slot is also posted as an Instagram + Facebook Story 30 min after
 - Never post job vacancies or anything that looks like advertising another agency's vacancy (legal demand from Danica, Sept 2026).
 - No invented numbers: no user counts, success rates, salaries or testimonials. No made-up quotes from real people.
 - No AI-generated faces or people; no real people's faces; no ship names, company names or logos other than Ocean Link.
-- Wording: rank is "2nd Officer"; certificates are **snapped**, not "scanned"; never call the app "beta"; app is live on the App Store and Google Play (iPhone since 2 Dec 2026): always name both stores, never Google Play alone (Marko, 2 Dec 2026).
+- Wording: rank is "Chief Officer"; certificates are **snapped**, not "scanned"; never call the app "beta"; app is live on the App Store and Google Play (iPhone since 2 Dec 2026): always name both stores, never Google Play alone (Marko, 2 Dec 2026).
 - Founder facts that are true and usable: started as a fresh 3rd Officer with no contract in rank, typing the same details into ~50 agency websites with a weak CV; later saw certificates quietly expire onboard until a last-minute scramble before joining. Nothing beyond that.
 - Design: only the `social/slide.html` template (abyss-dark brand). Valid status = cyan #00B0D2, warning #F5A524, critical #F2555A.
 
