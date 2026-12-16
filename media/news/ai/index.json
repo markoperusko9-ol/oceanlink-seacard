@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T13:53:27Z",
+ "updated": "2026-12-16T02:49:51Z",
  "items": [
+  {
+   "source_url": "https://www.marineinsight.com/uss-abraham-lincoln-new-homeport-kitsap/",
+   "image": "https://card.oceanlinkai.com/media/news/ai/uss-abraham-lincoln-new-homeport-kitsap.jpg",
+   "added": "2026-12-16T02:49:51Z"
+  },
+  {
+   "source_url": "https://www.marineinsight.com/un-seafarers-coordination-group-armed-conflicts/",
+   "image": "https://card.oceanlinkai.com/media/news/ai/un-seafarers-coordination-group-armed-conflicts.jpg",
+   "added": "2026-12-16T02:49:50Z"
+  },
   {
    "source_url": "https://www.marineinsight.com/indian-ship-recycling-yards-european-list/",
    "image": "https://card.oceanlinkai.com/media/news/ai/indian-ship-recycling-yards-european-list.jpg",
@@ -290,16 +300,6 @@
    "source_url": "https://www.marineinsight.com/india-largest-dredger-dci-dredge-godavari-sea-trials/",
    "image": "https://card.oceanlinkai.com/media/news/ai/india-largest-dredger-dci-dredge-godavari-sea-trials.jpg",
    "added": "2026-11-30T13:49:29Z"
-  },
-  {
-   "source_url": "https://www.marineinsight.com/cargo-ship-halima-sinks-off-cuba/",
-   "image": "https://card.oceanlinkai.com/media/news/ai/cargo-ship-halima-sinks-off-cuba.jpg",
-   "added": "2026-11-30T13:49:28Z"
-  },
-  {
-   "source_url": "https://www.marineinsight.com/china-floating-bridge-taiwan-drill/",
-   "image": "https://card.oceanlinkai.com/media/news/ai/china-floating-bridge-taiwan-drill.jpg",
-   "added": "2026-11-30T13:46:15Z"
   }
  ]
 }
