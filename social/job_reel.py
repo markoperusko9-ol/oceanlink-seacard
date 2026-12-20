@@ -16,12 +16,13 @@ ITEM: {"id": "...", "seed": 3,
 
 Rules baked in (content/plan.md): counts only, never a single vacancy; no agency, ship or company names; no salaries;
 every number comes from the live job board and carries the period stamp on screen.
+Clean cuts only, no camera effects, and every cut must pass social/steady_check.py (no hand-held shake) (Marko, 20 Dec 2026).
 One beat = 0.4 s. Hook 0-7, captions 7-21, reveal 21-29, end card 8 beats: 14.8 s.
 """
 import json, os, sys
 
 HOOK, A_END, B_END, REV_END, END_BEATS = 7, 14, 21, 29, 8
-FX = [["push"], ["whip", "push"], ["punch", "push"], ["flash", "push"], ["push"]]
+FX = [[], [], [], [], []]   # clean cuts only: no zoom punches, whips, flashes or shake (Marko, 20 Dec 2026)
 
 
 def cut(c, beats, fx):

@@ -1,4 +1,4 @@
-"""Dynamic real-footage reel: beat-synced fast cuts, zoom punches, shake, whip transitions, flashes,
+"""Real-footage reel: beat-synced clean cuts (shake, punch, whip and flash effects are banned and dropped, Marko 20 Dec 2026),
 kinetic word-by-word captions, ticking counters, timestamps, original music + hit/whoosh sounds.
 
   python3 social/reel.py SPEC.json OUTDIR
@@ -92,6 +92,10 @@ def fx_frame(img, cut, i, n, nxt_whip):
     return o
 
 
+BANNED_FX = {'shake', 'punch', 'whip', 'flash'}   # Marko, 20 Dec 2026: no shaking camera or 'crappy edits' in reels
+for c in spec['cuts'] + ([spec['end']] if spec.get('end') else []):
+    bad = BANNED_FX & set(c.get('fx', []))
+    if bad: print('dropped banned effects', sorted(bad), 'from', c.get('clip')); c['fx'] = [f for f in c['fx'] if f not in BANNED_FX]
 cuts = spec['cuts']
 end = spec.get('end')
 segs = list(cuts) + ([dict(end, fx=end.get('fx', ['push']))] if end else [])
@@ -113,7 +117,7 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
                         os.path.join(out, 'v.mp4')], stdin=subprocess.PIPE)
 bad = []
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(viewport={'width': W, 'height': H})
+    b = p.chromium.launch(**({'executable_path': os.environ['CHROME']} if os.environ.get('CHROME') else {})); pg = b.new_page(viewport={'width': W, 'height': H})
     pg.goto('file://' + os.path.join(HERE, spec.get('template', 'reel.html'))); pg.wait_for_timeout(200)
     pg.evaluate('([c,e])=>setup(c,e)', [caps, endcfg])
     bad = pg.evaluate('check()')
