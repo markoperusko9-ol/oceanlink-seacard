@@ -49,8 +49,8 @@
    "cuts": [
     [
      "20260115_120950_1.mp4",
-     0.0,
-     0.5,
+     0.09,
+     0.52,
      0.5,
      1.0
     ],
@@ -62,28 +62,43 @@
      1.1
     ],
     [
-     "20260222_154251_1.mp4",
-     0.0,
-     0.35,
+     "20261011_132137_2.mp4",
+     3.0,
+     1.0,
      0.5,
      1.0
     ],
     [
      "20260319_135017_1_1.mp4",
      0.0,
-     0.25,
+     0.51,
      0.5,
      1.0
     ],
     [
-     "20261011_132137_2.mp4",
-     3.0,
-     0.875,
+     "20260115_120950_1.mp4",
+     0.09,
+     0.52,
      0.5,
      1.0
     ]
-   ]
+   ],
+   "reveal_split": [
+    [
+     "20260319_135017_1_1.mp4",
+     0.0,
+     0.51,
+     6
+    ],
+    [
+     "20260222_154251_1.mp4",
+     0.0,
+     0.51,
+     2
+    ]
+   ],
+   "end_beats": 7
   }
  ],
- "note": "v2 20 Dec 2026: re-cut with clean cuts (no effects) and only steady clips that pass social/steady_check.py; v1 had a hand-held CCR walk plus punch/whip/flash effects."
+ "note": "v3 20 Dec 2026: steady and smooth only. Every cut passes social/steady_check.py (shake) and plays at 30 fps or more (no stretched slow motion): 4K 60 fps clips at speed 0.51-0.52, 30 fps clips at speed 1. Reveal split over two clips, end card loops back to the opening shot (7 beats). v1 had a hand-held CCR walk with punch/whip/flash; v2 still stretched 60 fps clips to speed 0.25-0.35 (stutter)."
 }

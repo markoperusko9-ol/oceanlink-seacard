@@ -96,6 +96,17 @@ BANNED_FX = {'shake', 'punch', 'whip', 'flash'}   # Marko, 20 Dec 2026: no shaki
 for c in spec['cuts'] + ([spec['end']] if spec.get('end') else []):
     bad = BANNED_FX & set(c.get('fx', []))
     if bad: print('dropped banned effects', sorted(bad), 'from', c.get('clip')); c['fx'] = [f for f in c['fx'] if f not in BANNED_FX]
+def _real_fps(src):
+    n = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_packets', '-show_entries', 'stream=nb_read_packets',
+                        '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(',')[0]
+    d = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout
+    return int(n) / float(d)
+
+
+for c in spec['cuts'] + ([spec['end']] if spec.get('end') else []):   # no laggy cuts (Marko, 20 Dec 2026): never stretch a clip past its frames
+    src = find(c['clip']); f = _real_fps(src) * float(c.get('speed', 1))
+    if f < 29.5:
+        sys.exit(f"laggy cut: {c['clip']} plays at {f:.1f} fps at speed {c.get('speed', 1)}; use speed >= {29.5 / _real_fps(src):.2f} or another clip")
 cuts = spec['cuts']
 end = spec.get('end')
 segs = list(cuts) + ([dict(end, fx=end.get('fx', ['push']))] if end else [])
