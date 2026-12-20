@@ -1,0 +1,18 @@
+{"stamp": "Ocean Link job board · 7–20 Dec 2026",
+ "source": "Bubble jobpost (live), date_posted > 2026-12-06, not closed, salary ^$NNNN$ = monthly USD; counted 20 Dec 2026. 7-day window had no rank with 4+ postings showing pay (board has no postings after 15 Dec), so the 14-day window is used.",
+ "reels": [
+  {"id": "2026-12-21-pay-chief-engineer", "seed": 21,
+   "hook": [["What agencies pay a", 70, 0], ["CHIEF", 190, 1], ["ENGINEER", 190, 1], ["in the last 2 weeks", 84, 0]],
+   "pin": "Chief Engineer pay / in the last 2 weeks?",
+   "a": ["*Bulk carriers*", "*Oil tankers*", "*Chemical tankers*"],
+   "b": ["*5* jobs showed the pay", "*4* licensed agencies", "Never *pay* for a job"],
+   "word": "$9,000–12,500", "wsize": 150,
+   "label": "Chief Engineer · monthly pay advertised / 5 jobs · 4 licensed agencies",
+   "stamp": true,
+   "end": {"line": "Above or below your *last contract?*", "cta": "Free on App Store & Google Play"},
+   "cuts": [["20260115_120950_1.mp4", 0.0, 0.5, 0.5, 1.0],
+            ["20261011_132137_1.mp4", 3.0, 1.0, 0.5, 1.1],
+            ["VID-20260220-WA0014.mp4", 0.0, 1.0, 0.5, 1.05],
+            ["20260319_135017_1_1.mp4", 0.0, 0.25, 0.5, 1.0],
+            ["20261011_132137_2.mp4", 2.6, 1.0, 0.5, 1.0]]}
+ ]}
