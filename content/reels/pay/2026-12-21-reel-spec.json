@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-21-pay-chief-engineer",
+ "seed": 21,
+ "template": "hook.html",
+ "cuts": [
+  {
+   "clip": "20260115_120950_1.mp4",
+   "start": 0.0,
+   "beats": 7,
+   "speed": 0.52,
+   "x": 0.5,
+   "gamma": 1.0,
+   "fx": [
+    "push"
+   ]
+  },
+  {
+   "clip": "20261011_132111_1.mp4",
+   "start": 0.05,
+   "beats": 3.5,
+   "speed": 1.0,
+   "x": 0.5,
+   "gamma": 1.15,
+   "fx": [
+    "whip",
+    "push"
+   ]
+  },
+  {
+   "clip": "20261011_132137_1.mp4",
+   "start": 4.55,
+   "beats": 3.5,
+   "speed": 1.0,
+   "x": 0.5,
+   "gamma": 1.15,
+   "fx": [
+    "push"
+   ]
+  },
+  {
+   "clip": "20261011_132137_2.mp4",
+   "start": 0.5,
+   "beats": 5,
+   "speed": 1.0,
+   "x": 0.5,
+   "gamma": 1.05,
+   "fx": [
+    "punch",
+    "push"
+   ]
+  },
+  {
+   "clip": "20260222_154251_1.mp4",
+   "start": 0.0,
+   "beats": 2,
+   "speed": 0.5,
+   "x": 0.5,
+   "gamma": 1.0,
+   "fx": [
+    "push"
+   ]
+  },
+  {
+   "clip": "20260319_135017_1_1.mp4",
+   "start": 0.0,
+   "beats": 6.5,
+   "speed": 0.5,
+   "x": 0.5,
+   "gamma": 1.0,
+   "fx": [
+    "flash",
+    "push"
+   ]
+  },
+  {
+   "clip": "20260222_154251_1.mp4",
+   "start": 0.45,
+   "beats": 1.5,
+   "speed": 0.5,
+   "x": 0.5,
+   "gamma": 1.0,
+   "fx": [
+    "push"
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "from": 0,
+   "to": 7,
+   "style": "hook",
+   "lines": [
+    {
+     "t": "What agencies pay a",
+     "s": 70,
+     "k": false
+    },
+    {
+     "t": "CHIEF",
+     "s": 190,
+     "k": true
+    },
+    {
+     "t": "ENGINEER",
+     "s": 190,
+     "k": true
+    },
+    {
+     "t": "in the last 2 weeks",
+     "s": 84,
+     "k": false
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "to": 21,
+   "style": "pin",
+   "text": "Chief Engineer pay / in the last 2 weeks?"
+  },
+  {
+   "from": 7.0,
+   "to": 9.33,
+   "style": "cap",
+   "text": "*Bulk carriers*"
+  },
+  {
+   "from": 9.33,
+   "to": 11.67,
+   "style": "cap",
+   "text": "*Oil tankers*"
+  },
+  {
+   "from": 11.67,
+   "to": 14.0,
+   "style": "cap",
+   "text": "*Chemical tankers*"
+  },
+  {
+   "from": 14.0,
+   "to": 16.33,
+   "style": "cap",
+   "text": "*5* jobs showed the pay"
+  },
+  {
+   "from": 16.33,
+   "to": 18.67,
+   "style": "cap",
+   "text": "*4* licensed agencies"
+  },
+  {
+   "from": 18.67,
+   "to": 21.0,
+   "style": "cap",
+   "text": "Never *pay* for a job"
+  },
+  {
+   "from": 21,
+   "to": 29,
+   "style": "num",
+   "label": "Chief Engineer · monthly pay advertised / 5 jobs · 4 licensed agencies",
+   "word": "$9,000–12,500",
+   "size": 150
+  },
+  {
+   "from": 21.8,
+   "to": 29,
+   "style": "cap",
+   "text": "Ocean Link job board · 7–20 Dec 2026",
+   "size": 44,
+   "y": 1236
+  }
+ ],
+ "end": {
+  "clip": "20260115_120950_1.mp4",
+  "start": 0.0,
+  "beats": 7,
+  "speed": 0.52,
+  "x": 0.5,
+  "gamma": 1.0,
+  "fx": [
+   "push"
+  ],
+  "line": "Above or below your *last contract?*",
+  "cta": "Free on App Store & Google Play",
+  "scrim": 0.5
+ }
+}
