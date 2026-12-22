@@ -34,7 +34,7 @@ KEY_FACTS = [
     ('What is in it', 'Certificate manager, sea time tracker, Sea Card, digital CV, job board, agency directory, crew ratings and wage check, lessons, and the SeaFeed network with chat.'),
     ('How records are added', 'From a photo or PDF. The app reads the document and the seafarer checks every field before saving.'),
     ('Founder', 'Marko Peruško, a serving Chief Officer on LNG tankers.'),
-    ('Downloads', 'Passed 1,000 on Google Play in November 2026.'),
+    ('Seafarers', '2,500+ signed up as of December 2026.'),
     ('Language', 'English.'),
     ('Contact', '<a href="mailto:%s">%s</a>' % (EMAIL, EMAIL)),
 ]
@@ -142,7 +142,7 @@ FAQ = [
     ('What can crewing agencies do with Ocean Link?',
      'Agencies can claim their page and post vacancies at no cost. The Recruitment desk imports the CVs an agency already has, turns each one into a candidate record with rank, sea time and certificates, and shows who stays valid until sign-off for a given joining date. It is free to try on 20 CVs.'),
     ('Who built Ocean Link?',
-     'Ocean Link was founded by Marko Peruško, a serving Chief Officer on LNG tankers, who built it while at sea. It passed 1,000 downloads on Google Play in November 2026.'),
+     'Ocean Link was founded by Marko Peruško, a serving Chief Officer on LNG tankers, who built it while at sea. More than 2,500 seafarers had signed up by December 2026.'),
     ('Is Ocean Link the same as Ocean Link AI?',
      'Yes. Ocean Link is the product and Ocean Link AI is the name it is listed under on Google Play and the App Store. The website is oceanlinkai.com.'),
 ]
