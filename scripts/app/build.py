@@ -209,7 +209,7 @@ def app_page():
              'to fix two problems he had lived through himself: retyping the same career details for every agency, and certificates that expire without warning.</p>'
              '<blockquote>As a fresh 3rd Officer I typed the same details into about 50 agency websites by hand. Later, certificates expired on board without me '
              'noticing until just before joining. Ocean Link is the tool I needed then.<cite>Marko Peruško, Chief Officer and founder, Ocean Link</cite></blockquote>'
-             '<p>More than 2,500 seafarers had signed up by December 2026. Ocean Link passed 1,000 downloads on Google Play in November 2026. <a href="/press/">Read the press release</a>.</p>')
+             '<p>More than 2,500 seafarers had signed up by December 2026. <a href="/press/">Read the press release</a>.</p>')
 
     b.append('<h2 id="compare">How it compares</h2><p>Ocean Link is not the only app for seafarers. We read the store listings of %d others and set out what each one offers.</p>'
              '<div class="grid"><a href="/app/best-apps-for-seafarers/">Seafarer apps compared<small>%d apps side by side</small></a>%s%s</div>'
