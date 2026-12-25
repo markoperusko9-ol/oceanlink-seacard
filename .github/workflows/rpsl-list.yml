@@ -1,0 +1,80 @@
+# RPSL company list (card.oceanlinkai.com/rpsl-company-list/) and the sitemap of open vacancies: rebuilt every day.
+# Reads India's official RPSL register (dgma.gov.in) and the vacancies open on Ocean Link. If the register cannot be read, the last good
+# copy is used. The build scripts refuse a short or broken download and the checks must pass before anything is committed,
+# so a bad day leaves yesterday's page in place.
+# Commits pushed with GITHUB_TOKEN do not start a GitHub Pages build or the IndexNow workflow on their own, so the last steps do both.
+# Started by hand with "test_only" ticked, it reads, builds and checks on GitHub's servers but publishes nothing.
+name: RPSL company list
+
+on:
+  schedule:
+    - cron: '33 4 * * *'    # 04:33 UTC, after the day's vacancies are in
+    - cron: '33 11 * * *'   # again later: does the work only if the morning run was missed or had to use an older register
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: 'Build and check only. Publish nothing.'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: rpsl-list
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Is today's list done?
+        id: due
+        run: |
+          done=$(python3 -c "import json; d=json.load(open('rpsl-company-list/data.json')); print(d['date'] if d['date']==d['register_date'] else 'older register')" 2>/dev/null || true)
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$done" != "$(date -u +%F)" ]; then echo run=yes >> "$GITHUB_OUTPUT"; else echo "Done today ($done)"; echo run=no >> "$GITHUB_OUTPUT"; fi
+
+      - name: Install reportlab (makes the PDF)
+        if: steps.due.outputs.run == 'yes'
+        run: python3 -m venv /tmp/venv && /tmp/venv/bin/pip install --quiet reportlab
+
+      - name: Build the sitemap of open vacancies and the company list
+        if: steps.due.outputs.run == 'yes'
+        run: |
+          /tmp/venv/bin/python scripts/jobs/build_vacancy_sitemap.py --save /tmp/jobs.json
+          /tmp/venv/bin/python scripts/rpsl/build_rpsl.py --jobs /tmp/jobs.json
+
+      - name: Check the list
+        if: steps.due.outputs.run == 'yes'
+        run: python3 scripts/rpsl/check_rpsl.py
+
+      - name: Commit and publish
+        id: publish
+        if: steps.due.outputs.run == 'yes' && inputs.test_only != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          git add rpsl-company-list scripts/rpsl/pdf_mark.txt sitemap.xml sitemap-vacancies.xml
+          if git diff --cached --quiet; then echo 'No change'; exit 0; fi
+          git commit -m 'RPSL company list and open vacancies: daily update'
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push; then ok=1; break; fi
+            sleep 10
+          done
+          [ "$ok" = 1 ] || { echo 'Could not publish after 3 tries'; exit 1; }
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          echo pushed=yes >> "$GITHUB_OUTPUT"
+
+      - name: Tell Bing the page changed (IndexNow)
+        if: steps.publish.outputs.pushed == 'yes'
+        continue-on-error: true
+        run: |
+          sleep 150
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import indexnow; indexnow.submit(['https://card.oceanlinkai.com/rpsl-company-list/'])"

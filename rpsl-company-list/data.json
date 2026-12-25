@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-25",
+ "register_date": "2026-12-25",
+ "valid": 545,
+ "inactive": 401,
+ "suspended": 62,
+ "hiring": 117,
+ "vacancies": 1293,
+ "areas": {
+  "mumbai": 206,
+  "belapur": 93,
+  "navi": 92,
+  "thane": 27,
+  "chennai": 26,
+  "kolkata": 11,
+  "delhi": 33,
+  "kerala": 11,
+  "goa": 8,
+  "other": 38
+ }
+}

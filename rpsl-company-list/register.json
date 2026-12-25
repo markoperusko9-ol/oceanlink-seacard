@@ -1,0 +1,8073 @@
+{
+"date": "2026-12-25",
+"active": [
+{
+"name": "ARCH SHIPPING SERVICES PRIVATE LIMITED",
+"no": "CHN-006",
+"issued": "2021-12-27",
+"until": "2026-12-27",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SEAPORT SHIPPING PVT. LTD.",
+"no": "CHN-010",
+"issued": "2023-04-25",
+"until": "2028-04-25",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "LAKSHADWEEP DEVELOPMENT CORPORATION LTD.",
+"no": "CHN-011",
+"issued": "2023-08-16",
+"until": "2028-08-16",
+"area": "kerala",
+"city": "Kavaratti"
+},
+{
+"name": "NAUTILUS SHIPPING INDIA PVT LTD.",
+"no": "CHN-012",
+"issued": "2021-12-29",
+"until": "2026-12-29",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "LIBRAA OFFSHORE PRIVATE LTD.",
+"no": "CHN-014",
+"issued": "2025-01-02",
+"until": "2030-01-02",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "TISHA SHIP MANAGEMENT PVT LTD.",
+"no": "CHN-015",
+"issued": "2025-06-26",
+"until": "2030-06-26",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "OSM FLEET MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "CHN-018",
+"issued": "2025-09-29",
+"until": "2030-09-29",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "COASTAL SHIPPING LINKS(INDIA)PVT.LTD",
+"no": "CHN-020",
+"issued": "2026-05-08",
+"until": "2031-05-08",
+"area": "kerala",
+"city": "Lakshadweep"
+},
+{
+"name": "ADMIRAL MARINE SERVICES PVT.LTD",
+"no": "CHN-022",
+"issued": "2026-04-07",
+"until": "2031-04-07",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "PIL (India) Private Limited",
+"no": "CHN-031",
+"issued": "2023-07-19",
+"until": "2028-07-19",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SYNERGY MARITIME RECRUITMENT SERVICES PVT LTD",
+"no": "CHN-033",
+"issued": "2024-06-27",
+"until": "2029-06-27",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SEASHELL MARINE SEVICES PVT.LTD",
+"no": "CHN-034",
+"issued": "2024-03-01",
+"until": "2029-03-01",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "OCTOPUS MARINE PRIVATE LIMITED",
+"no": "CHN-035",
+"issued": "2024-09-16",
+"until": "2029-09-16",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SYNERGY OCEANIC SERVICES INDIA PVT LTD",
+"no": "CHN-037",
+"issued": "2025-10-08",
+"until": "2030-10-08",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "WEST ZONE MARINE PVT. LTD.",
+"no": "CHN-044",
+"issued": "2022-12-12",
+"until": "2027-12-12",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "HOLY ANGEL MARINE SERVICES PVT.LTD",
+"no": "CHN-045",
+"issued": "2022-09-29",
+"until": "2027-09-29",
+"area": "chennai",
+"city": "Tuticorin"
+},
+{
+"name": "Densay Marine Pvt. Ltd.",
+"no": "CHN-049",
+"issued": "2023-02-21",
+"until": "2028-02-21",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "MARKAB MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-052",
+"issued": "2025-01-02",
+"until": "2030-01-02",
+"area": "kerala",
+"city": "Ernakulam"
+},
+{
+"name": "Su-Nav Shipmanagement Pvt Ltd",
+"no": "CHN-055",
+"issued": "2025-02-04",
+"until": "2030-02-04",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "NMG MARINE SERVICE PRIVATE LIMITED",
+"no": "CHN-058",
+"issued": "2026-07-09",
+"until": "2031-07-09",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "NJORDSHIPS MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "CHN-059",
+"issued": "2026-11-27",
+"until": "2031-11-26",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SHANE MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-061",
+"issued": "2022-10-21",
+"until": "2027-10-21",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "SAAR GLOBAL MARINE SOLUTIONS PRIVATE LIMITED",
+"no": "CHN-062",
+"issued": "2022-11-04",
+"until": "2027-11-04",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "NAVSUG MARINE SERVICES INDIA PRIVATE LIMITED",
+"no": "CHN-063",
+"issued": "2022-11-23",
+"until": "2027-11-23",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "MAYON SHIPPING PVT LTD",
+"no": "CHN-162079",
+"issued": "2026-11-13",
+"until": "2031-11-13",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "Seasworth Marine Private Limited",
+"no": "CHN-162189",
+"issued": "2023-10-31",
+"until": "2028-10-31",
+"area": "other",
+"city": "Visakhapatnam"
+},
+{
+"name": "JEY OFFSHORES PRIVATE LIMITED",
+"no": "CHN-162231",
+"issued": "2024-04-29",
+"until": "2029-04-29",
+"area": "chennai",
+"city": "Madurai"
+},
+{
+"name": "NAVLINE SHIPPING PVT LTD",
+"no": "CHN-162243",
+"issued": "2024-06-11",
+"until": "2029-06-11",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "JACKSHIPPING PRIVATE LIMITED",
+"no": "CHN-162247",
+"issued": "2024-06-19",
+"until": "2029-06-19",
+"area": "chennai",
+"city": "Tuticorin"
+},
+{
+"name": "Alis Global Private Limited",
+"no": "CHN-162248",
+"issued": "2024-07-04",
+"until": "2029-07-04",
+"area": "kerala",
+"city": "Ernakulam"
+},
+{
+"name": "ZAX MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-162273",
+"issued": "2024-09-27",
+"until": "2029-09-27",
+"area": "chennai",
+"city": "Kadapakkam"
+},
+{
+"name": "ROYAL ATLAS MARINE PVT LTD",
+"no": "CHN-162280",
+"issued": "2024-10-29",
+"until": "2029-10-29",
+"area": "other",
+"city": "Bengaluru"
+},
+{
+"name": "Ozellar Marine Private Limited",
+"no": "CHN-162353",
+"issued": "2025-08-08",
+"until": "2030-08-08",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "CRUISE NEXT MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-162358",
+"issued": "2025-10-27",
+"until": "2030-10-27",
+"area": "other",
+"city": "Bengaluru"
+},
+{
+"name": "NDEAVOUR MARINE RECRUITMENT INDIA PRIVATE LIMITED",
+"no": "CHN-162383",
+"issued": "2026-08-06",
+"until": "2031-08-06",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SEATUSKER SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "CHN-162384",
+"issued": "2026-08-14",
+"until": "2031-08-14",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "Libraa Ship Management Pvt Ltd",
+"no": "CHN-162385",
+"issued": "2026-11-13",
+"until": "2031-11-13",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "APEEJAY SHIPPING LTD",
+"no": "KOL-004",
+"issued": "2025-12-19",
+"until": "2030-12-19",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SUSHE MARINE SERVICES PRIVATE LIMITED",
+"no": "KOL-017",
+"issued": "2024-07-26",
+"until": "2029-07-26",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "Hoon Ship Management (India) LLP",
+"no": "KOL-019",
+"issued": "2025-02-06",
+"until": "2030-02-06",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "ASMI SHIPS PRIVATE LIMITED",
+"no": "KOL-021",
+"issued": "2026-10-21",
+"until": "2031-10-21",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SEASON SHIP MANAGEMENT & MARITIME SERVICES",
+"no": "KOL-002",
+"issued": "2026-01-07",
+"until": "2031-01-07",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "BLUE BIRD SHIPPING MANAGEMENT PVT. LTD.",
+"no": "KOL-006",
+"issued": "2023-10-06",
+"until": "2028-10-06",
+"area": "other",
+"city": "Patna"
+},
+{
+"name": "DESTAN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "KOL-011",
+"issued": "2022-01-11",
+"until": "2027-01-11",
+"area": "other",
+"city": "Patna"
+},
+{
+"name": "VENCEN MARINE SOLUTIONS LLP",
+"no": "KOL-013",
+"issued": "2023-04-12",
+"until": "2028-04-12",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "PANBULK MARINE SERVICES PVT. LTD",
+"no": "KOL-162283",
+"issued": "2024-11-19",
+"until": "2029-11-19",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SOUTH EAST SHIP MANAGEMENT PVT. LTD.",
+"no": "KOL-162294",
+"issued": "2024-12-20",
+"until": "2029-12-30",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SEABORNE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "KOL-162334",
+"issued": "2025-05-09",
+"until": "2030-05-09",
+"area": "other",
+"city": "Bhubaneswar"
+},
+{
+"name": "SEAVISION MARITIME PRIVATE LIMITED",
+"no": "KOL-162352",
+"issued": "2025-07-22",
+"until": "2030-07-22",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "CLEANWAKE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "KOL-162360",
+"issued": "2025-11-26",
+"until": "2030-11-26",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SJK Shipping Private Limited",
+"no": "KOL-162397",
+"issued": "2026-11-05",
+"until": "2031-11-05",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "ABS MARINE SERVICES LTD",
+"no": "MUM-002",
+"issued": "2026-03-02",
+"until": "2031-03-02",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "CHETTINAD MARINE & OFFSHORE CO.(I) PVT. LTD.",
+"no": "MUM-003",
+"issued": "2025-10-03",
+"until": "2030-10-03",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RB BRITISH MARINE INDIA PRIVATE LIMITED",
+"no": "MUM-004",
+"issued": "2025-07-21",
+"until": "2030-07-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "JESSEENA MARINE SERVICES PVT. LTD.",
+"no": "MUM-006",
+"issued": "2026-02-09",
+"until": "2031-02-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "JUBILANT ENPRO PRIVATE LIMITED.",
+"no": "MUM-007",
+"issued": "2025-12-15",
+"until": "2030-12-15",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "VAN OORD INDIA PRIVATE LIMITED",
+"no": "MUM-008",
+"issued": "2026-03-19",
+"until": "2031-03-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PENTAGON MARINE SERVICES PVT LTD.",
+"no": "MUM-009",
+"issued": "2026-01-19",
+"until": "2031-01-19",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "TORM SHIPPING INDIA PRIVATE LIMITED.",
+"no": "MUM-011",
+"issued": "2026-06-10",
+"until": "2031-06-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEASPAN CREW MANAGEMENT INDIA PVT., MUMBAI",
+"no": "MUM-014",
+"issued": "2026-02-06",
+"until": "2031-02-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AQUARIUS INTERNATIONAL, MUMBAI",
+"no": "MUM-015",
+"issued": "2026-02-09",
+"until": "2031-02-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NORTHERN MARINE MANAGEMENT (INDIA) PVT. LTD",
+"no": "MUM-016",
+"issued": "2026-03-10",
+"until": "2031-03-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WILHELMSEN SHIP MANAGEMENT (INDIA) PVT.LTD.",
+"no": "MUM-018",
+"issued": "2025-09-25",
+"until": "2030-09-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ORIENT SHIP MANAGEMENT AND MANNING PVT. LTD., MUMBAI",
+"no": "MUM-019",
+"issued": "2026-02-06",
+"until": "2031-02-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CHELLARAM SHIPPING PRIVATE LTD., MUMBAI",
+"no": "MUM-022",
+"issued": "2026-04-15",
+"until": "2031-04-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "IMS SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-023",
+"issued": "2021-12-17",
+"until": "2031-12-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GEEPEE SHIPPING AGENCIES PRIVATE LIMITED",
+"no": "MUM-024",
+"issued": "2025-08-25",
+"until": "2030-08-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "D'AMICO SHIP ISHIMA INDIA PRIVATE LIMITED",
+"no": "MUM-030",
+"issued": "2026-04-18",
+"until": "2031-04-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EASTERN PACIFIC SHIPPING (INDIA) PVT. LTD.",
+"no": "MUM-032",
+"issued": "2026-02-23",
+"until": "2031-02-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAKING INTERNATIONAL, MUMBAI",
+"no": "MUM-035",
+"issued": "2026-08-03",
+"until": "2031-08-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAUTICAL MARINE MANAGEMENT SERVICE PVT. LTD., MUMBAI",
+"no": "MUM-037",
+"issued": "2026-02-06",
+"until": "2031-02-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCS SERVICES (INDIA) PVT. LTD. MUMBAI",
+"no": "MUM-038",
+"issued": "2026-10-27",
+"until": "2031-10-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ALPHA OMEGA SHIPMANAGEMENT PVT. LTD., MUMBAI",
+"no": "MUM-042",
+"issued": "2024-12-18",
+"until": "2029-12-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MMS MARITIME (INDIA) PVT. LTD",
+"no": "MUM-043",
+"issued": "2026-10-09",
+"until": "2031-10-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CENMAR MARITIME AGENCIES (INDIA) PVT. LTD.",
+"no": "MUM-045",
+"issued": "2025-12-16",
+"until": "2030-12-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "KNK SHIP MANAGEMENT, MUMBAI",
+"no": "MUM-047",
+"issued": "2026-03-04",
+"until": "2031-03-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ELITE MARINERS PVT. LTD.",
+"no": "MUM-049",
+"issued": "2026-07-01",
+"until": "2031-07-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARINE MANAGEMENT SERVICES PVT. LTD.",
+"no": "MUM-050",
+"issued": "2025-12-16",
+"until": "2030-12-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MSC CREWING SERVICES PRIVATE LIMITED.",
+"no": "MUM-052",
+"issued": "2026-09-25",
+"until": "2031-09-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARLOW NAVIGATION INDIA PRIVATE LIMITED",
+"no": "MUM-054",
+"issued": "2026-12-15",
+"until": "2031-12-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BW MARITIME PTE LTD., MUMBAI",
+"no": "MUM-055",
+"issued": "2026-04-09",
+"until": "2031-04-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HERALD MARITIME SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-056",
+"issued": "2026-09-02",
+"until": "2031-09-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ANDROMEDA SHIPPING (INDIA) PVT. LTD., MUMBAI",
+"no": "MUM-058",
+"issued": "2026-11-04",
+"until": "2031-11-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ALBATROSS MARINE SERVICES, MUMBAI",
+"no": "MUM-059",
+"issued": "2026-05-18",
+"until": "2031-05-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LILLY MARITIME PRIVATE LIMITED",
+"no": "MUM-061",
+"issued": "2026-03-02",
+"until": "2031-03-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CARNIVAL SUPPORT SERVICES INDIA PVT. LTD.",
+"no": "MUM-062",
+"issued": "2026-12-11",
+"until": "2031-12-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MOL MARITIME (INDIA) PVT. LTD., MUMBAI",
+"no": "MUM-064",
+"issued": "2026-08-31",
+"until": "2031-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "K - STEAMSHIP AGENCIES PVT. LTD., MUMBAI",
+"no": "MUM-065",
+"issued": "2026-08-24",
+"until": "2031-08-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WALLEM SHIPMANAGEMENT (INDIA) PRIVATE LIMITED",
+"no": "MUM-066",
+"issued": "2026-10-30",
+"until": "2031-10-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SVS MARINE SERVICES PRIVATE LIMITED., MUMBAI",
+"no": "MUM-069",
+"issued": "2022-02-09",
+"until": "2027-02-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "CONFIDENCE SHIPPING CO. PVT. LTD., MUMBAI",
+"no": "MUM-071",
+"issued": "2021-12-17",
+"until": "2031-12-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "XT SHIPS MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "MUM-073",
+"issued": "2026-07-10",
+"until": "2031-07-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HIGH TIIDE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-074",
+"issued": "2026-09-01",
+"until": "2031-09-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EXMAR SHIP MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "MUM-078",
+"issued": "2026-08-31",
+"until": "2031-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "V.SHIPS INDIA PVT. LTD.",
+"no": "MUM-082",
+"issued": "2021-12-17",
+"until": "2031-12-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "COLUMBUS SHIP MANAGEMENT PVT. LTD., MUMBAI",
+"no": "MUM-083",
+"issued": "2022-10-17",
+"until": "2027-10-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "NAAVEX MARINE SERVICES, MUMBAI",
+"no": "MUM-084",
+"issued": "2022-03-31",
+"until": "2027-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ANGLO-EASTERN SHIP MANAGEMENT (INDIA) PRIVATE LIMITED",
+"no": "MUM-088",
+"issued": "2022-01-28",
+"until": "2027-01-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SELANDIA CREW MANAGEMENT (INDIA) PRIVATE LIMITED.",
+"no": "MUM-093",
+"issued": "2026-11-09",
+"until": "2031-11-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DRS MARINE SERVICES PRIVATE LTD., NAVI MUMBAI",
+"no": "MUM-094",
+"issued": "2026-02-25",
+"until": "2031-02-25",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "JONCIA MARINE SERVICES, GOA",
+"no": "MUM-095",
+"issued": "2026-10-26",
+"until": "2031-10-26",
+"area": "goa",
+"city": "Margao"
+},
+{
+"name": "ORION OFFSHORE SERVICES PVT. LTD",
+"no": "MUM-097",
+"issued": "2021-12-13",
+"until": "2031-12-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VGG INDIA PVT. LTD.",
+"no": "MUM-098",
+"issued": "2026-11-06",
+"until": "2031-11-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CREST MARITIME SERVICES",
+"no": "MUM-100",
+"issued": "2022-03-28",
+"until": "2027-03-28",
+"area": "goa",
+"city": "Panaji"
+},
+{
+"name": "UDYA SHIPPING SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-101",
+"issued": "2022-02-09",
+"until": "2027-02-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ASP SHIPS INDIA PRIVATE LIMITED",
+"no": "MUM-104",
+"issued": "2022-03-04",
+"until": "2027-03-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAFARERS.",
+"no": "MUM-105",
+"issued": "2022-02-08",
+"until": "2027-02-08",
+"area": "goa",
+"city": "Panaji"
+},
+{
+"name": "TEEKAY SHIPPING (INDIA) PVT. LTD.",
+"no": "MUM-106",
+"issued": "2023-04-06",
+"until": "2028-04-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ATLANTIC BAY SHIPPING COMPANY",
+"no": "MUM-108",
+"issued": "2023-07-26",
+"until": "2028-07-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Vernel Maritime Services Pvt. Ltd.",
+"no": "MUM-116",
+"issued": "2023-02-15",
+"until": "2028-02-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MISC Marine India Pvt. Ltd",
+"no": "MUM-122",
+"issued": "2024-01-24",
+"until": "2029-01-24",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "GOODWOOD MARINE SERVICES PVT LTD.",
+"no": "MUM-125",
+"issued": "2026-04-02",
+"until": "2031-04-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RYAN SHIP MANAGEMENT PVT LTD",
+"no": "MUM-126",
+"issued": "2024-01-30",
+"until": "2029-01-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAZ MARITIME SERVICES PVT LTD",
+"no": "MUM-130",
+"issued": "2024-03-21",
+"until": "2029-03-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARNAVI SHIPPING MANAGEMENT PVT LTD",
+"no": "MUM-131",
+"issued": "2024-02-12",
+"until": "2029-02-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ASIA MARITIME SERVICES PVT LTD.",
+"no": "MUM-140",
+"issued": "2024-10-22",
+"until": "2029-10-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BERNHARD SCHULTE SHIPMANAGEMENT (INDIA) PVT. LTD.",
+"no": "MUM-142",
+"issued": "2024-08-09",
+"until": "2029-08-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CAMPBELL SHIPPING PRIVATE LIMITED",
+"no": "MUM-144",
+"issued": "2024-09-04",
+"until": "2029-09-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AURUM MARINE MANAGEMENT SERVICES PVT LTD.",
+"no": "MUM-145",
+"issued": "2024-08-08",
+"until": "2029-08-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MSI SHIPPING SERVICES INDIA PVT LTD.",
+"no": "MUM-146",
+"issued": "2024-10-10",
+"until": "2029-10-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BEACON MARINE PVT LTD",
+"no": "MUM-150",
+"issued": "2024-10-11",
+"until": "2029-10-11",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "HERMES SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-157",
+"issued": "2024-11-14",
+"until": "2029-11-14",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "GHS SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-158",
+"issued": "2024-10-25",
+"until": "2029-10-25",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "YUAM CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-161",
+"issued": "2025-02-04",
+"until": "2030-02-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "IP MARINE SOLUTIONS PVT LTD.",
+"no": "MUM-163",
+"issued": "2025-03-03",
+"until": "2030-03-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "APAC MARINE SERVICES PVT LTD.",
+"no": "MUM-164",
+"issued": "2024-12-11",
+"until": "2029-12-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SCORPIO MARINE MANAGEMENT (INDIA) PVT. LTD.",
+"no": "MUM-165",
+"issued": "2025-02-25",
+"until": "2030-02-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA ROYAL SHIP MANAGEMENT PVT LTD",
+"no": "MUM-167",
+"issued": "2024-10-30",
+"until": "2029-10-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BRUKAAN SHIP AND OFFSHORE PVT LTD.",
+"no": "MUM-168",
+"issued": "2025-08-29",
+"until": "2030-08-29",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ELEGANT MARINE SERVICES PVT LTD.",
+"no": "MUM-172",
+"issued": "2025-09-03",
+"until": "2030-09-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AMOS SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-176",
+"issued": "2026-01-19",
+"until": "2031-01-19",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SEA & SEAS SHIPPING PRIVATE LIMITED",
+"no": "MUM-177",
+"issued": "2025-11-12",
+"until": "2030-11-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OSCAR MARINE SERVICES PVT.LTD.",
+"no": "MUM-178",
+"issued": "2022-04-20",
+"until": "2027-04-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INTEROCEAN SHIPPING (INDIA) PRIVATE LIMITED.",
+"no": "MUM-180",
+"issued": "2026-03-24",
+"until": "2031-03-24",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "A-SREE SHIPPING AND TRADING PRIVATE LIMITED",
+"no": "MUM-181",
+"issued": "2026-01-02",
+"until": "2031-01-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "K.R.MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-182",
+"issued": "2025-12-16",
+"until": "2030-12-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SAIKRIPA FOODS SERVICES PRIVATE LIMITED",
+"no": "MUM-183",
+"issued": "2026-02-06",
+"until": "2031-02-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DOCKENDALE SHIP MANAGEMENT (INDIA) PVT. LTD",
+"no": "MUM-191",
+"issued": "2025-11-12",
+"until": "2030-11-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEAN SPARKLE LIMITED",
+"no": "MUM-196",
+"issued": "2026-09-02",
+"until": "2031-09-02",
+"area": "other",
+"city": "Ahmedabad"
+},
+{
+"name": "UNIMAR MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-197",
+"issued": "2026-08-31",
+"until": "2031-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VR MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-199",
+"issued": "2026-04-24",
+"until": "2031-04-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TANGAR SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-200",
+"issued": "2022-01-07",
+"until": "2027-01-07",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SHAN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-201",
+"issued": "2026-05-29",
+"until": "2031-05-29",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "SALS SHIPPING PRIVATE LIMITED",
+"no": "MUM-203",
+"issued": "2021-12-22",
+"until": "2031-12-21",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "M.T.M. SHIP MANAGEMENT (INDIA) PRIVATE LIMITED",
+"no": "MUM-205",
+"issued": "2021-12-17",
+"until": "2031-12-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA TRADING SERVICES & SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-207",
+"issued": "2022-03-28",
+"until": "2027-03-28",
+"area": "navi",
+"city": "Vashi"
+},
+{
+"name": "HELIA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-217",
+"issued": "2022-07-29",
+"until": "2027-07-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BRIDGEVIEW MARITIME PVT.LTD.",
+"no": "MUM-218",
+"issued": "2021-12-30",
+"until": "2026-12-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "HIREN INTERNATIONAL",
+"no": "MUM-219",
+"issued": "2026-07-20",
+"until": "2031-07-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EXECUTIVE SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-220",
+"issued": "2026-07-20",
+"until": "2031-07-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SAKSHIHRITIKA MARINE PRIVATE LIMITED",
+"no": "MUM-221",
+"issued": "2022-12-14",
+"until": "2027-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SARAF CORPORATION INDIA PRIVATE LIMITED.",
+"no": "MUM-222",
+"issued": "2022-04-06",
+"until": "2027-04-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EXECUTIVE OFFSHORE (INDIA) PVT.LTD.",
+"no": "MUM-225",
+"issued": "2026-08-24",
+"until": "2031-08-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAWISDOM SHIPPING PVT.LTD.",
+"no": "MUM-226",
+"issued": "2022-01-11",
+"until": "2027-01-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "GENMARCO MARITIME SERVICES PVT.LTD.",
+"no": "MUM-227",
+"issued": "2022-05-31",
+"until": "2027-05-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "RIGEL MARINE SERVICES PVT.LTD.",
+"no": "MUM-229",
+"issued": "2022-10-18",
+"until": "2027-10-18",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "TEJAS MARITIME PRIVATE LIMITED.",
+"no": "MUM-230",
+"issued": "2022-06-02",
+"until": "2027-06-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "DYNACOM TANKERS MANAGEMENT PVT.LTD.",
+"no": "MUM-236",
+"issued": "2022-11-16",
+"until": "2027-11-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "QSHIP MARITIME MANAGEMENT PVT.LTD.",
+"no": "MUM-237",
+"issued": "2026-10-15",
+"until": "2031-10-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WORLD TANKERS CREWING (INDIA) PVT.LTD.",
+"no": "MUM-238",
+"issued": "2023-01-27",
+"until": "2028-01-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ANGLO-EASTERN MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-239",
+"issued": "2022-11-03",
+"until": "2027-11-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NYK SHIP MANAGEMENT (I) PVT.LTD.",
+"no": "MUM-240",
+"issued": "2022-12-14",
+"until": "2027-12-14",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "KRIMSON OFFSHORE LLP",
+"no": "MUM-243",
+"issued": "2022-08-30",
+"until": "2027-08-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SSS MARITIME SERVICES AND CONSULTANTS PVT. LTD.",
+"no": "MUM-245",
+"issued": "2023-04-28",
+"until": "2028-04-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INDUS HOSPITALITY CAREERS & TRAINING PVT. LTD.",
+"no": "MUM-247",
+"issued": "2022-04-01",
+"until": "2027-04-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "APEX MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-251",
+"issued": "2023-01-02",
+"until": "2028-01-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MARINETECH SHIP MANAGERS AND SURVEYORS",
+"no": "MUM-257",
+"issued": "2026-10-22",
+"until": "2031-11-22",
+"area": "goa",
+"city": "Vasco da Gama"
+},
+{
+"name": "LIBRA INTERNATIONAL SHIPPING PVT. LTD.",
+"no": "MUM-259",
+"issued": "2023-04-13",
+"until": "2028-04-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "POLESTAR MARINE SERVICES PVT. LTD.",
+"no": "MUM-261",
+"issued": "2024-09-24",
+"until": "2029-09-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Loyalty Marine Services Private Limited.",
+"no": "MUM-264",
+"issued": "2023-08-16",
+"until": "2028-08-16",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "GLANCE ONE SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-269",
+"issued": "2023-07-03",
+"until": "2028-07-03",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RASSIYA SHIPPING SERVICES PVT.LTD.",
+"no": "MUM-270",
+"issued": "2023-05-31",
+"until": "2028-05-31",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AIR BORNE RECRUITING PRIVATE LIMITED",
+"no": "MUM-271",
+"issued": "2023-03-20",
+"until": "2028-03-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DEE VEE SHIP MANAGEMENT",
+"no": "MUM-273",
+"issued": "2023-04-28",
+"until": "2028-04-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "KAMAXI OVERSEAS CONSULTANTS",
+"no": "MUM-275",
+"issued": "2024-05-28",
+"until": "2029-05-28",
+"area": "goa",
+"city": "Margao"
+},
+{
+"name": "FORBES BUMI ARMADA LIMITED",
+"no": "MUM-276",
+"issued": "2024-03-22",
+"until": "2029-03-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BLUESEA SHIPPING ENTERPRISES",
+"no": "MUM-278",
+"issued": "2023-07-11",
+"until": "2028-07-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "S K ENGINEERING SHIPPING & TRADING (I) PVT LTD",
+"no": "MUM-279",
+"issued": "2023-12-06",
+"until": "2028-12-06",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "CHAHAR & CHAHAR SHIPPING CO. PRIVATE LIMITED",
+"no": "MUM-281",
+"issued": "2021-11-29",
+"until": "2030-11-29",
+"area": "other",
+"city": "Agra"
+},
+{
+"name": "TSMS SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-282",
+"issued": "2024-03-01",
+"until": "2029-03-01",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ZODIAC MARITIME AGENCIES (I) PRIVATE LIMITED",
+"no": "MUM-284",
+"issued": "2024-03-07",
+"until": "2029-03-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FLEET MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "MUM-286",
+"issued": "2024-03-20",
+"until": "2029-03-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GURSHIP MARITIME SERVICES PVT. LTD.",
+"no": "MUM-287",
+"issued": "2024-11-13",
+"until": "2029-11-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "APPLE MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-288",
+"issued": "2023-11-23",
+"until": "2028-11-23",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "ABB SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-295",
+"issued": "2024-03-07",
+"until": "2029-03-07",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "YASH OFFSHORE PRIVATE LIMITED",
+"no": "MUM-297",
+"issued": "2024-03-13",
+"until": "2029-03-13",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "NHK SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-298",
+"issued": "2024-03-12",
+"until": "2029-03-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "YAK MARINE PRIVATE LIMITED",
+"no": "MUM-300",
+"issued": "2025-02-24",
+"until": "2030-02-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "UXMAL MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-304",
+"issued": "2024-05-07",
+"until": "2029-05-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BHN OFFSHORE SERVICES PRIVATE LIMITED.",
+"no": "MUM-307",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AG. MARITIME PRIVATE LIMITED.",
+"no": "MUM-308",
+"issued": "2024-07-09",
+"until": "2029-07-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHIPTECK MARINE SOLUTIONS PRIVATE LIMITED.",
+"no": "MUM-309",
+"issued": "2024-05-07",
+"until": "2029-05-07",
+"area": "goa",
+"city": "Vasco da Gama"
+},
+{
+"name": "SARANG SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-310",
+"issued": "2024-07-31",
+"until": "2029-07-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AMAZON VESSEL MANAGEMENT PVT. LTD.",
+"no": "MUM-312",
+"issued": "2024-09-13",
+"until": "2029-09-13",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AD SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-315",
+"issued": "2024-08-29",
+"until": "2029-08-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ASMS ALAMGIR SHIP MANAGEMENT & ENGINEERING SERVICES PRIVATE LIMITED.",
+"no": "MUM-316",
+"issued": "2026-01-29",
+"until": "2031-01-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PELAGIA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-318",
+"issued": "2024-07-31",
+"until": "2029-07-31",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AARK SHIPPING & MANNING PRIVATE LIMITED",
+"no": "MUM-319",
+"issued": "2024-06-12",
+"until": "2029-06-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SUNTECH CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-320",
+"issued": "2024-08-20",
+"until": "2029-08-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "D'SCORPIO VESSELS PVT. LTD.",
+"no": "MUM-326",
+"issued": "2026-10-27",
+"until": "2031-10-27",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "NAVY LINE SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-327",
+"issued": "2025-12-26",
+"until": "2030-12-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "STAR SEA MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-330",
+"issued": "2024-10-25",
+"until": "2029-10-25",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "JOIN HANDS MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-331",
+"issued": "2025-03-03",
+"until": "2030-03-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SASAS MANPOWER SERIVCES PRIVATE LIMITED.",
+"no": "MUM-335",
+"issued": "2026-07-27",
+"until": "2031-07-27",
+"area": "goa",
+"city": "Colva"
+},
+{
+"name": "D.S.G. SHIP SERVICES PRIVATE LIMITED",
+"no": "MUM-339",
+"issued": "2025-02-10",
+"until": "2030-02-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AMAZE MARITIME SERVICES PVT. LTD.",
+"no": "MUM-340",
+"issued": "2026-03-30",
+"until": "2031-03-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SAI MARITIME AND MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-342",
+"issued": "2021-12-14",
+"until": "2031-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GURUKRIPA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-346",
+"issued": "2025-10-09",
+"until": "2030-10-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BELLFRANC ALLIED SERVICE PRIVATE LIMITED",
+"no": "MUM-348",
+"issued": "2025-10-01",
+"until": "2030-10-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEASWAN SHIPPING SERVICES PRIVATE LIMITED.",
+"no": "MUM-349",
+"issued": "2022-01-07",
+"until": "2027-01-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BLISS SHIP MANAGEMENT LLP",
+"no": "MUM-350",
+"issued": "2025-09-29",
+"until": "2030-09-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHANTI MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-351",
+"issued": "2025-11-06",
+"until": "2030-11-06",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "NEW HORIZONS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-353",
+"issued": "2025-09-29",
+"until": "2030-09-29",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "M J OFFSHORE & MARINE SERVICES LLP.",
+"no": "MUM-358",
+"issued": "2025-08-25",
+"until": "2030-08-25",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEAPRIME MARINE MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-360",
+"issued": "2026-04-18",
+"until": "2031-04-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "JUBILANT SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-363",
+"issued": "2026-01-02",
+"until": "2031-01-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VAST SHIPPING AND LOGISTICS PRIVATE LIMITED",
+"no": "MUM-364",
+"issued": "2025-11-04",
+"until": "2030-11-04",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "AUSLAND SHIP MANAGEMENT SERVICES PRIVATE LIMITED",
+"no": "MUM-367",
+"issued": "2025-08-05",
+"until": "2030-08-05",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "HOGER OFFSHORE AND MARINE PRIVATE LIMITED.",
+"no": "MUM-368",
+"issued": "2025-10-09",
+"until": "2030-10-09",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "BLS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-370",
+"issued": "2025-12-15",
+"until": "2030-12-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PG MARITIME PVT LIMITED",
+"no": "MUM-372",
+"issued": "2025-11-10",
+"until": "2030-11-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "COLUMBIA AURUS SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-373",
+"issued": "2025-12-15",
+"until": "2030-12-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "STARSHIP VESSEL MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-380",
+"issued": "2026-03-25",
+"until": "2031-03-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ALPHARD MARITIME PRIVATE LIMITED",
+"no": "MUM-382",
+"issued": "2026-03-25",
+"until": "2031-03-25",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "VERTITIDE SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-383",
+"issued": "2026-06-10",
+"until": "2031-06-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "KEYLINE MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-384",
+"issued": "2026-09-02",
+"until": "2031-09-02",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AZA SHIPPING PRIVATE LIMITED",
+"no": "MUM-387",
+"issued": "2022-01-21",
+"until": "2027-01-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OATH MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-391",
+"issued": "2023-04-03",
+"until": "2028-04-03",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AR MARITIME SERVICES PRIVATE LIMITED.",
+"no": "MUM-399",
+"issued": "2021-12-22",
+"until": "2031-12-18",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "TW SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-400",
+"issued": "2026-08-31",
+"until": "2031-08-31",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ANTARES MARINE INDIA PRIVATE LIMITED.",
+"no": "MUM-403",
+"issued": "2021-12-28",
+"until": "2031-12-22",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "ASM ALLIANCE MANAGEMENT SERVICES (INDIA) PVT. LTD.",
+"no": "MUM-405",
+"issued": "2026-10-30",
+"until": "2031-10-30",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AMEYA SHIPPING PRIVATE LIMITED",
+"no": "MUM-406",
+"issued": "2023-06-28",
+"until": "2028-06-28",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "SUCHNA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-408",
+"issued": "2026-10-26",
+"until": "2031-10-26",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "MERIDIAN MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-409",
+"issued": "2022-01-27",
+"until": "2027-01-27",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "NESSA SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-412",
+"issued": "2026-10-12",
+"until": "2031-10-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "INDIANA MARITIME PVT. LTD.",
+"no": "MUM-416",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PATRICK OCEAN SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-421",
+"issued": "2022-05-18",
+"until": "2027-05-18",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ROYALCARIBBEAN MANNING INDIA PRIVATE LIMITED",
+"no": "MUM-426",
+"issued": "2022-02-08",
+"until": "2027-02-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "T-ERUDITE SHIP MANAGERS PVT. LTD.",
+"no": "MUM-427",
+"issued": "2022-04-28",
+"until": "2027-04-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GPS MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-429",
+"issued": "2022-07-15",
+"until": "2027-07-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RAFSHA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-431",
+"issued": "2022-06-15",
+"until": "2027-06-15",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "MARINE WAVE SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-434",
+"issued": "2022-08-01",
+"until": "2027-08-01",
+"area": "navi",
+"city": "Vashi"
+},
+{
+"name": "ROHI GLOBAL SERVICES PRIVATE LMITED",
+"no": "MUM-438",
+"issued": "2022-08-02",
+"until": "2027-08-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ATLANTAS CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-441",
+"issued": "2022-08-18",
+"until": "2027-08-18",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "THREE BEES SHIPPING PRIVATE LIMITED",
+"no": "MUM-443",
+"issued": "2026-07-01",
+"until": "2031-07-01",
+"area": "other",
+"city": "Chandigarh"
+},
+{
+"name": "EASTERLING SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-444",
+"issued": "2024-01-12",
+"until": "2029-01-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PHELIX SHIPPING VENTURES PRIVATE LIMITED",
+"no": "MUM-445",
+"issued": "2022-09-12",
+"until": "2027-09-12",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ARUNIMA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-449",
+"issued": "2022-10-26",
+"until": "2027-10-26",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "TWILIGHT SHIPPING PRIVATE LIMITED",
+"no": "MUM-451",
+"issued": "2023-04-11",
+"until": "2028-04-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PACIFIC STAR NAVIGATION PRIVATE LIMITED",
+"no": "MUM-452",
+"issued": "2023-07-21",
+"until": "2028-07-21",
+"area": "other",
+"city": "Dehradun"
+},
+{
+"name": "SEASHORE MARINE ACADEMY PRIVATE LIMITED",
+"no": "MUM-453",
+"issued": "2022-06-03",
+"until": "2027-06-03",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "MARINA MARITIME",
+"no": "MUM-456",
+"issued": "2024-01-19",
+"until": "2029-01-19",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "TAPTI WATERWAYS PRIVATE LIMITED",
+"no": "MUM-460",
+"issued": "2022-09-05",
+"until": "2027-09-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Olympia Ship Management Private Limited",
+"no": "MUM-461",
+"issued": "2022-11-03",
+"until": "2027-11-03",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "SCOPE MARITIME PRIVATE LIMITED",
+"no": "MUM-464",
+"issued": "2024-03-07",
+"until": "2029-03-07",
+"area": "other",
+"city": "Hisar"
+},
+{
+"name": "MACHTRANS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-466",
+"issued": "2022-12-23",
+"until": "2027-12-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MALAWAT SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-467",
+"issued": "2022-12-14",
+"until": "2027-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SWARAJ MARINE PRIVATE LIMITED",
+"no": "MUM-468",
+"issued": "2023-02-22",
+"until": "2028-02-22",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "SABLINK SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-469",
+"issued": "2024-03-04",
+"until": "2029-03-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EKDANTA SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-470",
+"issued": "2024-03-04",
+"until": "2029-03-04",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SHIRAJ SHIPPING PRIVATE LIMITED",
+"no": "MUM-471",
+"issued": "2023-07-07",
+"until": "2028-07-07",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "PRITI MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-473",
+"issued": "2022-11-28",
+"until": "2027-11-28",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "DARYA SHIPPING PRIVATE LIMITED",
+"no": "MUM-484",
+"issued": "2023-05-09",
+"until": "2028-05-09",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "BLACKHULL MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-486",
+"issued": "2018-05-31",
+"until": "2028-05-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SBM MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-487",
+"issued": "2023-03-10",
+"until": "2028-03-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAARLAND MANAGEMENT SERVICES PRIVATE LIMITED",
+"no": "MUM-489",
+"issued": "2023-03-27",
+"until": "2028-03-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Maersk Fleet and Procurement India Private Limited",
+"no": "MUM-490",
+"issued": "2023-05-30",
+"until": "2028-05-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FS MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-491",
+"issued": "2023-06-19",
+"until": "2028-06-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SKKR MARITIME PVT. LTD.",
+"no": "MUM-493",
+"issued": "2023-06-27",
+"until": "2028-06-27",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "GAUR HARI MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-494",
+"issued": "2023-04-28",
+"until": "2028-04-28",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "SIDDHI OCEAN SERVICES PVT.LTD.",
+"no": "MUM-496",
+"issued": "2023-05-30",
+"until": "2028-05-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ORION SHIP MANAGEMENT LLP",
+"no": "MUM-497",
+"issued": "2023-12-07",
+"until": "2028-12-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BWM SHIP MANAGEMENT AND FINANCE PRIVATE LIMITED",
+"no": "MUM-498",
+"issued": "2023-06-09",
+"until": "2028-06-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Ajdin Ship Management Private Limited",
+"no": "MUM-499",
+"issued": "2023-08-18",
+"until": "2028-08-18",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "TOTAL MARINE (INDIA) PVT LTD",
+"no": "MUM-500",
+"issued": "2023-01-12",
+"until": "2028-01-12",
+"area": "navi",
+"city": "Nerul"
+},
+{
+"name": "NAVAGATHA MERCANTILE FLEET MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-503",
+"issued": "2025-09-19",
+"until": "2030-09-19",
+"area": "other",
+"city": "Shahdol"
+},
+{
+"name": "SAI BUILD CAREER (OPC) PRIVATE LIMITED",
+"no": "MUM-504",
+"issued": "2026-11-02",
+"until": "2031-11-02",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "PREMIER PLACEMENTS SERVICES",
+"no": "MUM-505",
+"issued": "2024-10-25",
+"until": "2029-10-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEANIC STAR SHIPPING PRIVATE LIMITED",
+"no": "MUM-506",
+"issued": "2024-01-09",
+"until": "2029-01-09",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ATLAS DIAS INDIA PRIVATE LIMITED",
+"no": "MUM-1001",
+"issued": "2024-01-08",
+"until": "2029-01-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DOLPHIN & OCTOPUS MARINE SERVICES (OPC) PVT. LTD.",
+"no": "MUM-1002",
+"issued": "2024-07-09",
+"until": "2029-07-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Tomini Shipping Pvt Ltd",
+"no": "MUM-1003",
+"issued": "2024-01-08",
+"until": "2029-01-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INDMAN MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-1007",
+"issued": "2024-01-12",
+"until": "2029-01-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AYZ MARITIME NAVIGATION PRIVATE LIMITED",
+"no": "MUM-1009",
+"issued": "2024-03-22",
+"until": "2029-03-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "JAYINDRA MARINE PRIVATE LIMITED",
+"no": "MUM-1012",
+"issued": "2025-11-04",
+"until": "2030-11-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Melody Shipmanagement Private Limited",
+"no": "MUM-1013",
+"issued": "2024-04-02",
+"until": "2029-04-02",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "TRAVEXAAZ MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-1014",
+"issued": "2024-04-10",
+"until": "2029-04-10",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AAVISHKA SHIPPING PRIVATE LIMITED",
+"no": "MUM-1015",
+"issued": "2024-05-06",
+"until": "2029-05-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CLIPPER OCEANS VENTURES INDIA PRIVATE LIMITED",
+"no": "MUM-1016",
+"issued": "2024-04-08",
+"until": "2029-04-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "WEDGE BAY MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-1017",
+"issued": "2024-04-10",
+"until": "2029-04-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "CREW SARGE MARITIME PRIVATE LIMITED",
+"no": "MUM-1019",
+"issued": "2024-06-06",
+"until": "2029-06-06",
+"area": "other",
+"city": "Chandigarh"
+},
+{
+"name": "Jalashvaa Maritime Private Limited",
+"no": "MUM-1021",
+"issued": "2024-06-18",
+"until": "2029-06-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OSM THOME INDIA PRIVATE LIMITED",
+"no": "MUM-1022",
+"issued": "2024-06-19",
+"until": "2029-06-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "The Shipping Corporation of India Ltd",
+"no": "MUM-1025",
+"issued": "2024-07-16",
+"until": "2029-07-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VARREN MARINES SHIPPING PRIVATE LIMITED",
+"no": "MUM-1026",
+"issued": "2024-07-08",
+"until": "2029-07-08",
+"area": "navi",
+"city": "Vashi"
+},
+{
+"name": "SEAVANTEK SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-1027",
+"issued": "2024-07-29",
+"until": "2029-07-29",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "BBN Shipmanagement Private Limited",
+"no": "MUM-162020",
+"issued": "2024-08-12",
+"until": "2029-08-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEANONESM SOLUTIONS PRIVATE LIMITED",
+"no": "MUM-162021",
+"issued": "2024-08-09",
+"until": "2029-08-09",
+"area": "other",
+"city": "Mohali"
+},
+{
+"name": "EARWYN MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162025",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SQUADRON SHIPPING SOLUTIONS LLP",
+"no": "MUM-162027",
+"issued": "2024-10-10",
+"until": "2029-10-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEATRUCK MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162029",
+"issued": "2024-10-25",
+"until": "2029-10-25",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "West Coast Marine Yacht Services Pvt Ltd",
+"no": "MUM-162030",
+"issued": "2024-11-27",
+"until": "2029-11-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Full Ahead Marine & Offshore Private Limited",
+"no": "MUM-162031",
+"issued": "2024-12-09",
+"until": "2029-12-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARITEC TANKER MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162033",
+"issued": "2025-01-06",
+"until": "2030-01-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SINASTA MARITIME PRIVATE LIMITED",
+"no": "MUM-162034",
+"issued": "2025-01-14",
+"until": "2030-01-14",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "RARITY MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-162036",
+"issued": "2025-02-04",
+"until": "2030-02-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNAONE SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162038",
+"issued": "2025-02-10",
+"until": "2030-02-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DUFFERIN MARITIME LLP",
+"no": "MUM-162040",
+"issued": "2025-05-20",
+"until": "2030-05-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA SHIP NAVIGATION PVT. LTD.",
+"no": "MUM-162044",
+"issued": "2025-10-17",
+"until": "2030-10-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Arinah Shipping Services Private Limited",
+"no": "MUM-162048",
+"issued": "2026-02-09",
+"until": "2031-02-09",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "OCEAN ACHIEVER MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162049",
+"issued": "2025-12-23",
+"until": "2030-12-23",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "IS INDIA MARINE TECHNICAL SERVICES PRIVATE LIMITED",
+"no": "MUM-162053",
+"issued": "2026-02-23",
+"until": "2031-02-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MAHADEVA SHIPPING & MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162056",
+"issued": "2026-04-15",
+"until": "2031-04-15",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Mirsh Ship Management Service Pvt Ltd",
+"no": "MUM-162057",
+"issued": "2026-04-15",
+"until": "2031-04-15",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "Varbat Ship Management Private Limited",
+"no": "MUM-162058",
+"issued": "2026-11-02",
+"until": "2031-11-02",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "NORDSHIPS MARITIME PRIVATE LIMITED",
+"no": "MUM-162060",
+"issued": "2026-05-18",
+"until": "2031-05-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Arlo Ship Management Private Limited",
+"no": "MUM-162064",
+"issued": "2026-08-24",
+"until": "2031-08-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "North Shipping Pvt. Ltd",
+"no": "MUM-162065",
+"issued": "2026-09-10",
+"until": "2031-09-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CENTAURI SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162066",
+"issued": "2026-10-06",
+"until": "2031-10-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHOOLIN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162067",
+"issued": "2026-08-24",
+"until": "2031-08-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SYNERGY NORDIC SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162069",
+"issued": "2026-09-02",
+"until": "2031-09-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NauticFleet Private Limited",
+"no": "MUM-162072",
+"issued": "2026-09-01",
+"until": "2031-09-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "JBS MARINE AND LOGISTICS PRIVATE LIMITED",
+"no": "MUM-162074",
+"issued": "2026-10-13",
+"until": "2031-10-13",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "VIGIL SEA SERVICES PRIVATE LIMITED",
+"no": "MUM-162076",
+"issued": "2026-10-31",
+"until": "2031-10-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "7 STAR SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162077",
+"issued": "2021-12-02",
+"until": "2031-12-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Nawa Marine Pvt Ltd",
+"no": "MUM-162078",
+"issued": "2026-10-15",
+"until": "2031-10-15",
+"area": "navi",
+"city": "Vashi"
+},
+{
+"name": "INTERMARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162081",
+"issued": "2021-12-24",
+"until": "2031-12-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AVITRON OCEAN LLP",
+"no": "MUM-162082",
+"issued": "2026-10-05",
+"until": "2031-10-05",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "DWELLO SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162084",
+"issued": "2022-01-06",
+"until": "2027-01-06",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "Blue Fortune Ship Management Pvt Ltd",
+"no": "MUM-162086",
+"issued": "2022-01-11",
+"until": "2031-06-08",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "BLACK GOLD MARINE PRIVATE LIMITED",
+"no": "MUM-162088",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ADYAH SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162089",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Navires Ship Management",
+"no": "MUM-162094",
+"issued": "2022-03-11",
+"until": "2027-03-11",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "DULARI MARINE SERVICES PVT LTD",
+"no": "MUM-162095",
+"issued": "2022-03-17",
+"until": "2027-03-17",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Vigma Maritime Services Private Limited",
+"no": "MUM-162096",
+"issued": "2022-05-02",
+"until": "2027-05-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VIGHNAHARA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162097",
+"issued": "2022-05-02",
+"until": "2027-05-02",
+"area": "delhi",
+"city": "Delhi"
+},
+{
+"name": "TAURUS MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162098",
+"issued": "2022-05-02",
+"until": "2027-05-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NEREUS MARINE PRIVATE LIMITED",
+"no": "MUM-162099",
+"issued": "2022-05-02",
+"until": "2027-05-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "RS ANGEL SHIP MANAGEMENT OPC PRIVATE LIMITED",
+"no": "MUM-162101",
+"issued": "2022-05-24",
+"until": "2027-05-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SPM SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162102",
+"issued": "2022-05-24",
+"until": "2027-05-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ITF Marine Services (OPC) Private Limited",
+"no": "MUM-162103",
+"issued": "2022-05-24",
+"until": "2027-05-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "EASTAWAY (INDIA) PRIVATE LIMITED",
+"no": "MUM-162104",
+"issued": "2022-05-24",
+"until": "2027-05-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNIOCEAN MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162105",
+"issued": "2022-06-02",
+"until": "2027-06-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BLOOM SPRINT SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162106",
+"issued": "2022-06-02",
+"until": "2027-06-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Nex Shipping Services Pvt Ltd",
+"no": "MUM-162107",
+"issued": "2022-06-01",
+"until": "2027-06-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "First Fine Marine Services Private Limited",
+"no": "MUM-162108",
+"issued": "2022-06-14",
+"until": "2027-06-14",
+"area": "other",
+"city": "Nashik"
+},
+{
+"name": "WORLD SHIPS MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162109",
+"issued": "2022-07-15",
+"until": "2027-07-15",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ENERGIOS MARITIME PRIVATE LIMITED",
+"no": "MUM-162110",
+"issued": "2022-07-22",
+"until": "2027-07-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAESS SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162111",
+"issued": "2022-07-22",
+"until": "2027-07-22",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Trishula Maritime Private Limited",
+"no": "MUM-162112",
+"issued": "2022-08-05",
+"until": "2027-08-05",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ELVIS SHIP MANAGEMENT LLP",
+"no": "MUM-162114",
+"issued": "2022-09-22",
+"until": "2027-09-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OLYMPIA SHIPPING AND LOGISTIC PRIVATE LIMITED",
+"no": "MUM-162117",
+"issued": "2022-10-21",
+"until": "2027-10-21",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "SHREYSUN GLOBAL SHIPPING PRIVATE LIMITED",
+"no": "MUM-162118",
+"issued": "2022-10-21",
+"until": "2027-10-21",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "MAS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162119",
+"issued": "2022-10-28",
+"until": "2027-10-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SERAPHIC MARINE PRIVATE LIMITED",
+"no": "MUM-162120",
+"issued": "2022-10-21",
+"until": "2027-10-21",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "Aqua Ocean Ship Management Private Limited",
+"no": "MUM-162121",
+"issued": "2022-12-02",
+"until": "2027-12-02",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "CLIFF SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162124",
+"issued": "2022-12-28",
+"until": "2027-12-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DELTA MARITIME AND INDUSTRIAL SKILL TRAINING INSTITUTE PRIVATE LIMITED",
+"no": "MUM-162128",
+"issued": "2023-01-05",
+"until": "2028-01-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TIGHTSHIP SHIPPING MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162129",
+"issued": "2023-01-06",
+"until": "2028-01-06",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ICOON MARINE PRIVATE LIMITED",
+"no": "MUM-162131",
+"issued": "2023-01-12",
+"until": "2028-01-12",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SNP SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162132",
+"issued": "2023-01-12",
+"until": "2028-01-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TRISTARR MARITIME AND SHIPPING PRIVATE LIMITED",
+"no": "MUM-162133",
+"issued": "2023-01-12",
+"until": "2028-01-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "XFINITY MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-162134",
+"issued": "2023-01-27",
+"until": "2028-01-27",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "OLYMPUS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162135",
+"issued": "2023-01-31",
+"until": "2028-01-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ALL WEATHER SHIPPING, TRADING & SERVICES PRIVATE LIMITED",
+"no": "MUM-162139",
+"issued": "2023-02-22",
+"until": "2028-02-22",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OCEAN FORTUNE MARINE PRIVATE LIMITED",
+"no": "MUM-162140",
+"issued": "2023-02-22",
+"until": "2028-02-22",
+"area": "delhi",
+"city": "Delhi"
+},
+{
+"name": "LOADLINE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162141",
+"issued": "2023-02-23",
+"until": "2028-02-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GSR Maritime Ventures LLP",
+"no": "MUM-162142",
+"issued": "2023-02-23",
+"until": "2028-02-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Agata Maritime Private Limited",
+"no": "MUM-162144",
+"issued": "2023-03-10",
+"until": "2028-03-10",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "D'LAT SHIP MANAGEMENT & TRADING LLP",
+"no": "MUM-162145",
+"issued": "2023-03-23",
+"until": "2028-03-23",
+"area": "other",
+"city": "Dehradun"
+},
+{
+"name": "GRIT SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162146",
+"issued": "2023-03-23",
+"until": "2028-03-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "G.LINE MARITIME PRIVATE LIMITED.",
+"no": "MUM-162148",
+"issued": "2023-03-30",
+"until": "2028-03-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SHOROX SHIPPING(OPC) PRIVATE LIMITED",
+"no": "MUM-162149",
+"issued": "2023-03-30",
+"until": "2028-03-30",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "HSM SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162151",
+"issued": "2023-04-20",
+"until": "2028-04-20",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "APS31 MARINE SHIPPING MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162152",
+"issued": "2023-04-28",
+"until": "2028-04-28",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Alba Marine services Pvt. Ltd",
+"no": "MUM-162153",
+"issued": "2023-04-28",
+"until": "2028-04-28",
+"area": "navi",
+"city": "Nerul"
+},
+{
+"name": "VIET-ANDO MARITIME (OPC) PRIVATE LIMITED",
+"no": "MUM-162154",
+"issued": "2023-05-02",
+"until": "2028-05-02",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "PRUDENCE MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162155",
+"issued": "2023-05-03",
+"until": "2028-05-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ROY MARITIME SERVICES LLP",
+"no": "MUM-162156",
+"issued": "2023-05-09",
+"until": "2028-05-09",
+"area": "other",
+"city": "Jamnagar"
+},
+{
+"name": "OCEANIC EXPRESS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162157",
+"issued": "2023-05-24",
+"until": "2028-05-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "STM SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162160",
+"issued": "2023-05-30",
+"until": "2028-05-30",
+"area": "other",
+"city": "Chandigarh"
+},
+{
+"name": "CORMORANT SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162161",
+"issued": "2023-05-31",
+"until": "2028-05-31",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "OCEANFRONT SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162162",
+"issued": "2023-05-31",
+"until": "2028-05-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Invictus Shipping Private Limited",
+"no": "MUM-162163",
+"issued": "2023-06-19",
+"until": "2028-06-19",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "HUMBLE BEE CREW MANAGEMENT (OPC) PVT LTD",
+"no": "MUM-162164",
+"issued": "2023-06-19",
+"until": "2028-06-19",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "ATLANZA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162165",
+"issued": "2023-06-30",
+"until": "2028-06-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PISTIS MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162166",
+"issued": "2026-01-14",
+"until": "2028-06-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Ocean Edge Maritime Services Pvt Ltd",
+"no": "MUM-162167",
+"issued": "2023-07-03",
+"until": "2028-07-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SAI OCEAN MARINE SERVICES AND CONSULTANCY PRIVATE LIMITED",
+"no": "MUM-162169",
+"issued": "2023-07-11",
+"until": "2028-07-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AATLAANTAS RECRUTING PRIVATE LIMITED",
+"no": "MUM-162170",
+"issued": "2023-07-11",
+"until": "2028-07-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Tensa Ship Management Private Limited",
+"no": "MUM-162171",
+"issued": "2023-07-21",
+"until": "2028-07-21",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "Swastik Offshore Services Private Limited",
+"no": "MUM-162172",
+"issued": "2023-07-21",
+"until": "2028-07-21",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "ASP CREWSHIPS INDIA PRIVATE LIMITED",
+"no": "MUM-162174",
+"issued": "2023-07-25",
+"until": "2028-07-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ARC SHIP MANAGEMENT AND CHARTERING",
+"no": "MUM-162175",
+"issued": "2023-07-25",
+"until": "2028-07-25",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEA POINT SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162176",
+"issued": "2023-07-25",
+"until": "2028-07-25",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "GEETA SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162178",
+"issued": "2023-07-26",
+"until": "2028-07-26",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RSJ MARINE LLP",
+"no": "MUM-162179",
+"issued": "2023-07-26",
+"until": "2028-07-26",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "JBS SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162181",
+"issued": "2023-08-09",
+"until": "2028-08-09",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ALTITUDE MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162183",
+"issued": "2023-08-28",
+"until": "2028-08-28",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "JALASARE MARINE PRIVATE LIMITED",
+"no": "MUM-162184",
+"issued": "2023-09-06",
+"until": "2028-09-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "STS MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162185",
+"issued": "2023-09-07",
+"until": "2028-09-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRAYATI SHIPPING PVT LTD",
+"no": "MUM-162187",
+"issued": "2023-10-11",
+"until": "2028-10-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SIMA MARINE (INDIA) PVT. LTD.",
+"no": "MUM-162188",
+"issued": "2023-10-27",
+"until": "2028-10-27",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AL SARIB SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162190",
+"issued": "2023-11-01",
+"until": "2028-11-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VASUNDHARA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162193",
+"issued": "2023-11-17",
+"until": "2028-11-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SAFINA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162194",
+"issued": "2023-11-28",
+"until": "2028-11-28",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "CS MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162195",
+"issued": "2023-12-22",
+"until": "2028-12-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA VOYAGE SHIP MANAGEMENT LLP",
+"no": "MUM-162196",
+"issued": "2024-01-04",
+"until": "2029-01-04",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "MARINE PRIDE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162197",
+"issued": "2024-01-10",
+"until": "2029-01-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Mahakal Marine Requirements Private Limited",
+"no": "MUM-162200",
+"issued": "2024-02-07",
+"until": "2029-02-07",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "STERNIDAE SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162203",
+"issued": "2024-02-13",
+"until": "2029-02-13",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "MARIWISE MARITIME PRIVATE LIMITED",
+"no": "MUM-162204",
+"issued": "2024-02-14",
+"until": "2029-02-14",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "Sea Scout Global Private Limited",
+"no": "MUM-162205",
+"issued": "2024-02-14",
+"until": "2029-02-14",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "CASPIA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162206",
+"issued": "2024-02-16",
+"until": "2029-02-16",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "BLESSO SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162212",
+"issued": "2024-03-01",
+"until": "2029-03-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEAWOODS MARITIME PRIVATE LIMITED",
+"no": "MUM-162213",
+"issued": "2024-03-01",
+"until": "2029-03-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "MAKARA MARITIME PRIVATE LIMITED",
+"no": "MUM-162218",
+"issued": "2024-03-12",
+"until": "2029-03-12",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "J R MARINE MANPOWER CONSULTANCY PRIVATE LIMITED",
+"no": "MUM-162219",
+"issued": "2024-03-12",
+"until": "2029-03-12",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "FERNANDES SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162222",
+"issued": "2024-03-18",
+"until": "2029-03-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BHARATI SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162224",
+"issued": "2024-03-22",
+"until": "2029-03-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GREAT INDIA SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162227",
+"issued": "2024-04-02",
+"until": "2029-04-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Mahaseth Shipping Services Private Limited",
+"no": "MUM-162228",
+"issued": "2024-04-10",
+"until": "2029-04-10",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AMJ SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162229",
+"issued": "2024-04-24",
+"until": "2029-04-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "S.G. MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-162232",
+"issued": "2024-04-30",
+"until": "2029-04-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EMINENCE MARINE PRIVATE LIMITED",
+"no": "MUM-162233",
+"issued": "2024-04-30",
+"until": "2029-04-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEAN K SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162237",
+"issued": "2024-05-03",
+"until": "2029-05-03",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "IRES SHIP MANAGEMENT LLP",
+"no": "MUM-162238",
+"issued": "2024-05-03",
+"until": "2029-05-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VARUNI MARINE SERVICES.PVT.LTD",
+"no": "MUM-162239",
+"issued": "2024-05-22",
+"until": "2029-05-22",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Arshiba Shipping Services Private Limited",
+"no": "MUM-162240",
+"issued": "2024-05-22",
+"until": "2029-05-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARISUN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162241",
+"issued": "2024-05-22",
+"until": "2029-05-22",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "OCEAN DREAM MARINE PRIVATE LIMITED",
+"no": "MUM-162242",
+"issued": "2024-06-06",
+"until": "2029-06-06",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SEAVIEW SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162245",
+"issued": "2024-06-21",
+"until": "2029-06-21",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "EMARAT SHIPPING MANAGEMENT (INDIA) PVT LTD",
+"no": "MUM-162246",
+"issued": "2024-06-21",
+"until": "2029-06-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NORBULK CREWING SERVICES INDIA PVT LTD",
+"no": "MUM-162249",
+"issued": "2024-07-05",
+"until": "2029-07-05",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "TRILOGY SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162250",
+"issued": "2024-07-10",
+"until": "2029-07-10",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AAYANSH SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162252",
+"issued": "2024-07-15",
+"until": "2029-07-15",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "GDSHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162254",
+"issued": "2024-07-16",
+"until": "2029-07-16",
+"area": "other",
+"city": "Mathura"
+},
+{
+"name": "NSS SHIPPING PRIVATE LIMITED",
+"no": "MUM-162256",
+"issued": "2024-07-29",
+"until": "2029-07-29",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Western Crew Management Services (India) Pvt Ltd",
+"no": "MUM-162257",
+"issued": "2024-07-30",
+"until": "2029-07-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAGELLAN CREWING MANAGEMENT LLP",
+"no": "MUM-162259",
+"issued": "2024-08-21",
+"until": "2029-08-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Kiwa Shipping LLP",
+"no": "MUM-162260",
+"issued": "2024-08-27",
+"until": "2029-08-27",
+"area": "other",
+"city": "Chandigarh"
+},
+{
+"name": "Sharv Ship Management (OPC) Private Limited",
+"no": "MUM-162262",
+"issued": "2024-09-02",
+"until": "2029-09-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MORSE CODE MARINE SERVICES PVT LTD",
+"no": "MUM-162263",
+"issued": "2024-09-04",
+"until": "2029-09-04",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AUSTIX HOSPITALITY PRIVATE LIMITED",
+"no": "MUM-162264",
+"issued": "2024-09-12",
+"until": "2029-09-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SEAGER MARITIME PRIVATE LIMITED",
+"no": "MUM-162265",
+"issued": "2024-09-12",
+"until": "2029-09-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Sea Breeze Ship Management Private Limited",
+"no": "MUM-162266",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SUPREME MARINE SERVICES PVT LTD",
+"no": "MUM-162268",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "KENIVAA SHIPPING PRIVATE LIMITED",
+"no": "MUM-162269",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AUBURN SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162270",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "CENTINAL MARITIME RECRUITMENT PRIVATE LIMITED",
+"no": "MUM-162271",
+"issued": "2024-09-24",
+"until": "2029-09-24",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "Symbiosis Marine Private Limited",
+"no": "MUM-162272",
+"issued": "2024-09-24",
+"until": "2029-09-24",
+"area": "other",
+"city": "Khopoli"
+},
+{
+"name": "NSSM SHIP SERVICES PRIVATE LIMITED",
+"no": "MUM-162275",
+"issued": "2024-10-11",
+"until": "2029-10-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SIX DEGREES SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162277",
+"issued": "2024-10-11",
+"until": "2029-10-11",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "RAMAN SHIP MANAGEMENT (INDIA) PRIVATE LIMITED",
+"no": "MUM-162278",
+"issued": "2024-10-11",
+"until": "2029-10-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "NORSEMAN SHIP SERVICES INDIA PRIVATE LIMITED",
+"no": "MUM-162279",
+"issued": "2024-10-22",
+"until": "2029-10-22",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "GIPHY NEVILLE INTERNATIONAL PRIVATE LIMITED",
+"no": "MUM-162280",
+"issued": "2024-10-22",
+"until": "2029-10-22",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Aliance Ship Management Private Limited",
+"no": "MUM-162281",
+"issued": "2024-10-30",
+"until": "2029-10-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SASVAT SHIPPING PRIVATE LIMITED",
+"no": "MUM-162282",
+"issued": "2024-11-14",
+"until": "2029-11-14",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "KNOTS SHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162284",
+"issued": "2024-11-25",
+"until": "2029-11-25",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "JAIRAJ MARINE SERVICES LLP",
+"no": "MUM-162287",
+"issued": "2024-12-04",
+"until": "2029-12-04",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Adsun Offshore Diving Contractors Private Limited",
+"no": "MUM-162290",
+"issued": "2024-12-11",
+"until": "2029-12-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ESCALATION MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162292",
+"issued": "2024-12-17",
+"until": "2029-12-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "KALYUG SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162295",
+"issued": "2024-12-30",
+"until": "2029-12-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AVGM SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162296",
+"issued": "2024-12-30",
+"until": "2029-12-30",
+"area": "other",
+"city": "Mohali"
+},
+{
+"name": "Northern Alliance Shipping Agency Private Limited",
+"no": "MUM-162302",
+"issued": "2025-01-24",
+"until": "2030-01-24",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "HIGHWAVES SHIPPING PRIVATE LIMITED",
+"no": "MUM-162303",
+"issued": "2025-01-24",
+"until": "2030-01-24",
+"area": "delhi",
+"city": "Greater Noida"
+},
+{
+"name": "Naresh Deep Sea Shipping And Manning Services LLP",
+"no": "MUM-162304",
+"issued": "2025-01-24",
+"until": "2030-01-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AQUASPHERE MARINE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162305",
+"issued": "2025-01-24",
+"until": "2030-01-24",
+"area": "other",
+"city": "Mohali"
+},
+{
+"name": "RPS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162308",
+"issued": "2025-02-06",
+"until": "2030-02-06",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OCENA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162310",
+"issued": "2025-02-13",
+"until": "2030-02-13",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BALAJI SUPPORT SERVICES LLP",
+"no": "MUM-162311",
+"issued": "2025-02-14",
+"until": "2030-02-14",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SPLENDID SAIL MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162313",
+"issued": "2025-02-24",
+"until": "2030-02-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AQUANOVA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162314",
+"issued": "2025-02-24",
+"until": "2030-02-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ALI INTERNATIONAL SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162315",
+"issued": "2025-02-24",
+"until": "2030-02-24",
+"area": "other",
+"city": "Abdullapur"
+},
+{
+"name": "SEAREEF SHIP MANAGEMENT INDIA PVT LTD",
+"no": "MUM-162316",
+"issued": "2025-02-24",
+"until": "2030-02-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "NAVTEX MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162317",
+"issued": "2025-03-03",
+"until": "2030-03-03",
+"area": "other",
+"city": "Agra"
+},
+{
+"name": "Kami Marine and Trade Central Pvt Ltd",
+"no": "MUM-162319",
+"issued": "2025-03-18",
+"until": "2030-03-18",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "BLUE-JAY SHIPPING PVT LTD",
+"no": "MUM-162320",
+"issued": "2025-03-18",
+"until": "2030-03-18",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ALTERSEA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162321",
+"issued": "2025-03-18",
+"until": "2030-03-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Navicom Marine Shipping Private Limited",
+"no": "MUM-162322",
+"issued": "2025-03-18",
+"until": "2030-03-18",
+"area": "other",
+"city": "Varanasi"
+},
+{
+"name": "Kamaxi Overseas Consultants LLP",
+"no": "MUM-162323",
+"issued": "2025-03-20",
+"until": "2030-03-20",
+"area": "goa",
+"city": "Verna"
+},
+{
+"name": "VICTORIA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162324",
+"issued": "2025-03-20",
+"until": "2030-03-20",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "LEHAR MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162325",
+"issued": "2025-03-21",
+"until": "2030-03-21",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "APURVA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162326",
+"issued": "2025-03-27",
+"until": "2030-03-27",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "CMA SHIPS INDIA PRIVATE LIMITED",
+"no": "MUM-162328",
+"issued": "2025-04-11",
+"until": "2030-04-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FLEET OCEAN LLP",
+"no": "MUM-162329",
+"issued": "2025-04-17",
+"until": "2030-04-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEA SEVAN SHIPPING LLP",
+"no": "MUM-162330",
+"issued": "2025-04-17",
+"until": "2030-04-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "VAP ONE SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162332",
+"issued": "2025-04-28",
+"until": "2030-04-28",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "SAIRAM SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162333",
+"issued": "2025-05-01",
+"until": "2030-05-01",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "GLENPORT SHIPPING INDIA PRIVATE LIMITED",
+"no": "MUM-162336",
+"issued": "2025-05-21",
+"until": "2030-05-21",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "FRONTWAY SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162337",
+"issued": "2025-05-20",
+"until": "2030-05-20",
+"area": "other",
+"city": "Dehradun"
+},
+{
+"name": "SEA WORTH SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162338",
+"issued": "2025-05-30",
+"until": "2030-05-30",
+"area": "navi",
+"city": "Nerul"
+},
+{
+"name": "Evara Ship Management Private Limited",
+"no": "MUM-162340",
+"issued": "2025-06-04",
+"until": "2030-06-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Edith Maritime Services Private Limited",
+"no": "MUM-162343",
+"issued": "2025-06-19",
+"until": "2030-06-19",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "S.K.S. KRISHI MARINE SERVICES (OPC) PRIVATE LIMITED",
+"no": "MUM-162345",
+"issued": "2025-06-19",
+"until": "2030-06-19",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "SSR MARINE SERVICES PVT LTD",
+"no": "MUM-162347",
+"issued": "2025-06-20",
+"until": "2030-06-20",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "EXYNOS MANNING AGENCY PRIVATE LIMITED",
+"no": "MUM-162348",
+"issued": "2025-06-20",
+"until": "2030-06-20",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Wavecraft Marine Private Limited",
+"no": "MUM-162350",
+"issued": "2025-07-01",
+"until": "2030-07-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Afond Ship Management LLP",
+"no": "MUM-162351",
+"issued": "2025-07-10",
+"until": "2030-07-10",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OCEANOVA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162352",
+"issued": "2025-07-18",
+"until": "2030-07-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PPM SHIPPING PRIVATE LIMITED",
+"no": "MUM-162353",
+"issued": "2025-07-30",
+"until": "2030-07-30",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "FYLDE SHIP MANAGEMENT LLP",
+"no": "MUM-162354",
+"issued": "2025-08-11",
+"until": "2030-08-11",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "SOLARIS MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162355",
+"issued": "2025-10-01",
+"until": "2030-10-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "GEM MANNING SERVICES PRIVATE LIMITED",
+"no": "MUM-162356",
+"issued": "2025-10-01",
+"until": "2030-10-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RUBICON MARITIME INDIA PRIVATE LIMITED",
+"no": "MUM-162357",
+"issued": "2025-10-16",
+"until": "2030-10-16",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Aga Aqua Marine Private Limited",
+"no": "MUM-162358",
+"issued": "2025-10-16",
+"until": "2030-10-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HARBOREX SHIPPING AND MARINE SERVICES LLP",
+"no": "MUM-162359",
+"issued": "2025-11-14",
+"until": "2030-11-14",
+"area": "thane",
+"city": "Virar"
+},
+{
+"name": "NAVI GRACE SHIP MANAGEMENT LLP",
+"no": "MUM-162360",
+"issued": "2025-11-14",
+"until": "2030-11-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "IRISH MARITIME INDIA PRIVATE LIMITED",
+"no": "MUM-162361",
+"issued": "2025-11-28",
+"until": "2030-11-28",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "RAMONA OFFSHORE LLP",
+"no": "MUM-162362",
+"issued": "2025-11-28",
+"until": "2030-11-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "JESSHIP MANAGEMENT LLP",
+"no": "MUM-162363",
+"issued": "2025-11-28",
+"until": "2030-11-28",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "PRIMSHIP CREWING PRIVATE LIMITED",
+"no": "MUM-162364",
+"issued": "2025-12-11",
+"until": "2030-12-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ASTURIAS SHIP CHANDLERS PRIVATE LIMITED",
+"no": "MUM-162365",
+"issued": "2025-12-11",
+"until": "2030-12-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DELTA RECRUITMENT CONSULTANTS PRIVATE LIMITED",
+"no": "MUM-162366",
+"issued": "2025-12-16",
+"until": "2030-12-16",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "BERNHARD SCHULTE CRUISE & HOSPITALITY SERVICES (INDIA) PRIVATE LIMITED",
+"no": "MUM-162367",
+"issued": "2026-01-19",
+"until": "2031-01-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SINCLUS MARKETING SERVICES PRIVATE LIMITED",
+"no": "MUM-162368",
+"issued": "2026-02-19",
+"until": "2031-02-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HEROICAL MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162369",
+"issued": "2026-03-06",
+"until": "2031-03-06",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "KAVMA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162370",
+"issued": "2026-04-13",
+"until": "2031-04-13",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "Sodexo India Services Private Limited",
+"no": "MUM-162371",
+"issued": "2026-04-21",
+"until": "2031-04-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ULTRA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162372",
+"issued": "2026-04-24",
+"until": "2031-04-24",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "DELOS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162373",
+"issued": "2026-05-06",
+"until": "2031-05-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Neosea Talent Management Pvt. Ltd.",
+"no": "MUM-162374",
+"issued": "2026-05-08",
+"until": "2031-05-08",
+"area": "other",
+"city": "Roorkee"
+},
+{
+"name": "UMMS MANNING SERVICES PRIVATE LIMITED",
+"no": "MUM-162375",
+"issued": "2026-05-08",
+"until": "2031-05-08",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "GMOS World Private Limited",
+"no": "MUM-162376",
+"issued": "2026-05-19",
+"until": "2031-05-19",
+"area": "other",
+"city": "Dehradun"
+},
+{
+"name": "Barrow & Trent Shipping India Private Limited",
+"no": "MUM-162377",
+"issued": "2026-06-15",
+"until": "2031-06-15",
+"area": "delhi",
+"city": "Delhi"
+},
+{
+"name": "NAVIQUEST SHIPPING PRIVATE LIMITED",
+"no": "MUM-162378",
+"issued": "2026-06-17",
+"until": "2031-06-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "PENTA STAR SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162379",
+"issued": "2026-07-01",
+"until": "2031-07-01",
+"area": "navi",
+"city": "Sanpada"
+},
+{
+"name": "OJAPALI SHIPPING PRIVATE LIMITED",
+"no": "MUM-162380",
+"issued": "2026-08-03",
+"until": "2031-08-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRUDENT MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162381",
+"issued": "2026-08-03",
+"until": "2031-08-03",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "AURA RECRUITERS PRIVATE LIMITED",
+"no": "MUM-162382",
+"issued": "2026-08-03",
+"until": "2031-08-03",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "SRIVAR SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162383",
+"issued": "2026-08-03",
+"until": "2031-08-03",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "IVMS MARITIME PRIVATE LIMITED",
+"no": "MUM-162384",
+"issued": "2026-08-13",
+"until": "2031-08-13",
+"area": "other",
+"city": "Maharashtra"
+},
+{
+"name": "CARBON SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162385",
+"issued": "2026-08-13",
+"until": "2031-08-13",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "SPECTRUM MARINE AND SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162386",
+"issued": "2026-08-13",
+"until": "2031-08-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CROSSWIND MARRITIME SERVICES LLP",
+"no": "MUM-162387",
+"issued": "2026-09-02",
+"until": "2031-09-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Cirrus Marine LLP",
+"no": "MUM-162391",
+"issued": "2026-09-15",
+"until": "2031-09-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Unifleet Marine Services Pvt Ltd",
+"no": "MUM-162392",
+"issued": "2026-09-17",
+"until": "2031-09-17",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BLUE SHARK SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162393",
+"issued": "2026-10-30",
+"until": "2031-10-30",
+"area": "other",
+"city": "Mohali"
+},
+{
+"name": "GA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162394",
+"issued": "2026-10-30",
+"until": "2031-10-30",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "SHIPIVISHTA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162395",
+"issued": "2026-10-31",
+"until": "2031-10-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GOODMORE MARITIME SERVICES LLP",
+"no": "MUM-162397",
+"issued": "2026-11-10",
+"until": "2031-11-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SANGLE & SONS CORPORATION LLP",
+"no": "MUM-162398",
+"issued": "2026-11-19",
+"until": "2031-06-18",
+"area": "thane",
+"city": "Virar"
+},
+{
+"name": "NAUTIFLEET SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162401",
+"issued": "2026-12-04",
+"until": "2031-06-18",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "ASHUTOSH MARINE PRIVATE LIMITED",
+"no": "MUM-301",
+"issued": "2024-10-25",
+"until": "2029-10-25",
+"area": "mumbai",
+"city": "Mumbai"
+}
+],
+"inactive": [
+{
+"name": "TRADEX SHIPPING CO (P) LTD",
+"no": "CHN-001",
+"issued": "2021-02-23",
+"until": "2026-02-23",
+"area": "chennai",
+"city": "Chengalpattu"
+},
+{
+"name": "ADARSH SHIP MANAGEMENT (P) LTD., CHENNAI",
+"no": "CHN-002",
+"issued": null,
+"until": "2018-04-14",
+"area": "other",
+"city": "India"
+},
+{
+"name": "APOLLO CREW MANAGEMENT INDIA PRIVATE LTD.",
+"no": "CHN-003",
+"issued": "2021-12-23",
+"until": "2026-12-23",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "VINU SHIPPING AGENCY PVT. LTD. CHENNAI",
+"no": "CHN-004",
+"issued": null,
+"until": "2016-11-22",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "EC SHIP MANAGEMENT COMPANY LIMITED., CHENNAI",
+"no": "CHN-005",
+"issued": null,
+"until": "2014-02-14",
+"area": "other",
+"city": "India"
+},
+{
+"name": "CRESCENT SHIPPING AGENCY (I) PVT. LTD., CHENNAI",
+"no": "CHN-007",
+"issued": null,
+"until": "2012-02-29",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "FLEET MANAGEMENT PVT LTD.",
+"no": "CHN-008",
+"issued": null,
+"until": "2013-04-24",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SYNERGY MARITIME PVT. LTD.",
+"no": "CHN-009",
+"issued": null,
+"until": "2018-03-01",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "ARARAT SHIP MANAGEMENT SERVICES PVT LTD.",
+"no": "CHN-013",
+"issued": "2014-11-21",
+"until": "2019-10-26",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "ABH MARINE SERVICES PVT LTD.",
+"no": "CHN-016",
+"issued": "2010-05-14",
+"until": "2020-03-10",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "OSCAR MARITIME AND OFFSHORE PVT. LTD.",
+"no": "CHN-017",
+"issued": null,
+"until": "2015-06-15",
+"area": "other",
+"city": "Visakhapatnam"
+},
+{
+"name": "HINTERLAND SHIPPING & MARINE SERVICES PRIVATE LTD.",
+"no": "CHN-019",
+"issued": null,
+"until": "2016-01-09",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "MISC AGENCIES (INDIA) PVT LTD",
+"no": "CHN-021",
+"issued": null,
+"until": "2016-01-15",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "ALBATROSS SHIPPING AGENCIES (I) PVT. LTD.",
+"no": "CHN-023",
+"issued": "2021-08-26",
+"until": "2026-06-19",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "RA MARINE SERVICES PVT. LTD.",
+"no": "CHN-024",
+"issued": null,
+"until": "2017-05-08",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "INTER OCEANIC MARINE SERVICES PVT.LTD.",
+"no": "CHN-025",
+"issued": "2022-05-09",
+"until": "2027-05-09",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "VITA RECRUITERS PVT.LTD.",
+"no": "CHN-026",
+"issued": null,
+"until": "2017-12-05",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "INTERNATIONAL MARITIME ACADEMY",
+"no": "CHN-027",
+"issued": null,
+"until": "2014-02-21",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "COIMBATORE MARINE COLLEGE",
+"no": "CHN-028",
+"issued": null,
+"until": "2014-03-31",
+"area": "chennai",
+"city": "Coimbatore"
+},
+{
+"name": "COSMOPOLITAN TECHNOLOGY OF MARITIME",
+"no": "CHN-029",
+"issued": null,
+"until": "2014-05-12",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "TOTAL CARE SERVICES PVT.LTD.",
+"no": "CHN-030",
+"issued": null,
+"until": "2018-08-07",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "JESPA SHIPPING AGENCIES PVT LTD",
+"no": "CHN-032",
+"issued": "2014-03-04",
+"until": "2023-10-05",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SEACHANGE MARITIME INDIA PVT LTD",
+"no": "CHN-036",
+"issued": null,
+"until": "2018-08-26",
+"area": "other",
+"city": "Velachery"
+},
+{
+"name": "BRAVO SHIP MANAGEMENT PVT LTD",
+"no": "CHN-038",
+"issued": "2021-01-19",
+"until": "2026-01-19",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "JEYANTHINATHER MARINE & LOGISTICS COMPANY",
+"no": "CHN-039",
+"issued": "2016-03-18",
+"until": "2020-03-05",
+"area": "chennai",
+"city": "Tamil Nadu"
+},
+{
+"name": "VS MARINE PVT. LTD.",
+"no": "CHN-040",
+"issued": null,
+"until": "2021-05-24",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "WESTIN CRUISE CAREER PRIVATE LIMITED",
+"no": "CHN-041",
+"issued": "2016-10-24",
+"until": "2021-04-21",
+"area": "other",
+"city": "Hyderabad"
+},
+{
+"name": "OGEN SHIP MANAGEMENT PRIVATE LTD.",
+"no": "CHN-042",
+"issued": "2022-01-03",
+"until": "2027-01-03",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "OCEAN GROUP OVERSEAS CONSULTANT PRIVATE LIMITED",
+"no": "CHN-046",
+"issued": "2018-02-15",
+"until": "2023-05-09",
+"area": "kerala",
+"city": "Palakkad"
+},
+{
+"name": "VISION MARITIME PRIVATE LIMITED",
+"no": "CHN-047",
+"issued": "2018-04-26",
+"until": "2023-04-25",
+"area": "other",
+"city": "Kakinada"
+},
+{
+"name": "KSM NAVIGATION PRIVATE LIMITED",
+"no": "CHN-048",
+"issued": "2019-01-07",
+"until": "2028-03-08",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "KSK SHIPPING SERVICES LLP",
+"no": "CHN-050",
+"issued": "2019-07-11",
+"until": "2024-07-11",
+"area": "other",
+"city": "Pondicherry"
+},
+{
+"name": "HELENA SHIP MANAGEMENT SERVICES PVT LTD",
+"no": "CHN-051",
+"issued": "2019-10-14",
+"until": "2024-10-14",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "ERUDITO TRAINING SOLUTIONS PVT LTD",
+"no": "CHN-053",
+"issued": "2019-11-22",
+"until": "2024-11-22",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "UMAII SHIPPING PRIVATE LIMITED",
+"no": "CHN-054",
+"issued": "2020-01-23",
+"until": "2025-01-23",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "GALILEE SEA SERVICES PRIVATE LIMITED",
+"no": "CHN-056",
+"issued": "2020-06-05",
+"until": "2025-06-05",
+"area": "other",
+"city": "Visakhapatnam"
+},
+{
+"name": "AMJ SHIPPING AGENCY",
+"no": "CHN-057",
+"issued": "2021-03-09",
+"until": "2026-03-09",
+"area": "chennai",
+"city": "Tuticorin"
+},
+{
+"name": "V AND G MARINE SERVICES LLP",
+"no": "CHN-060",
+"issued": "2022-05-13",
+"until": "2027-05-13",
+"area": "other",
+"city": "Visakhapatnam"
+},
+{
+"name": "DOLPHIN SHIP MANAGEMENT AND CONSULTANCY PVT LTD",
+"no": "CHN-162080",
+"issued": "2021-12-08",
+"until": "2026-12-08",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "ARI STAR SHIPPING PVT LTD",
+"no": "CHN-162217",
+"issued": "2024-03-08",
+"until": "2029-03-08",
+"area": "kerala",
+"city": "Ernakulam"
+},
+{
+"name": "Sailorswave Ship Management Private Limited",
+"no": "CHN-162290",
+"issued": "2024-12-10",
+"until": "2029-12-10",
+"area": "other",
+"city": "Hyderabad"
+},
+{
+"name": "D S MARINE",
+"no": "KOL-001",
+"issued": null,
+"until": "2018-11-24",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "MAK LOGISTICS PVT LTD",
+"no": "KOL-003",
+"issued": null,
+"until": "2019-04-20",
+"area": "other",
+"city": "Islands"
+},
+{
+"name": "SILVOCA ASSOCIATES",
+"no": "KOL-005",
+"issued": null,
+"until": "2015-03-31",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "INTEGRITY SHIPS PRIVATE LIMITED",
+"no": "KOL-008",
+"issued": "2015-02-20",
+"until": "2019-12-25",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "JMT Overseas And Management Pvt Ltd",
+"no": "KOL-018",
+"issued": "2020-01-20",
+"until": "2025-01-20",
+"area": "other",
+"city": "Allahabad"
+},
+{
+"name": "SYGNIUS SHIP MANAGEMENT PVT. LTD.",
+"no": "KOL-020",
+"issued": "2020-11-17",
+"until": "2025-11-17",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "AURIGAA SHIP MANAGEMENT & MARINE SERVICES PRIVATE LIMITED",
+"no": "KOL-022",
+"issued": "2023-01-05",
+"until": "2028-01-05",
+"area": "other",
+"city": "Morabadi"
+},
+{
+"name": "ITT SHIPPING (PRIVATE) LIMITED",
+"no": "KOL-007",
+"issued": null,
+"until": "2019-03-11",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SARWAMANGLA MARINE ACADEMY PVT.LTD.",
+"no": "KOL-009",
+"issued": "2015-06-05",
+"until": "2025-06-04",
+"area": "other",
+"city": "Dhanbad"
+},
+{
+"name": "BLUE WHALE MARITIME PRIVATE LIMITED.",
+"no": "KOL-010",
+"issued": "2016-11-22",
+"until": "2021-08-11",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SAFEPASSAGE SHIPPING LLP",
+"no": "KOL-012",
+"issued": "2023-05-25",
+"until": "2028-05-25",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "SEA RISE MARINE SERVICES PVT. LTD.",
+"no": "KOL-014",
+"issued": "2018-03-23",
+"until": "2023-02-09",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "RAMANANDI MARINE AND SHIPPING SERVICES (OPC) PVT. LTD.",
+"no": "KOL-015",
+"issued": "2018-10-01",
+"until": "2023-05-09",
+"area": "kolkata",
+"city": "Bardhaman"
+},
+{
+"name": "SARBANAND MARINE SOLUTIONS PVT.LTD",
+"no": "KOL-016",
+"issued": "2018-12-10",
+"until": "2023-09-18",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "DANAOS OVERSEAS SHIPPING (OPC) PRIVATE LIMITED",
+"no": "KOL-162084",
+"issued": "2021-12-31",
+"until": "2026-12-31",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "OARS SHIPS PRIVATE LIMITED",
+"no": "KOL-162226",
+"issued": "2024-03-22",
+"until": "2029-03-22",
+"area": "kolkata",
+"city": "Sripally"
+},
+{
+"name": "Bridgewing Crew Management Private Limited",
+"no": "KOL-162295",
+"issued": "2025-02-10",
+"until": "2030-02-10",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "HUVA MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "KOL-162319",
+"issued": "2025-03-03",
+"until": "2030-03-03",
+"area": "kolkata",
+"city": "Kolkata"
+},
+{
+"name": "EXECUTIVE SHIP MANAGEMENT PTE. LTD., (BG IN OLD FORMAT)",
+"no": "MUM-001",
+"issued": null,
+"until": "2015-08-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ROOP SWAROOP SHIP MANAGEMENT (PVT) LTD.",
+"no": "MUM-005",
+"issued": null,
+"until": "2008-12-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAARLAND MANAGEMENT SERVICES PVT LTD.",
+"no": "MUM-010",
+"issued": null,
+"until": "2021-02-09",
+"area": "other",
+"city": "Muimbai"
+},
+{
+"name": "SEAWORLD MANAGEMENT SERVICES, MUMBAI",
+"no": "MUM-012",
+"issued": null,
+"until": "2011-03-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DEEJAY MARINE ENTERPRISES PVT. LTD., MUMBAI",
+"no": "MUM-013",
+"issued": null,
+"until": "2016-02-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OMCI SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-017",
+"issued": "2016-03-03",
+"until": "2021-03-02",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FORBES GOKAK LTD., MUMBAI",
+"no": "MUM-020",
+"issued": null,
+"until": "2011-05-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ORIENT EXPRESS SHIP MANAGEMENT LTD., MUMBAI",
+"no": "MUM-021",
+"issued": null,
+"until": "2019-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "J.M. BAXI AND CO., MUMBAI",
+"no": "MUM-025",
+"issued": null,
+"until": "2016-04-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PARAMOUNT SHIPPING AND MANAGEMENT PVT. LTD., MUMBAI",
+"no": "MUM-026",
+"issued": null,
+"until": "2011-07-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "APS MARITIME SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-027",
+"issued": "2016-07-27",
+"until": "2021-03-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ROYAL MARINE SERVICES, MUMBAI",
+"no": "MUM-028",
+"issued": null,
+"until": "2007-07-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OSM MARITIME SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-029",
+"issued": null,
+"until": "2021-02-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "N A MARINE SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-031",
+"issued": "2016-07-19",
+"until": "2021-07-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAHORSE SHIP AGENCIES PVT. LTD.,MUMBAI",
+"no": "MUM-033",
+"issued": null,
+"until": "2011-07-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EBONY SHIP MANAGEMENT PVT. LTD., MUMBAI",
+"no": "MUM-034",
+"issued": null,
+"until": "2011-07-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "KILLICK MARINE SERVICES PRIVATE LTD., MUMBAI",
+"no": "MUM-039",
+"issued": "2006-10-18",
+"until": "2022-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNITED OCEAN SHIP MANAGEMENT PVT. LTD., MUMBAI",
+"no": "MUM-040",
+"issued": null,
+"until": "2021-08-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SNP SHIPPING SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-041",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WEST ASIA EXPORTS AND IMPORTS PVT. LTD., MUMBAI",
+"no": "MUM-044",
+"issued": null,
+"until": "2011-11-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WORLDWIDE SHIP MANAGEMENT PRIVATE LTD.",
+"no": "MUM-046",
+"issued": null,
+"until": "2011-11-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FLEET PERSONNEL PVT. LTD., MUMBAI",
+"no": "MUM-048",
+"issued": "2021-06-09",
+"until": "2026-06-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Elektrans Shipping Pvt.Ltd",
+"no": "MUM-053",
+"issued": "2016-11-25",
+"until": "2021-07-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LINK INDIA MARINE PVT. LTD., MUMBAI",
+"no": "MUM-057",
+"issued": null,
+"until": "2011-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAERSK INDIA PVT. LTD.",
+"no": "MUM-060",
+"issued": null,
+"until": "2011-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DYNACOM TANKERS MANAGEMENT LTD., MUMBAI",
+"no": "MUM-063",
+"issued": null,
+"until": "2016-12-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ADSTEAM AGENCY (INDIA) LTD., MUMBAI",
+"no": "MUM-068",
+"issued": null,
+"until": "2011-12-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "WEST COAST MARITIME PVT. LTD., MUMBAI",
+"no": "MUM-070",
+"issued": null,
+"until": "2011-12-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RACE SHIPPING AND TRANSPORT CO. PVT. LTD., MUMBAI",
+"no": "MUM-072",
+"issued": null,
+"until": "2016-12-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SABINO MARINE SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-075",
+"issued": "2019-07-31",
+"until": "2024-07-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NOHA MARINE SERVICES PVT. LTD., MUMBAI",
+"no": "MUM-076",
+"issued": null,
+"until": "2011-12-28",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "WORLD TANKERS MANAGEMENT PTE. LTD.",
+"no": "MUM-077",
+"issued": null,
+"until": "2013-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEVEN SEAS NAVIGATION (INDIA) PVT. LTD.",
+"no": "MUM-079",
+"issued": "2016-12-28",
+"until": "2021-07-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TIMELINE SHIP MANAGEMENT PVT LIMITED",
+"no": "MUM-080",
+"issued": "2022-01-20",
+"until": "2027-01-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GENOA MARITIME (CYPRUS) LTD., MUMBAI",
+"no": "MUM-081",
+"issued": null,
+"until": "2016-12-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AARTI SHIP MANAGEMENT MUMBAI",
+"no": "MUM-085",
+"issued": null,
+"until": "2012-01-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BERRY INTEROCEANIC COMPANY NEW DELHI",
+"no": "MUM-086",
+"issued": null,
+"until": "2021-09-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VIGIL MARINE SERVICES PVT. LTD.",
+"no": "MUM-087",
+"issued": "2018-02-20",
+"until": "2022-02-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EAST INDIA SHIPPING AGENCY MUMBAI",
+"no": "MUM-089",
+"issued": null,
+"until": "2016-12-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PACIFIC SHIP MANAGEMENT MUMBAI",
+"no": "MUM-090",
+"issued": null,
+"until": "2012-01-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SUNSHIP MARINE LTD., MUMBAI",
+"no": "MUM-091",
+"issued": null,
+"until": "2012-01-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MEHDI BROS. SHIP SERVICES PVT LTD.,MUMBAI",
+"no": "MUM-092",
+"issued": "2017-01-03",
+"until": "2021-12-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GENERAL MARITIME CREWING PTE. LTD., MUMBAI",
+"no": "MUM-096",
+"issued": null,
+"until": "2012-02-28",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEAN HOST MANAGEMENT & EDUCATION PVT. LTD., MUMBAI",
+"no": "MUM-099",
+"issued": "2017-09-18",
+"until": "2022-03-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FIVE STARS BULKCARRIERS PVT. LTD., MUMBAI",
+"no": "MUM-102",
+"issued": null,
+"until": "2017-03-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ISHIMA PTE. LTD., SINGAPORE, LIAISON OFFICE, MUMBAI",
+"no": "MUM-103",
+"issued": null,
+"until": "2012-04-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNIVAN SHIP MANAGEMENT LTD.",
+"no": "MUM-107",
+"issued": null,
+"until": "2013-07-10",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "NYK SHIPMANAGEMENT PTE LTD.",
+"no": "MUM-109",
+"issued": null,
+"until": "2013-07-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NARESH DEEP SEA SHIPPING & MANNING SERVICES PVT LTD.",
+"no": "MUM-110",
+"issued": "2023-10-27",
+"until": "2028-10-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OYSTER SHIPMANAGEMENT PVT. LTD.",
+"no": "MUM-111",
+"issued": null,
+"until": "2018-10-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LAKSHAY KARAN OVERSEAS MARINE & ENGINEERING SERVICE (PRIVATE) LIMITED",
+"no": "MUM-112",
+"issued": null,
+"until": "2013-10-13",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "PARADIGM MARINE AND TECHNICAL SERVICES PRIVATE LIMITED.",
+"no": "MUM-113",
+"issued": null,
+"until": "2013-10-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OFFSHORE INTERNATIONAL MANAGEMENT PVT. LTD.",
+"no": "MUM-114",
+"issued": null,
+"until": "2018-10-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FORTUNE SHIPPING LINES PVT LTD.",
+"no": "MUM-115",
+"issued": null,
+"until": "2013-10-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MACARONI SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-117",
+"issued": "2008-07-28",
+"until": "2023-07-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "CHINAR SHPPING & TRADING CO PVT LTD.",
+"no": "MUM-118",
+"issued": null,
+"until": "2018-12-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GARUDA CATERING COMPANY PVT LTD.",
+"no": "MUM-119",
+"issued": null,
+"until": "2013-12-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNISHIP MARINE PRIVATE LIMITED",
+"no": "MUM-121",
+"issued": null,
+"until": "2014-01-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEAN DOLPHIN SHIP MANAGEMENT",
+"no": "MUM-123",
+"issued": null,
+"until": "2014-01-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SUN TECHMARINE PVT LTD.",
+"no": "MUM-124",
+"issued": null,
+"until": "2014-01-06",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "STARSHIP MARITIME SERVICES PVT LTD.",
+"no": "MUM-127",
+"issued": null,
+"until": "2019-01-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VINDHYAWASHINI MARINE SERVICES PVT. LTD.",
+"no": "MUM-128",
+"issued": null,
+"until": "2018-07-24",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "IBHANA SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-129",
+"issued": null,
+"until": "2014-03-22",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SPS MARINE PVT LTD.",
+"no": "MUM-132",
+"issued": null,
+"until": "2014-03-01",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "LEMISSOLER SHIPPING (INDIA) PVT LTD",
+"no": "MUM-133",
+"issued": null,
+"until": "2018-08-25",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "KALBA MARINE SERVICES (P) LTD",
+"no": "MUM-134",
+"issued": null,
+"until": "2014-04-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PROFESSIONAL SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-135",
+"issued": null,
+"until": "2014-04-14",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "METI SHIPPING MGMT",
+"no": "MUM-136",
+"issued": null,
+"until": "2019-01-29",
+"area": "goa",
+"city": "Dabolim"
+},
+{
+"name": "BHN OFFSHORE SERVICES",
+"no": "MUM-137",
+"issued": null,
+"until": "2015-04-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SARAYU SHIPPING & LOGISTICS",
+"no": "MUM-138",
+"issued": null,
+"until": "2014-06-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SUMMAI SHIPPING PVT LTD.",
+"no": "MUM-139",
+"issued": "2020-01-20",
+"until": "2025-01-20",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "NAVIG8 SHIPMANAGEMENT PVT. LTD.",
+"no": "MUM-141",
+"issued": null,
+"until": "2015-03-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "IMPERIAL OCEAN MGMT.,PVT LTD.",
+"no": "MUM-143",
+"issued": null,
+"until": "2019-02-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "M.T.M SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-147",
+"issued": null,
+"until": "2014-10-14",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MILAHA SHIP MANAGEMENT INDIA PRIVATE LIMITED",
+"no": "MUM-148",
+"issued": "2024-10-14",
+"until": "2029-10-14",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "QUADRANT MARITIME PVT LTD.",
+"no": "MUM-149",
+"issued": "2019-09-19",
+"until": "2024-09-19",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MARINE SOLUTIONZ SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-151",
+"issued": "2019-11-13",
+"until": "2024-11-13",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "SHIPPING CORPORATION OF INDIA LTD.",
+"no": "MUM-152",
+"issued": null,
+"until": "2014-11-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PACIFIC SERVICES",
+"no": "MUM-153",
+"issued": null,
+"until": "2014-11-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SOVEREIGN SAFSHIP MANAGEMENT PVT LTD.",
+"no": "MUM-154",
+"issued": null,
+"until": "2019-10-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TOLANI SHIPPING COMPANY LTD.",
+"no": "MUM-155",
+"issued": "2019-02-25",
+"until": "2024-02-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GULF ENERGY MARITIME SERVICES PVT LTD",
+"no": "MUM-156",
+"issued": null,
+"until": "2019-12-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEAN CONTINENTAL SHIPPING & LOGISTICS PVT LTD",
+"no": "MUM-159",
+"issued": "2019-06-21",
+"until": "2024-06-21",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "INDICO MARINE PVT. LTD.",
+"no": "MUM-160",
+"issued": null,
+"until": "2015-02-22",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "DOLPHIN OFFSHORE SHIPPING LIMITED",
+"no": "MUM-162",
+"issued": "2015-01-28",
+"until": "2019-02-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SE SHIPPING INDIA PVT LTD.",
+"no": "MUM-166",
+"issued": null,
+"until": "2015-07-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CROWLEY ACCORD MARINE MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-169",
+"issued": "2015-09-03",
+"until": "2020-02-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INDICO MARITIME SERVICES PVT. LTD.",
+"no": "MUM-170",
+"issued": null,
+"until": "2015-08-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SSA SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-171",
+"issued": null,
+"until": "2020-07-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LOIRRE MARINE SERVICES PVT LTD, MUMBAI",
+"no": "MUM-017",
+"issued": null,
+"until": "2011-04-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRAGATI MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-173",
+"issued": "2021-02-26",
+"until": "2026-02-26",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "TRANSOCEAN SHIPPING VENTURES PVT. LTD.",
+"no": "MUM-174",
+"issued": null,
+"until": "2020-03-30",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "SEASTAR SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-175",
+"issued": "2015-10-20",
+"until": "2020-06-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FAIRMACS CATERING COMPANY PRIVATE LIMITED.",
+"no": "MUM-179",
+"issued": "2016-01-04",
+"until": "2021-01-02",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "A A SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-184",
+"issued": null,
+"until": "2016-03-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NIMBUS MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-185",
+"issued": "2016-03-11",
+"until": "2021-03-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "C-MAR INDIA PRIVATE LIMITED",
+"no": "MUM-186",
+"issued": null,
+"until": "2015-07-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SIBAMAR MARINE LOGISTICS PVT LTD.",
+"no": "MUM-187",
+"issued": "2016-04-12",
+"until": "2021-04-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GS MARINE SERVICES PVT. LTD.",
+"no": "MUM-188",
+"issued": null,
+"until": "2015-10-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PONTUS SHIP MGMT. & MARINE CONSULTANCY PVT LTD.",
+"no": "MUM-189",
+"issued": null,
+"until": "2015-03-26",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AARTI SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-190",
+"issued": null,
+"until": "2014-07-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GLARE SHIPPING PRIVATE LIMITED",
+"no": "MUM-192",
+"issued": null,
+"until": "2015-11-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "INNOVOCEAN MARITIME PRIVATE LIMITED",
+"no": "MUM-193",
+"issued": null,
+"until": "2016-05-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAPLE OCEANLINES PVT.LTD.",
+"no": "MUM-194",
+"issued": null,
+"until": "2015-04-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AIRBORNE SHIP MANAGEMENT SERVICES",
+"no": "MUM-195",
+"issued": null,
+"until": "2014-11-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "IND-AUST MARITIME PVT. LTD.",
+"no": "MUM-198",
+"issued": "2022-02-18",
+"until": "2027-02-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAERSK LINE INDIA PRIVATE LIMITED",
+"no": "MUM-202",
+"issued": null,
+"until": "2021-08-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ADANI SHIPPING INDIA PRIVATE LIMITED",
+"no": "MUM-204",
+"issued": "2016-07-13",
+"until": "2021-05-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PARK MANSION SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-206",
+"issued": null,
+"until": "2016-08-24",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "MEDALLION MARINE PRIVATE LIMITED",
+"no": "MUM-208",
+"issued": "2021-08-26",
+"until": "2026-08-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RING SHIPPING & TRADING PRIVATE LIMITED",
+"no": "MUM-209",
+"issued": null,
+"until": "2016-05-26",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OMEGA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-211",
+"issued": "2022-04-06",
+"until": "2027-04-06",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "B.P. MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-212",
+"issued": null,
+"until": "2021-08-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SEAWAYS OFFSHORE MARINE INDIA PVT.LTD.",
+"no": "MUM-213",
+"issued": "2017-05-11",
+"until": "2022-05-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA SUPRITA SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-214",
+"issued": null,
+"until": "2015-11-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ANCHORJOBS GOA PRIVATE LIMITED",
+"no": "MUM-215",
+"issued": "2017-05-12",
+"until": "2022-06-20",
+"area": "goa",
+"city": "Panaji"
+},
+{
+"name": "DNS MARINE SERVICES PVT.LTD.",
+"no": "MUM-216",
+"issued": "2018-03-07",
+"until": "2021-10-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AMS SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-223",
+"issued": null,
+"until": "2017-10-18",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "SM SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-224",
+"issued": "2012-11-01",
+"until": "2021-08-17",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "EXCELSIA SHIPPING (INDIA) PVT.LTD.",
+"no": "MUM-228",
+"issued": null,
+"until": "2017-02-26",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SAIRAJ MARINE SERVICES PVT.LTD.",
+"no": "MUM-231",
+"issued": null,
+"until": "2017-04-15",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "DEEWINE SHIP MANAGEMENT AND MARINE SERVICES LIMITED",
+"no": "MUM-232",
+"issued": "2021-08-30",
+"until": "2026-08-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "TARGET SHIP MANAGEMENT INDIA PVT. LTD.",
+"no": "MUM-233",
+"issued": null,
+"until": "2017-12-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "YESSHIP MARINE TRANSPORT PVT.LTD.",
+"no": "MUM-234",
+"issued": null,
+"until": "2017-11-23",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ANGEL MARITIME (INDIA) SERVICES",
+"no": "MUM-235",
+"issued": null,
+"until": "2021-04-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GURSHIP MANAGEMENT SERVICES PVT.LTD.",
+"no": "MUM-241",
+"issued": null,
+"until": "2014-10-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "THINKSHIP MARINE SOLUTIONS PVT.LTD.",
+"no": "MUM-242",
+"issued": null,
+"until": "2018-02-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARINE CREW MANAGEMENT SERVICES PVT.LTD.",
+"no": "MUM-244",
+"issued": null,
+"until": "2018-04-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BLUE CRYSTAL MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-246",
+"issued": null,
+"until": "2018-04-29",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "SUPREME SHIPPING SERVICES",
+"no": "MUM-248",
+"issued": null,
+"until": "2016-05-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "KRISHNAMRUTAM ENTERPRISES PRIVATE LIMITED",
+"no": "MUM-249",
+"issued": "2013-05-13",
+"until": "2023-05-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "S.S. SAMARTHA SHIPPING PRIVATE LIMITED",
+"no": "MUM-250",
+"issued": null,
+"until": "2017-12-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AMAG SHIPS PVT.LTD.",
+"no": "MUM-252",
+"issued": "2018-02-14",
+"until": "2019-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HIND OFFSHORE PRIVATE LIMITED",
+"no": "MUM-253",
+"issued": "2020-08-31",
+"until": "2025-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHRI MAHAVIR MARINE SERVICES PVT.LTD.",
+"no": "MUM-254",
+"issued": "2023-03-31",
+"until": "2028-03-31",
+"area": "delhi",
+"city": "Greater Noida"
+},
+{
+"name": "SRIRAM INSTITUTE OF MARINE STUDIES",
+"no": "MUM-255",
+"issued": "2013-02-15",
+"until": "2018-02-13",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "THOME SHIPPING (INDIA) PVT.LTD.",
+"no": "MUM-256",
+"issued": "2018-06-22",
+"until": "2022-06-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "YAK EDUCATION TRUST",
+"no": "MUM-258",
+"issued": null,
+"until": "2018-03-25",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OCEAN EXPRESS MANAGEMENT PVT.LTD.",
+"no": "MUM-260",
+"issued": "2013-07-11",
+"until": "2018-06-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "I-MARINE INFRATECH (INDIA) PVT. LTD.",
+"no": "MUM-262",
+"issued": "2013-07-23",
+"until": "2021-04-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ROLV BERG DRIVE (INDIA) PVT. LTD.",
+"no": "MUM-263",
+"issued": null,
+"until": "2022-01-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AURELIA MARINE SERVICE PVT.LTD.",
+"no": "MUM-265",
+"issued": null,
+"until": "2018-09-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EVANGROVE SHIPPING MUMBAI PVT.LTD.",
+"no": "MUM-266",
+"issued": null,
+"until": "2023-05-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARIAN CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-267",
+"issued": null,
+"until": "2018-05-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAMS SHIP MANAGEMENT PVT.LTD.",
+"no": "MUM-268",
+"issued": "2023-11-20",
+"until": "2028-11-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "COSIMA MARINE PVT.LTD.",
+"no": "MUM-272",
+"issued": null,
+"until": "2018-12-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEABON SHIPPING PRIVATE LIMITED",
+"no": "MUM-274",
+"issued": null,
+"until": "2016-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRATISHTHA MARINE SERVICES PVT. LTD",
+"no": "MUM-277",
+"issued": "2018-10-12",
+"until": "2023-10-11",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "HORIZON SEA MANAGEMENT SERVICES PVT. LTD.",
+"no": "MUM-280",
+"issued": null,
+"until": "2018-10-30",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "MEDITERRANEAN NAVIGATION PRIVATE LIMITED",
+"no": "MUM-283",
+"issued": null,
+"until": "2018-12-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OMEJOR ENERGY PRIVATE LIMITED",
+"no": "MUM-285",
+"issued": null,
+"until": "2019-01-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SARAF OFFSHORE SERVICES PRIVATE LIMITED",
+"no": "MUM-289",
+"issued": null,
+"until": "2019-03-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OCEANIC SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-290",
+"issued": "2019-03-05",
+"until": "2024-03-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ARCTIC OFFSHORE & MANNING COMPANY",
+"no": "MUM-291",
+"issued": "2019-04-25",
+"until": "2024-04-25",
+"area": "other",
+"city": "Ambala City"
+},
+{
+"name": "KHADIJA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-293",
+"issued": "2017-01-09",
+"until": "2019-06-29",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "RSM MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-294",
+"issued": "2019-06-25",
+"until": "2024-06-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAPLE LEAF ENTERPRISE",
+"no": "MUM-296",
+"issued": null,
+"until": "2019-06-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEVEN ISLANDS SHIPPING LIMITED",
+"no": "MUM-299",
+"issued": null,
+"until": "2019-07-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "OSNAR PAINTS AND CONTRACTS PRIVATE LIMITED",
+"no": "MUM-303",
+"issued": null,
+"until": "2019-07-17",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "EARTH OCEAN SHIPPING PRIVATE LIMITED.",
+"no": "MUM-311",
+"issued": "2019-09-24",
+"until": "2024-09-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNISHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-313",
+"issued": "2024-07-12",
+"until": "2029-07-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NORTHSTAR SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-314",
+"issued": "2014-12-15",
+"until": "2019-03-17",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DP SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-317",
+"issued": "2019-09-30",
+"until": "2024-09-30",
+"area": "other",
+"city": "Bhubaneswar"
+},
+{
+"name": "ROYAL MARITIME CONSULTANCY SERVICES PVT LTD.",
+"no": "MUM-321",
+"issued": null,
+"until": "2019-09-22",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "TRISTARR MARITIME & SHIPPING PVT LTD.",
+"no": "MUM-322",
+"issued": null,
+"until": "2019-11-16",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GOODWILL MARINE TECHNICAL SOLUTIONS PVT LTD",
+"no": "MUM-323",
+"issued": "2015-03-11",
+"until": "2019-12-14",
+"area": "kerala",
+"city": "Kochi"
+},
+{
+"name": "GOOD RESULT MARINE SARVICES PVT LTD.",
+"no": "MUM-324",
+"issued": "2017-12-22",
+"until": "2019-12-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "12STAR SHIP MANAGMENT CO. PVT LTD.",
+"no": "MUM-325",
+"issued": "2020-11-06",
+"until": "2025-11-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNISEAS MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-328",
+"issued": "2019-11-29",
+"until": "2024-11-29",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "DARYA SHIPMANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-329",
+"issued": null,
+"until": "2020-02-23",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "CALM SEAS SHIPPING & MARITIME SERVICES PVT. LTD.",
+"no": "MUM-332",
+"issued": null,
+"until": "2020-02-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CORPORATE MARITIME SERVICES PRIVATE LIMITED.",
+"no": "MUM-333",
+"issued": "2015-04-23",
+"until": "2020-02-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RUDRAKSH MARINE SERVICE PVT LTD.",
+"no": "MUM-334",
+"issued": "2020-10-05",
+"until": "2025-10-05",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "CORAL REEF NAVIGATION (INDIA) PRIVATE LIMITED",
+"no": "MUM-336",
+"issued": "2015-06-01",
+"until": "2020-04-12",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "GOLDEN SPARROW MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-338",
+"issued": "2017-07-27",
+"until": "2020-02-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SAKSHI INSTITUTE OF MARITIME STUDIES.",
+"no": "MUM-341",
+"issued": "2020-04-13",
+"until": "2025-04-13",
+"area": "thane",
+"city": "Ambernath West"
+},
+{
+"name": "OCEANBRAVE SHIPPING PRIVATE LIMITED.",
+"no": "MUM-343",
+"issued": null,
+"until": "2020-05-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "HIS GRACE MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-344",
+"issued": "2019-11-25",
+"until": "2024-11-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VITA HOSPITALITY",
+"no": "MUM-345",
+"issued": null,
+"until": "2020-04-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARE MARITIME INDIA PRIVATE LIMITED.",
+"no": "MUM-347",
+"issued": "2015-07-17",
+"until": "2020-04-28",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "PEARL MARITIME SOLUTIONS PRIVATE LIMITED",
+"no": "MUM-352",
+"issued": null,
+"until": "2020-05-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FREYA MARINE SERICES PRIVATE LIMITED.",
+"no": "MUM-354",
+"issued": null,
+"until": "2019-09-29",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "ALLCARGO SHIPPING COMPANY PRIVATE LIMITED.",
+"no": "MUM-355",
+"issued": "2015-09-28",
+"until": "2020-09-27",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAJAN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-356",
+"issued": null,
+"until": "2020-08-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "VNK SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-357",
+"issued": null,
+"until": "2020-08-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ACE SHIP NAVIGATION PRIVATE LIMITED",
+"no": "MUM-359",
+"issued": "2021-03-23",
+"until": "2026-03-23",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ABLE ANGEL SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-361",
+"issued": "2020-11-13",
+"until": "2025-11-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARVIN INTERNATIONAL SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-362",
+"issued": "2015-12-22",
+"until": "2020-10-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DMC SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-366",
+"issued": "2016-01-07",
+"until": "2020-11-03",
+"area": "navi",
+"city": "Nerul"
+},
+{
+"name": "TACO SERVICES",
+"no": "MUM-369",
+"issued": "2016-02-05",
+"until": "2021-08-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRINCIPALITY SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-371",
+"issued": null,
+"until": "2020-11-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SUN SHIPPING & MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-374",
+"issued": null,
+"until": "2020-12-30",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEA HAWK PLACEMENT OF MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-375",
+"issued": "2016-05-06",
+"until": "2021-02-10",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "VELOCITY MARITIME SERVICES PVT.LTD",
+"no": "MUM-377",
+"issued": "2019-03-27",
+"until": "2021-01-29",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "RIOMARR SHIPPING PRIVATE LIMITED",
+"no": "MUM-378",
+"issued": "2021-04-26",
+"until": "2026-04-26",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "FRONTLINE SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-379",
+"issued": "2016-06-02",
+"until": "2021-04-21",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "SEA EDUCATION AND MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-385",
+"issued": "2016-08-09",
+"until": "2021-06-06",
+"area": "other",
+"city": "Nagpur"
+},
+{
+"name": "RED OCEAN SHIPPING MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-386",
+"issued": "2016-08-30",
+"until": "2021-01-02",
+"area": "delhi",
+"city": "Rohini"
+},
+{
+"name": "M V SHIPPING MANAGEMENT SERVICES PRIVATE LIMITED",
+"no": "MUM-388",
+"issued": "2016-08-30",
+"until": "2023-07-05",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "PROCYON SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-389",
+"issued": null,
+"until": "2021-06-16",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "OCEAN GALAXY MARINE PRIVATE LIMITED",
+"no": "MUM-390",
+"issued": "2016-09-22",
+"until": "2021-05-17",
+"area": "delhi",
+"city": "Delhi"
+},
+{
+"name": "NEW ERA SHIPPING PRIVATE LIMITED.",
+"no": "MUM-392",
+"issued": "2016-09-26",
+"until": "2019-09-28",
+"area": "goa",
+"city": "Vasco-Da-Gama"
+},
+{
+"name": "SAGAR OFFSHORE MARITIME ACADEMY PRIVATE LIMITED.",
+"no": "MUM-393",
+"issued": "2016-09-22",
+"until": "2021-06-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SIYARAM MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-395",
+"issued": "2016-09-28",
+"until": "2021-09-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DORIS MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-396",
+"issued": "2016-09-22",
+"until": "2021-06-09",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "G.M.S. OFFSHORE SERVICE PRIVATE LIMITED.",
+"no": "MUM-398",
+"issued": null,
+"until": "2021-07-18",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "TRINITAS SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-401",
+"issued": "2021-08-30",
+"until": "2026-08-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MAIN MAST MARSEC PRIVATE LIMITED",
+"no": "MUM-402",
+"issued": "2016-10-18",
+"until": "2021-06-17",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "SANSKA MARITIME PRIVATE LIMITED.",
+"no": "MUM-404",
+"issued": "2022-04-21",
+"until": "2027-04-21",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "ASHA INTERNATIONAL INSTITUTE OF MARINE TECHNOLOGY",
+"no": "MUM-407",
+"issued": null,
+"until": "2021-07-10",
+"area": "other",
+"city": "Varanasi"
+},
+{
+"name": "SEATIDE MARINE PRIVATE LIMITED.",
+"no": "MUM-413",
+"issued": "2017-02-15",
+"until": "2021-12-21",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AL HUZAIR MARINE SERVICES PVT. LTD.",
+"no": "MUM-414",
+"issued": "2017-02-09",
+"until": "2021-12-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "HSNA MARITIME EDUCATION AND RESEARCH PVT. LTD.",
+"no": "MUM-415",
+"issued": null,
+"until": "2021-12-25",
+"area": "other",
+"city": "Luchnow"
+},
+{
+"name": "URVA MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-417",
+"issued": null,
+"until": "2021-04-10",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "SEALLIANCE MARITIME SERVICES PRIVATE LIMITED.",
+"no": "MUM-418",
+"issued": null,
+"until": "2021-12-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "PRIMANAV SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-420",
+"issued": null,
+"until": "2022-03-17",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "VARUNA SHIPPING PRIVATE LIMITED",
+"no": "MUM-422",
+"issued": "2017-05-25",
+"until": "2022-04-14",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "TMC SHIPPING PRIVATE LIMITED.",
+"no": "MUM-423",
+"issued": "2017-06-09",
+"until": "2021-08-03",
+"area": "other",
+"city": "Haryana"
+},
+{
+"name": "A N LINE SHIPPING PRIVATE LIMITED",
+"no": "MUM-424",
+"issued": "2017-06-12",
+"until": "2022-06-11",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "OFFSHORE INTERNATIONAL MANAGAMENT(INDIA) PRIVATE LIMITED",
+"no": "MUM-425",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "REGAL INTERNATIONAL PRIVATE LIMITED.",
+"no": "MUM-428",
+"issued": "2017-10-25",
+"until": "2021-02-23",
+"area": "goa",
+"city": "Goa"
+},
+{
+"name": "OUVERT MARINE SOLUTIONS PRIVATE LIMITED",
+"no": "MUM-430",
+"issued": "2022-04-20",
+"until": "2027-04-20",
+"area": "goa",
+"city": "Vasco da Gama"
+},
+{
+"name": "R K MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-432",
+"issued": "2017-08-17",
+"until": "2022-06-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SEA4MARINE SHIPPING MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-433",
+"issued": "2017-08-23",
+"until": "2022-07-16",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "OCEAN'S PRIDE MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-435",
+"issued": "2017-08-23",
+"until": "2022-03-07",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AL MARINE AND AVAITION TRAINING CENTER PRIVATE LIMITED",
+"no": "MUM-436",
+"issued": "2017-09-13",
+"until": "2022-06-08",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "FIVE STARS SHIPPING COMPANY PRIVATE LIMITED",
+"no": "MUM-437",
+"issued": "2017-09-14",
+"until": "2022-08-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ALMIGHTY MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-439",
+"issued": "2017-09-15",
+"until": "2022-06-14",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SAIKA MARITIME PRIVATE LIMITED",
+"no": "MUM-440",
+"issued": "2017-09-17",
+"until": "2022-07-12",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ANGEL FLEET MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-442",
+"issued": "2017-09-26",
+"until": "2022-06-06",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "NATIVE MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-447",
+"issued": "2017-10-18",
+"until": "2022-07-25",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "AVION MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-448",
+"issued": "2017-10-26",
+"until": "2022-08-22",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEAFARER SATISFACTION SHIPPING AND CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-450",
+"issued": "2017-11-07",
+"until": "2022-02-08",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "JMC SHIP PRIVATE LIMITED",
+"no": "MUM-454",
+"issued": "2017-11-21",
+"until": "2022-09-25",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ELITE MARINES SECURITY CONSULTANTS PRIVATE LIMITED",
+"no": "MUM-457",
+"issued": "2017-11-24",
+"until": "2022-09-28",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "PATSLOKE MARINE (INDIA) PRIVATE LIMITED",
+"no": "MUM-458",
+"issued": "2017-11-27",
+"until": "2022-10-05",
+"area": "other",
+"city": "Visakhapatanam"
+},
+{
+"name": "SEATASK SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-459",
+"issued": "2017-11-30",
+"until": "2022-08-31",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MAERSK TANKERS INDIA PRIVATE LIMITED",
+"no": "MUM-462",
+"issued": "2017-12-21",
+"until": "2022-11-12",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHRADDHA MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-463",
+"issued": "2018-01-05",
+"until": "2023-01-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SIDDHI VINAYAK PROFESSIONAL ACADEMY PRIVATE LIMITED",
+"no": "MUM-465",
+"issued": "2024-05-22",
+"until": "2029-05-22",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "PELORUS SHIPPING PRIVATE LIMITED",
+"no": "MUM-472",
+"issued": "2018-02-12",
+"until": "2022-12-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GREATSHIP OILFIELD SERVICES LIMITED",
+"no": "MUM-474",
+"issued": "2018-02-23",
+"until": "2023-02-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAEAGLE NAVIGATORS PRIVATE LIMITED",
+"no": "MUM-475",
+"issued": "2018-03-07",
+"until": "2022-07-11",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "TARKASH MARINE SERVICES (OPC) PROVATE LIMITED.",
+"no": "MUM-476",
+"issued": "2018-03-16",
+"until": "2023-03-15",
+"area": "other",
+"city": "Meerut"
+},
+{
+"name": "BRINE SHIPPING PRIVATE LIMITED",
+"no": "MUM-477",
+"issued": "2023-03-30",
+"until": "2028-03-30",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "TANKER SHIP MANAGEMENT & OFFSHORE PVT LTD",
+"no": "MUM-478",
+"issued": "2018-04-09",
+"until": "2022-02-04",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "PRIME OCEANIC SHIPPING PVT.LTD.",
+"no": "MUM-479",
+"issued": "2018-04-11",
+"until": "2022-12-18",
+"area": "other",
+"city": "Alwar"
+},
+{
+"name": "CELESTIAL OCEAN SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-480",
+"issued": null,
+"until": "2022-10-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "INTEGRI MARINE & OFFSHORE SERVICES PVT. LTD.",
+"no": "MUM-481",
+"issued": "2018-05-11",
+"until": "2021-04-22",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "GLOBAL TANKERS PRIVATE LIMITED",
+"no": "MUM-482",
+"issued": "2018-05-11",
+"until": "2023-05-10",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "ARYA OFFSHORE SERVICES PVT.LTD",
+"no": "MUM-483",
+"issued": "2018-05-25",
+"until": "2023-01-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "UNIGRO SHIPPING PRIVATE LIMITED",
+"no": "MUM-485",
+"issued": "2018-05-30",
+"until": "2022-12-30",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "TRYCON MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-488",
+"issued": "2018-05-31",
+"until": "2023-04-20",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SUNRICH SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-495",
+"issued": "2018-10-03",
+"until": "2023-02-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SAILFAST MARITIME INDIA PRIVATE LIMITED",
+"no": "MUM-502",
+"issued": "2018-11-26",
+"until": "2023-09-13",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AL TAHER LIAISON PRIVATE LIMITED",
+"no": "MUM-1000",
+"issued": "2018-12-05",
+"until": "2023-12-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAUTAI MARINE SERVICES AND TRADING PRIVATE LIMITED",
+"no": "MUM-1006",
+"issued": "2024-01-18",
+"until": "2029-01-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "NAVIMAR MARITIME PRIVATE LIMITED",
+"no": "MUM-1008",
+"issued": "2019-02-05",
+"until": "2024-02-05",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SHAULA SHIPPING PRIVATE LIMITED",
+"no": "MUM-1010",
+"issued": "2019-02-21",
+"until": "2024-02-21",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Reesen Ship Management Private Limited",
+"no": "MUM-1011",
+"issued": "2019-02-22",
+"until": "2024-02-22",
+"area": "other",
+"city": "Nallasopara"
+},
+{
+"name": "Sunglow Marine Services Private Limited",
+"no": "MUM-1018",
+"issued": "2019-05-14",
+"until": "2024-05-14",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "VIJETA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-1020",
+"issued": "2019-05-23",
+"until": "2024-05-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BASTILA SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-1024",
+"issued": "2019-07-05",
+"until": "2024-07-05",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "METTEYYA MARINE AND SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162022",
+"issued": "2019-08-13",
+"until": "2024-08-13",
+"area": "other",
+"city": "Nagpur"
+},
+{
+"name": "GALLEON SHIPPING LTD",
+"no": "MUM-162023",
+"issued": "2019-08-23",
+"until": "2024-08-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "AVIKYA SHIPPING PRIVATE LIMITED",
+"no": "MUM-162024",
+"issued": "2019-09-09",
+"until": "2024-09-09",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Active Marine Pvt. Ltd.",
+"no": "MUM-162026",
+"issued": "2019-10-24",
+"until": "2024-10-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Setrac Maritime Training & Welfare Organisation",
+"no": "MUM-162028",
+"issued": "2019-11-01",
+"until": "2024-11-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "OSM INDIA CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162032",
+"issued": "2019-12-13",
+"until": "2024-12-13",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Hessonite crew management (OPC) pvt. ltd.",
+"no": "MUM-162035",
+"issued": "2020-01-09",
+"until": "2025-01-09",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "SEAWEALTH MARINE PRIVATE LIMITED",
+"no": "MUM-162037",
+"issued": "2020-02-21",
+"until": "2025-02-21",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INTERMARINE SHIP MANAGMENT PVT LTD",
+"no": "MUM-162039",
+"issued": "2020-06-23",
+"until": "2025-06-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ETHERONIC SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162041",
+"issued": "2020-10-01",
+"until": "2025-10-01",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Sea Waves Peace Private Limited",
+"no": "MUM-162042",
+"issued": "2020-10-31",
+"until": "2025-10-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "MARSHAL SHIP MANAGEMENT PVT LTD",
+"no": "MUM-162043",
+"issued": "2020-10-01",
+"until": "2025-10-01",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEA GLOW SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162045",
+"issued": "2020-11-02",
+"until": "2025-11-02",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEASPEED MARINE SERVICES LLP",
+"no": "MUM-162046",
+"issued": "2020-11-02",
+"until": "2025-11-02",
+"area": "other",
+"city": "Pimpri Chinchwad"
+},
+{
+"name": "Modern Fleet Shipmanagement Pvt. Ltd.",
+"no": "MUM-162047",
+"issued": "2020-11-06",
+"until": "2025-11-06",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "Reliable Marine And Technical Management Private Limited",
+"no": "MUM-162052",
+"issued": "2021-02-23",
+"until": "2026-02-23",
+"area": "other",
+"city": "Meerut"
+},
+{
+"name": "Oceanlogiks Shipping Services LLP",
+"no": "MUM-162054",
+"issued": "2021-03-23",
+"until": "2026-03-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "BDI OFFSHORE SUPPLIER & SERVICES (OPC) PRIVATE LIMITED",
+"no": "MUM-162055",
+"issued": "2021-03-23",
+"until": "2026-03-23",
+"area": "navi",
+"city": "Vashi Navi Mumbai"
+},
+{
+"name": "RODIC NAVIGATION PVT. LTD",
+"no": "MUM-162059",
+"issued": "2021-06-14",
+"until": "2026-06-14",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "CSMPL INDIA PRIVATE LIMITED",
+"no": "MUM-162061",
+"issued": "2021-06-18",
+"until": "2026-06-18",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "CSMS SHIPPING SERVICES (OPC) PRIVATE LIMITED",
+"no": "MUM-162062",
+"issued": "2021-07-30",
+"until": "2026-07-30",
+"area": "delhi",
+"city": "Gurugram"
+},
+{
+"name": "MOL NIPPON INDIA SHIP MANAGEMENT PVT.LTD",
+"no": "MUM-162063",
+"issued": "2021-07-30",
+"until": "2026-07-30",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Sadhav Shipping Limited",
+"no": "MUM-162068",
+"issued": "2021-10-25",
+"until": "2026-10-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ARANC SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162070",
+"issued": "2021-11-02",
+"until": "2026-11-02",
+"area": "navi",
+"city": "Kharghar"
+},
+{
+"name": "LEGEND MARINE SHIPPING PRIVATE LIMITED",
+"no": "MUM-162071",
+"issued": "2021-11-02",
+"until": "2026-11-02",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "FAIRMACS CATERING COMPANY PRIVATE LIMITED",
+"no": "MUM-162073",
+"issued": "2021-11-02",
+"until": "2026-11-02",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "GHANASHVI MARITIME SERVICES INDIA PRIVATE LIMITED",
+"no": "MUM-162075",
+"issued": "2021-11-15",
+"until": "2026-11-15",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "FAR SEAS SHIPPING AGENCY PVT LTD",
+"no": "MUM-162083",
+"issued": "2021-12-22",
+"until": "2026-12-22",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "VEGA STAR SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162085",
+"issued": "2022-01-11",
+"until": "2027-01-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DAMON OFFSHORE & ENGINEERING SERVICES PRIVATE LIMITED",
+"no": "MUM-162087",
+"issued": "2022-02-03",
+"until": "2027-02-03",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RAS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162092",
+"issued": "2022-03-10",
+"until": "2027-03-10",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "RESURGENCE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162093",
+"issued": "2022-03-11",
+"until": "2027-03-11",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "7STAR SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162100",
+"issued": "2022-05-02",
+"until": "2027-05-02",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ADISHAKTI SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162115",
+"issued": "2022-09-29",
+"until": "2027-09-29",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "KIAH WORLD WIDE SHIPPING MANAGEMENT LLP",
+"no": "MUM-162116",
+"issued": "2022-10-17",
+"until": "2027-10-17",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SHINING STAR MARINE SERVICES PVT. LTD.",
+"no": "MUM-162122",
+"issued": "2022-12-13",
+"until": "2027-12-13",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "LASCAR MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162123",
+"issued": "2022-12-28",
+"until": "2027-12-28",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AVISA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162125",
+"issued": "2023-01-03",
+"until": "2028-01-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "H2GEN SHIPPING PRIVATE LIMITED",
+"no": "MUM-162130",
+"issued": "2023-01-11",
+"until": "2028-01-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SUNLIGHT MARINE PRIVATE LIMITED",
+"no": "MUM-162138",
+"issued": "2023-02-08",
+"until": "2028-02-08",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DLS MARINE SOLUTION LLP",
+"no": "MUM-162147",
+"issued": "2023-03-23",
+"until": "2028-03-23",
+"area": "thane",
+"city": "Naigaon"
+},
+{
+"name": "BEYOND THE OCEANS MARITIME SERVICES INTERNATIONAL LLP",
+"no": "MUM-162158",
+"issued": "2023-05-29",
+"until": "2028-05-29",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "DEEP HORIZEN MARINE PRIVATE LIMITED",
+"no": "MUM-162168",
+"issued": "2023-07-03",
+"until": "2028-07-03",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "INNOVATIVE MARINE SOLUTIONS PRIVATE LIMITED",
+"no": "MUM-162177",
+"issued": "2023-07-25",
+"until": "2028-07-25",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SPS MARINE SOLUTIONS LLP",
+"no": "MUM-162182",
+"issued": "2023-08-18",
+"until": "2028-08-18",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "RI SHORE SHIPPING PRIVATE LIMITED",
+"no": "MUM-162191",
+"issued": "2023-11-03",
+"until": "2028-11-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "DARSHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162192",
+"issued": "2023-11-10",
+"until": "2028-11-10",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "MARINE CHARTERING AND MARINE SOURCES PRIVATE LIMITED",
+"no": "MUM-162199",
+"issued": "2024-01-25",
+"until": "2029-01-25",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "BND YAAT SHIP MANAGEMENT PVT. LTD.",
+"no": "MUM-162207",
+"issued": "2024-02-20",
+"until": "2029-02-20",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEABOOST SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162209",
+"issued": "2024-02-27",
+"until": "2029-02-27",
+"area": "other",
+"city": "Zirakpur"
+},
+{
+"name": "OCEANIC MOMENTUM PRIVATE LIMITED",
+"no": "MUM-162210",
+"issued": "2024-02-27",
+"until": "2029-02-27",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ALFA SHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162214",
+"issued": "2024-03-04",
+"until": "2029-03-04",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "4 MATIC SHIPPING SOLUTIONS PRIVATE LIMITED",
+"no": "MUM-162215",
+"issued": "2024-03-06",
+"until": "2029-03-06",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Gyro Ship Management (OPC) Private Limited",
+"no": "MUM-162216",
+"issued": "2024-03-07",
+"until": "2029-03-07",
+"area": "other",
+"city": "Pune"
+},
+{
+"name": "AV0N NAVIG8ORZ MARINES PRIVATE LIMITED",
+"no": "MUM-162225",
+"issued": "2024-03-22",
+"until": "2029-03-22",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "MARK LINE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162230",
+"issued": "2024-04-24",
+"until": "2029-04-24",
+"area": "navi",
+"city": "Seawoods East"
+},
+{
+"name": "Shirodkar Ocean Empire Private Limited",
+"no": "MUM-162234",
+"issued": "2024-05-02",
+"until": "2029-05-02",
+"area": "goa",
+"city": "Panaji"
+},
+{
+"name": "Maa Sharda Marine Services Private Limited",
+"no": "MUM-162247",
+"issued": "2024-07-02",
+"until": "2029-07-02",
+"area": "other",
+"city": "Gomtinagar"
+},
+{
+"name": "SPEED STAR MARINE SERVICES OPC PRIVATE LIMITED",
+"no": "MUM-162258",
+"issued": "2024-08-20",
+"until": "2029-08-20",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AUBURN SHIPMANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162270",
+"issued": "2024-09-23",
+"until": "2024-06-21",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "GSNS MARITIME SERVICE PRIVATE LIMITED",
+"no": "MUM-162283",
+"issued": "2024-11-14",
+"until": "2029-11-14",
+"area": "delhi",
+"city": "Faridabad"
+},
+{
+"name": "CAPMAR SHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162285",
+"issued": "2024-11-27",
+"until": "2029-11-27",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "Sea Shine Ship Management Private Limited",
+"no": "MUM-162289",
+"issued": "2024-12-11",
+"until": "2029-12-11",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AMSWAY MARINE PRIVATE LIMITED",
+"no": "MUM-162293",
+"issued": "2024-12-18",
+"until": "2029-12-18",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ONSHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162297",
+"issued": "2024-12-30",
+"until": "2029-12-30",
+"area": "other",
+"city": "Jabalpur"
+},
+{
+"name": "RAPID OCEAN SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162298",
+"issued": "2024-12-30",
+"until": "2029-12-30",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "WAVECREST MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162299",
+"issued": "2024-12-30",
+"until": "2029-12-30",
+"area": "navi",
+"city": "Nerul"
+},
+{
+"name": "High Flow Marine Services Private Limited",
+"no": "MUM-162307",
+"issued": "2025-02-06",
+"until": "2030-02-06",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AMETHYST MARINE SERVICESS PRIVATE LIMITED",
+"no": "MUM-162312",
+"issued": "2025-02-13",
+"until": "2030-02-13",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "EVER SHINE MARINE SERVICES (OPC) PRIVATE LIMITED",
+"no": "MUM-162331",
+"issued": "2025-04-24",
+"until": "2030-04-24",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ELYASH SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162335",
+"issued": "2025-05-21",
+"until": "2030-05-21",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "BRIDGESEA SHIPPING PRIVATE LIMITED",
+"no": "MUM-162339",
+"issued": "2025-06-04",
+"until": "2030-06-04",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ABOLI MARINE SERVICES (OPC) PVT. LTD.",
+"no": "MUM-162344",
+"issued": "2025-06-19",
+"until": "2030-06-19",
+"area": "other",
+"city": "Maharashtra"
+},
+{
+"name": "TRIDEL CREAK (OPC) PRIVATE LIMITED",
+"no": "MUM-162349",
+"issued": "2025-07-01",
+"until": "2030-07-01",
+"area": "thane",
+"city": "Vasai"
+},
+{
+"name": "MS MAPLE LEAF ENTERPRISE",
+"no": "MUM-296",
+"issued": null,
+"until": "2019-06-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SEAFARERS TRAINING & CAREERS PRIIVATE LIMITED",
+"no": "MUM-302",
+"issued": "2014-09-24",
+"until": "2019-04-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "H R SHIP AND MARINE SERVICES PRIVATE LIMITED.",
+"no": "MUM-305",
+"issued": null,
+"until": "2019-04-23",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SINAI MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-306",
+"issued": null,
+"until": "2019-07-19",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "DOCKENDALE SHIPPING COMPANY LTD., MUMBAI",
+"no": "",
+"issued": null,
+"until": "2011-12-27",
+"area": "mumbai",
+"city": "Mumbai"
+}
+],
+"suspended": [
+{
+"name": "LIGHTHOUSE MARINE SERVICES INDIA PRIVATE LTD",
+"no": "CHN-043",
+"issued": "2022-05-13",
+"until": "2027-05-13",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "SRISAI OILFIELD EQUIPMENTS & MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-064",
+"issued": "2023-01-09",
+"until": "2028-01-09",
+"area": "other",
+"city": "Kakinada"
+},
+{
+"name": "VQUBE MARINE SERVICES PRIVATE LIMITED",
+"no": "CHN-162249",
+"issued": "2024-07-19",
+"until": "2029-07-19",
+"area": "chennai",
+"city": "Tamil Nadu"
+},
+{
+"name": "WATERCRAFT MARINE SERVICES PVT. LTD.",
+"no": "KOL-162255",
+"issued": "2024-07-16",
+"until": "2029-07-16",
+"area": "other",
+"city": "Bhubaneswar"
+},
+{
+"name": "LALKAR MARINE PRIVATE LIMITED",
+"no": "MUM-036",
+"issued": "2021-12-30",
+"until": "2026-12-30",
+"area": "mumbai",
+"city": "Andheri"
+},
+{
+"name": "R.R.SAMUDRIKA MARINE & INFRASTRUCTURE PVT.LTD.",
+"no": "MUM-210",
+"issued": "2022-03-29",
+"until": "2027-03-29",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "SEABASE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-292",
+"issued": "2024-08-08",
+"until": "2029-08-08",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "PURNDER MARITME PRIVATE LIMITED",
+"no": "MUM-365",
+"issued": "2024-01-08",
+"until": "2029-01-08",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "WESTLINE SHIP MANAGEMENT PRIVATE LIMITED.",
+"no": "MUM-381",
+"issued": "2024-03-04",
+"until": "2029-03-04",
+"area": "other",
+"city": "Ahmedabad"
+},
+{
+"name": "CASABLANCA SHIPPING PRIVATE LIMITED",
+"no": "MUM-394",
+"issued": "2022-02-11",
+"until": "2027-02-11",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SWAR INDIA SHIPPING SERVICES PRIVATE LIMITED.",
+"no": "MUM-411",
+"issued": "2024-01-10",
+"until": "2029-01-10",
+"area": "thane",
+"city": "Mira Road"
+},
+{
+"name": "TRISHIKA MARINE PRIVATE LIMITED",
+"no": "MUM-419",
+"issued": "2022-06-10",
+"until": "2027-06-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "INDOCEAN MARITIME SERVICES PRIVATE LIMITED",
+"no": "MUM-446",
+"issued": "2022-10-18",
+"until": "2027-10-18",
+"area": "other",
+"city": "Navi Mumba"
+},
+{
+"name": "M.A. SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-455",
+"issued": "2022-12-15",
+"until": "2027-12-15",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LEOMARIS SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-501",
+"issued": "2023-05-30",
+"until": "2028-05-30",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "RUN MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-507",
+"issued": "2023-05-29",
+"until": "2028-05-29",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "BHUMI RISE LLP",
+"no": "MUM-1004",
+"issued": "2024-01-29",
+"until": "2029-01-29",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "Eklavya Ship and Crew Managemnt(OPC) Private Limited",
+"no": "MUM-1005",
+"issued": "2024-01-30",
+"until": "2029-01-30",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "MSA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-1023",
+"issued": "2024-08-08",
+"until": "2029-08-08",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ODS SHIPPING PRIVATE LIMITED",
+"no": "MUM-162050",
+"issued": "2025-12-15",
+"until": "2030-12-15",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "VIKRANT MARITIME SERVICES PVT.LTD.",
+"no": "MUM-162051",
+"issued": "2026-08-31",
+"until": "2031-08-31",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "ACORNSHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162090",
+"issued": "2022-02-10",
+"until": "2027-02-10",
+"area": "delhi",
+"city": "New Delhi"
+},
+{
+"name": "OASISFLEET MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162091",
+"issued": "2022-03-10",
+"until": "2027-03-10",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "AVVIC OCEAN LLP",
+"no": "MUM-162113",
+"issued": "2022-08-24",
+"until": "2027-08-24",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "WILLMAR SHIPPING SOLUTION LLP",
+"no": "MUM-162127",
+"issued": "2023-01-05",
+"until": "2028-01-05",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "LINGUIST MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162136",
+"issued": "2023-02-01",
+"until": "2028-02-01",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "BOMBAY SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162137",
+"issued": "2023-02-01",
+"until": "2028-02-01",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "UNINAUT SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162143",
+"issued": "2023-02-28",
+"until": "2028-02-28",
+"area": "other",
+"city": "Ahmedabad"
+},
+{
+"name": "HELMSMAN SHIP MANAGEMENT (INDIA) PRIVATE LIMITED",
+"no": "MUM-162150",
+"issued": "2023-03-23",
+"until": "2028-03-23",
+"area": "other",
+"city": "Aurangabad"
+},
+{
+"name": "WORLD MARITIME ENERGY PRIVATE LIMITED",
+"no": "MUM-162159",
+"issued": "2023-05-30",
+"until": "2028-05-30",
+"area": "other",
+"city": "Zirakpur"
+},
+{
+"name": "KM MARITIME (INDIA) PRIVATE LIMITED",
+"no": "MUM-162173",
+"issued": "2023-07-21",
+"until": "2028-07-21",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "VIVIAN MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162180",
+"issued": "2023-08-09",
+"until": "2028-08-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SAILORSMARINA SOLUTIONS INDUS PRIVATE LIMITED",
+"no": "MUM-162186",
+"issued": "2023-09-07",
+"until": "2028-09-07",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "NORTH SEA MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162198",
+"issued": "2024-01-11",
+"until": "2029-01-11",
+"area": "other",
+"city": "Lucknow"
+},
+{
+"name": "SHPA SHIPPING AND MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162201",
+"issued": "2024-02-07",
+"until": "2029-02-07",
+"area": "other",
+"city": "Ahmedabad"
+},
+{
+"name": "JVS SHIPPING SERVICES AND CREW MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162202",
+"issued": "2024-02-12",
+"until": "2029-02-12",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "AQUALISH SHIP MANAGEMENT LLP",
+"no": "MUM-162208",
+"issued": "2024-02-21",
+"until": "2029-02-21",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "FRONTOCEAN SHIPPING PRIVATE LIMITED",
+"no": "MUM-162211",
+"issued": "2024-03-01",
+"until": "2029-03-01",
+"area": "thane",
+"city": "Kalyan"
+},
+{
+"name": "Ayushi Shipping Services Pvt Ltd.",
+"no": "MUM-162220",
+"issued": "2024-03-12",
+"until": "2029-03-12",
+"area": "other",
+"city": "Gorakhpur"
+},
+{
+"name": "SG MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162221",
+"issued": "2024-03-12",
+"until": "2029-03-12",
+"area": "thane",
+"city": "Thane"
+},
+{
+"name": "MID-SHIP MARITIME PRIVATE LIMITED",
+"no": "MUM-162223",
+"issued": "2024-03-19",
+"until": "2029-03-19",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SANSKAR SHIPPING SERVICES PRIVATE LIMITED",
+"no": "MUM-162235",
+"issued": "2024-05-02",
+"until": "2029-05-02",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "REYAN SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162236",
+"issued": "2024-05-03",
+"until": "2029-05-03",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "AESTHETIC SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162244",
+"issued": "2024-06-21",
+"until": "2029-06-21",
+"area": "other",
+"city": "Nagpur"
+},
+{
+"name": "Seaspark Ship Management Private Limited",
+"no": "MUM-162251",
+"issued": "2024-07-12",
+"until": "2029-07-12",
+"area": "other",
+"city": "Jaipur"
+},
+{
+"name": "SOULITE SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162255",
+"issued": "2024-07-26",
+"until": "2029-07-26",
+"area": "other",
+"city": "Varanasi"
+},
+{
+"name": "Urban Time Outsourcing Private Limited",
+"no": "MUM-162261",
+"issued": "2024-08-28",
+"until": "2029-08-28",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "MOSSAD MARINE SERVICES PVT LTD",
+"no": "MUM-162267",
+"issued": "2024-09-23",
+"until": "2029-09-23",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SILVER ANCHOR SHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162273",
+"issued": "2024-09-26",
+"until": "2029-09-26",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "MYTALWOOD SHIP MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162276",
+"issued": "2024-10-11",
+"until": "2029-10-11",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "VIDHARTH MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162286",
+"issued": "2024-12-04",
+"until": "2029-12-04",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "Humble Marine Services Private Limited",
+"no": "MUM-162288",
+"issued": "2024-12-04",
+"until": "2029-12-04",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "Vivi Maritime Services and Logistic Private Limited",
+"no": "MUM-162291",
+"issued": "2024-12-17",
+"until": "2029-12-17",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "ECHELONLINES MARITIME MANAGEMENT PRIVATE LIMITED",
+"no": "MUM-162300",
+"issued": "2025-01-09",
+"until": "2030-01-09",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "SSDM MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162301",
+"issued": "2025-01-15",
+"until": "2030-01-15",
+"area": "other",
+"city": "Varanasi"
+},
+{
+"name": "ELYSIAN WAVE MARINE PRIVATE LIMITED",
+"no": "MUM-162306",
+"issued": "2025-01-31",
+"until": "2030-01-31",
+"area": "navi",
+"city": "Panvel"
+},
+{
+"name": "SIDDHIVINAYAK MARINE INSTALL PRIVATE LIMITED",
+"no": "MUM-162318",
+"issued": "2025-03-03",
+"until": "2030-03-03",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "P SHIPS MARINE SERVICES PRIVATE LIMITED",
+"no": "MUM-162327",
+"issued": "2025-04-11",
+"until": "2030-04-11",
+"area": "navi",
+"city": "Navi Mumbai"
+},
+{
+"name": "Navgatih Ship Management Private Limited",
+"no": "MUM-162341",
+"issued": "2025-06-10",
+"until": "2030-06-10",
+"area": "other",
+"city": "Varanasi"
+},
+{
+"name": "Malaccasa Shipping (OPC) Private Limited",
+"no": "MUM-162342",
+"issued": "2025-06-11",
+"until": "2030-06-11",
+"area": "delhi",
+"city": "Noida"
+},
+{
+"name": "HORSAN SHIP MANAGEMENT (OPC) PRIVATE LIMITED",
+"no": "MUM-162346",
+"issued": "2025-06-19",
+"until": "2030-06-19",
+"area": "belapur",
+"city": "CBD Belapur"
+},
+{
+"name": "ARISE SHIP MANAGEMENT LLP.",
+"no": "MUM-397",
+"issued": "2022-04-01",
+"until": "2027-04-01",
+"area": "thane",
+"city": "Naigaon"
+}
+]
+}
