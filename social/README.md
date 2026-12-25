@@ -45,7 +45,7 @@ python3 social/lag_check.py VIDEO.mp4      # must print SMOOTH; exit 1 = LAGS: n
 ```
 - What lag is: a picture that stands still for a frame inside a movement (repeated frame), a frame that jumps twice as far (skipped frame), or shake. It comes from slowing a clip by repeating its frames, from picking footage frames by rounding a time instead of counting frames, from moving things in whole-pixel steps, and from app screens that race past at more than about 26 px a frame.
 - Ship clips: `python3 social/smooth_clip.py IN.mp4 OUT.mp4 --speed 0.4` gives a steady 30 fps shot with a new picture in every frame, at any slow-motion speed (60 fps clips from 0.2, 30 fps clips from 0.5). `reel.py`, `life_at_sea.py`, `who_gives_way.py` and `tool_reel/` already use it and run the lag check on the finished file themselves.
-- App screens: short hops glide, longer ones cut softly to the next field (see `plan()` in `tool_reel/film.html`). Slow text zooms need `will-change: transform`, or the letters step a pixel at a time.
+- App screens: short hops glide, longer ones cut softly to the next field (see `plan()` in `tool_reel/film.html`). Slow text zooms need `will-change: transform`, or the letters step a pixel at a time. A picture drawn on a canvas needs a margin around it (`margin()`), or its outer edge does the same.
 - Don't patch a finished reel (`dejudder.py`, `replace_shot.py`): on 21 Dec that left 18 reels lagging. Build it again from the raw clips.
 - "Seafarer tool" reels: `social/tool_reel/make.py <key>` builds one from its entry in `specs.py` (voice, real tool page, ship shots, captions, sound).
 
