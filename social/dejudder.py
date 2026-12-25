@@ -9,6 +9,7 @@ Frames that already move, still frames, app screens and text animations are copi
 YUV, so colours don't shift), and the audio is copied unchanged. Prints how many frames were replaced, and how many repeats it left on fast pans
 (there the in-between frame would smear, so those shots need replacing instead).
 (Marko, 20 Dec 2026: no laggy shots.)
+Not enough on its own: reels repaired with this still lagged (25 Dec 2026). Build the reel again with smooth_clip.py shots and check it with lag_check.py.
 """
 import sys, os, subprocess, json, numpy as np, cv2
 

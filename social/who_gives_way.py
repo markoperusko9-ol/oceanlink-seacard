@@ -2,13 +2,12 @@
 # -*- coding: utf-8 -*-
 """'Who gives way?' reels: a COLREG situation as a puzzle, answered in the last third.
 
-  python3 social/who_gives_way.py <scenario> <footage.mp4> <out_dir> [seed] [start_s] [slow]
+  python3 social/who_gives_way.py <scenario> <footage.mp4> <out_dir> [seed] [start_s]
 
 scenario   crossing (Rule 15) | head-on (Rule 14) | overtaking (Rule 13) | stand-on (Rules 15 and 17) | fog (Rule 19)
            overtaken (Rule 13, she comes up on your quarter) | doubt (Rule 14, head-on or crossing?)
            no-action (Rule 17, the give-way ship does nothing) | fog-quarter (Rule 19, target abaft your beam)
-footage    real ship clip for the hook; start_s = where to start in it, slow = 2 plays it at half speed
-           (short 60 fps clips need slowing to fill the 3.2 s hook)
+footage    ship clip for the hook, made by social/smooth_clip.py; start_s = where to start in it
 
 0-3.2 s   real ship footage with the big hook caption and the countdown from frame 1
 3.2-9.6   bright plan view of the two ships closing, question pinned on top, countdown running
@@ -16,8 +15,15 @@ footage    real ship clip for the hook; start_s = where to start in it, slow = 2
 14.4-17.6 end card naming both stores
 Cuts sit on 1.6 s bar lines so social/music.py lands its drop and chime on them.
 Writes <out_dir>/video.mp4 and cover.jpg (the hook frame).
+
+Smooth by construction (25 Dec 2026, Marko: "laggy videos"): the hook must be a clip made by social/smooth_clip.py (30 new
+pictures a second, steady), and in the plan view everything that moves is drawn at its exact position, never rounded to
+whole pixels. Before, ships, labels and water moved in whole-pixel steps, which showed as a stutter. The finished reel is
+checked with social/lag_check.py; exit 1 = it lags, don't schedule it.
 """
-import math, os, subprocess, sys
+import bisect, math, os, subprocess, sys
+import cairocffi as cairo          # pip install cairocffi
+import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -27,7 +33,6 @@ T_HOOK, T_ANS, T_END, T_ALL = 3.2, 9.6, 14.4, 17.6
 FONT = '/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
 FONT_M = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 INK, WHITE, AMBER, CYAN, RED = (5, 6, 9), (255, 255, 255), (245, 165, 36), (0, 229, 255), (242, 85, 90)
-S = 2  # supersampling for the plan view
 
 
 def F(size, medium=False):
@@ -35,7 +40,7 @@ def F(size, medium=False):
 
 
 # ---------- paths: each ship is a list of (t, x, y) knots; position and heading are read off it ----------
-def bez(p0, c1, c2, p3, n=24):
+def bez(p0, c1, c2, p3, n=160):
     out = []
     for i in range(n + 1):
         u = i / n
@@ -55,17 +60,25 @@ class Track:
             for p, s in zip(pts, d):
                 self.knots.append((t0 + (t1 - t0) * (s / d[-1] if d[-1] else 0), p[0], p[1]))
 
-    def at(self, t):
+        self.ts = [k[0] for k in self.knots]
+
+    def pos(self, t):
         k = self.knots
         if t <= k[0][0]:
             i = 0
         elif t >= k[-1][0]:
             i = len(k) - 2
         else:
-            i = max(j for j in range(len(k) - 1) if k[j][0] <= t)
+            i = max(0, bisect.bisect_right(self.ts, t) - 1)
+        while i < len(k) - 2 and k[i + 1][0] == k[i][0]: i += 1
         (t0, x0, y0), (t1, x1, y1) = k[i], k[i + 1]
         u = 0 if t1 == t0 else (t - t0) / (t1 - t0)  # runs on straight before the first and after the last knot
-        return x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, math.atan2(x1 - x0, -(y1 - y0))
+        return x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
+
+    def at(self, t):
+        """position, and the heading read over a third of a second, so she swings smoothly instead of in small steps"""
+        x, y = self.pos(t); (xa, ya), (xb, yb) = self.pos(t - 0.17), self.pos(t + 0.17)
+        return x, y, math.atan2(xb - xa, -(yb - ya))
 
 
 def track(a, b, *curves, k=2.0):
@@ -198,11 +211,17 @@ def water():
     rng = np.random.default_rng(7)
     yy = np.linspace(0, 1, H)[:, None]
     top, bot = np.array([30, 126, 172.]), np.array([46, 158, 200.])
-    base = np.repeat((top + (bot - top) * yy)[:, None, :], W, 1)
+    base = np.repeat((top + (bot - top) * yy)[:, None, :], W, 1).astype(np.float32)
     fw, fh = W + 300, H + 300  # larger than the frame, so it drifts through a window with no wrap seam
     n = rng.standard_normal((fh // 24 + 2, fw // 24 + 2))
-    n = np.asarray(Image.fromarray(((n - n.min()) / (n.max() - n.min()) * 255).astype(np.uint8)).resize((fw, fh), Image.BICUBIC), float) / 255 - .5
-    return base, n
+    n = np.asarray(Image.fromarray(((n - n.min()) / (n.max() - n.min()) * 255).astype(np.uint8)).resize((fw, fh), Image.BICUBIC), np.float32) / 255 - .5
+    return base, cv2.GaussianBlur(n, (0, 0), 3)   # the blur removes the 8-bit steps that would crawl when it drifts
+
+
+def window(n, x, y, flip=False):
+    """a frame-sized window into a noise map at an exact, fractional position"""
+    m = cv2.warpAffine(n, np.float32([[1, 0, x], [0, 1, y]]), (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
+    return m[::-1] if flip else m
 
 
 _FOG = []
@@ -213,68 +232,94 @@ def fog_noise():
     if not _FOG:
         fw, fh = W + 520, H + 300
         n = np.random.default_rng(11).standard_normal((fh // 120 + 2, fw // 120 + 2))
-        _FOG.append(np.asarray(Image.fromarray(((n - n.min()) / (n.max() - n.min()) * 255).astype(np.uint8)).resize((fw, fh), Image.BICUBIC), float) / 255 - .5)
+        n = np.asarray(Image.fromarray(((n - n.min()) / (n.max() - n.min()) * 255).astype(np.uint8)).resize((fw, fh), Image.BICUBIC), np.float32) / 255 - .5
+        _FOG.append(cv2.GaussianBlur(n, (0, 0), 12))
     return _FOG[0]
 
 
-def hull(d, x, y, hdg, own):
+def rgba(c, col):
+    c.set_source_rgba(col[0] / 255, col[1] / 255, col[2] / 255, (col[3] if len(col) > 3 else 255) / 255)
+
+
+def poly(c, pts, fill=None, line=None, width=1.5):
+    c.move_to(*pts[0]); [c.line_to(*p) for p in pts[1:]]; c.close_path()
+    if fill: rgba(c, fill); c.fill_preserve() if line else c.fill()
+    if line: rgba(c, line); c.set_line_width(width); c.stroke()
+
+
+def disc(c, x, y, r, fill=None, line=None, width=1.5):
+    c.new_path(); c.arc(x, y, r, 0, 2 * math.pi)
+    if fill: rgba(c, fill); c.fill_preserve() if line else c.fill()
+    if line: rgba(c, line); c.set_line_width(width); c.stroke()
+
+
+def seg(c, a, b, col, width):
+    rgba(c, col); c.set_line_width(width); c.move_to(*a); c.line_to(*b); c.stroke()
+
+
+def hull(c, x, y, hdg, own):
     L, B = 300, 68
     pts = [(0, -L / 2), (B * .34, -L / 2 + 46), (B / 2, -L / 2 + 104), (B / 2, L / 2 - 14), (B * .36, L / 2), (-B * .36, L / 2),
            (-B / 2, L / 2 - 14), (-B / 2, -L / 2 + 104), (-B * .34, -L / 2 + 46)]
-    c, s = math.cos(hdg), math.sin(hdg)
-    tr = lambda p: ((x + p[0] * c - p[1] * s) * S, (y + p[0] * s + p[1] * c) * S)
-    d.polygon([tr((p[0] * 1.16, p[1] * 1.04 + 5)) for p in pts], fill=(4, 40, 62, 90))  # shadow on the water
-    d.polygon([tr(p) for p in pts], fill=(236, 240, 244, 255) if own else (222, 78, 52, 255), outline=(16, 34, 48, 255), width=3)
-    d.polygon([tr(p) for p in [(-B / 2 + 9, L / 2 - 84), (B / 2 - 9, L / 2 - 84), (B / 2 - 9, L / 2 - 26), (-B / 2 + 9, L / 2 - 26)]],
-              fill=(250, 252, 255, 255), outline=(16, 34, 48, 255), width=2)  # accommodation block aft
+    c.save(); c.translate(x, y); c.rotate(hdg); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    poly(c, [(p[0] * 1.16, p[1] * 1.04 + 5) for p in pts], fill=(4, 40, 62, 90))  # shadow on the water
+    poly(c, pts, fill=(236, 240, 244) if own else (222, 78, 52), line=(16, 34, 48))
+    poly(c, [(-B / 2 + 9, L / 2 - 84), (B / 2 - 9, L / 2 - 84), (B / 2 - 9, L / 2 - 26), (-B / 2 + 9, L / 2 - 26)], fill=(250, 252, 255), line=(16, 34, 48), width=1)
     if own:  # four LNG tanks
-        for k in range(4):
-            cx, cy = tr((0, -L / 2 + 86 + k * 36))
-            d.ellipse([cx - 15 * S, cy - 15 * S, cx + 15 * S, cy + 15 * S], fill=(0, 200, 228, 255), outline=(16, 34, 48, 255), width=2)
+        for k in range(4): disc(c, 0, -L / 2 + 86 + k * 36, 15, fill=(0, 200, 228), line=(16, 34, 48), width=1)
     else:  # container stacks
         cols = [(250, 190, 60), (60, 130, 200), (240, 240, 240), (60, 170, 120)]
-        for k in range(5):
-            q = [(-B / 2 + 11, -L / 2 + 90 + k * 25), (B / 2 - 11, -L / 2 + 90 + k * 25), (B / 2 - 11, -L / 2 + 110 + k * 25), (-B / 2 + 11, -L / 2 + 110 + k * 25)]
-            d.polygon([tr(p) for p in q], fill=cols[k % 4] + (255,))
+        for k in range(5): rgba(c, cols[k % 4]); c.rectangle(-B / 2 + 11, -L / 2 + 90 + k * 25, B - 22, 20); c.fill()
+    c.restore()
 
 
-def wake(d, tr, t):
+def wake(c, tr, t):
     """Foam trail astern (dots drawn far-to-near so it fades smoothly round a turn) plus two faint, narrow arms."""
     n = 56
     stern = []
     for k in range(n + 1):
         x, y, h = tr.at(t - k * 0.09)
         stern.append((x - math.sin(h) * 140, y + math.cos(h) * 140, h))
+    c.push_group(); c.set_operator(cairo.OPERATOR_SOURCE)   # dots replace each other, they do not add up
     for k in range(n, 0, -1):
         x, y, h = stern[k]; a = (1 - k / n) ** 1.4; r = 11 + k * 0.42
-        d.ellipse([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], fill=(255, 255, 255, int(150 * a)))
+        disc(c, x, y, r, fill=(255, 255, 255, 150 * a))
+    c.pop_group_to_source(); c.paint()
     for side in (1, -1):
         prev = None
         for k in range(0, n + 1, 2):
             x, y, h = stern[k]; sp = (12 + k * 1.15) * side
             cur = (x + math.cos(h) * sp, y + math.sin(h) * sp)
-            if prev:
-                d.line([prev[0] * S, prev[1] * S, cur[0] * S, cur[1] * S], fill=(255, 255, 255, int(70 * (1 - k / n))), width=3 * S)
+            if prev: seg(c, prev, cur, (255, 255, 255, 70 * (1 - k / n)), 3)
             prev = cur
 
 
-def dashed(d, a, b, fill, width, dash=22, gap=16):
-    n = math.dist(a, b)
-    if n < 1:
-        return
-    ux, uy = (b[0] - a[0]) / n, (b[1] - a[1]) / n
-    p = 0
-    while p < n:
-        q = min(p + dash, n)
-        d.line([(a[0] + ux * p) * S, (a[1] + uy * p) * S, (a[0] + ux * q) * S, (a[1] + uy * q) * S], fill=fill, width=width * S)
-        p += dash + gap
+def dashed(c, a, b, fill, width, dash=22, gap=16):
+    if math.dist(a, b) < 1: return
+    c.save(); c.set_dash([dash, gap]); seg(c, a, b, fill, width); c.restore()
 
 
-def chip(d, xy, s, fg, bg, size=30, anchor='l'):
-    f = F(size); tw = f.getlength(s); a, de = f.getmetrics(); th = a + de
+_CHIP = {}
+
+
+def surf(im):
+    """a Pillow picture as a cairo surface"""
+    a = np.asarray(im.convert('RGBA'), np.float32); al = a[..., 3:] / 255
+    b = np.dstack([a[..., 2:3] * al, a[..., 1:2] * al, a[..., 0:1] * al, a[..., 3:]]); b = np.ascontiguousarray(np.clip(b + .5, 0, 255).astype(np.uint8))
+    s = cairo.ImageSurface.create_for_data(bytearray(b.tobytes()), cairo.FORMAT_ARGB32, im.width, im.height, im.width * 4); return s
+
+
+def chip(c, xy, s, fg, bg, size=30, anchor='l'):
+    """a text label, drawn once and then placed at its exact position in every frame"""
+    key = (s, fg, bg, size)
+    if key not in _CHIP:
+        f = F(size * 2); tw = f.getlength(s); a, de = f.getmetrics(); th = a + de
+        im = Image.new('RGBA', (int(tw) + 56 + 8, th + 28 + 8), (bg[0], bg[1], bg[2], 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle([4, 4, 4 + tw + 56, 4 + th + 28], radius=18, fill=bg); d.text((4 + 28, 4 + 14), s, font=f, fill=fg)
+        im = im.resize((im.width // 2, im.height // 2), Image.LANCZOS); _CHIP[key] = (surf(im), tw / 2)
+    sf, tw = _CHIP[key]
     x = xy[0] - (tw + 28 if anchor == 'r' else (tw / 2 + 14 if anchor == 'c' else 0))
-    d.rounded_rectangle([x, xy[1], x + tw + 28, xy[1] + th + 14], radius=9, fill=bg)
-    d.text((x + 14, xy[1] + 7), s, font=f, fill=fg)
+    c.save(); c.translate(x - 2, xy[1] - 2); c.set_source_surface(sf, 0, 0); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
 
 
 def hook_layer(lines):
@@ -330,60 +375,52 @@ def end_layer(sub='Full lesson and quiz in the Learn tab'):
 
 
 def scene(sc, t, base, noise):
-    sh = int(t * 14)
-    n1 = noise[300 - sh:300 - sh + H, 150 - sh // 2:150 - sh // 2 + W]
-    n2 = noise[sh // 3:sh // 3 + H, 300 - sh:300 - sh + W][::-1]
-    arr = base + (n1 * 26 + n2 * 14)[..., None]
-    im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
-    L = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    sh = t * 14
+    arr = base + (window(noise, 150 - sh / 2, 300 - sh) * 26 + window(noise, 300 - sh, sh / 3, True) * 14)[..., None]
+    rgb = np.clip(arr + 0.5, 0, 255).astype(np.uint8)
+    buf = np.empty((H, W, 4), np.uint8); buf[..., :3] = rgb[..., ::-1]; buf[..., 3] = 255
+    sf = cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, W, H, W * 4); c = cairo.Context(sf); c.set_antialias(cairo.ANTIALIAS_BEST)
     ox, oy, oh = sc['own'].at(t); tx, ty, th = sc['tgt'].at(t)
-    for r in (300, 560):  # range rings round own ship
-        d.ellipse([(ox - r) * S, (oy - r) * S, (ox + r) * S, (oy + r) * S], outline=(255, 255, 255, 34), width=2 * S)
-    wake(d, sc['own'], t); wake(d, sc['tgt'], t)
+    for r in (300, 560): disc(c, ox, oy, r, line=(255, 255, 255, 34), width=2)  # range rings round own ship
+    wake(c, sc['own'], t); wake(c, sc['tgt'], t)
     if t < T_ANS:
         bow = lambda x, y, h, k=160: (x + math.sin(h) * k, y - math.cos(h) * k)
-        if sc.get('sector') == 'own':  # your sternlight sector: she is overtaking when she comes up from inside it
-            r = 430
-            d.pieslice([(ox - r) * S, (oy - r) * S, (ox + r) * S, (oy + r) * S], 22.5, 157.5, fill=(255, 255, 255, 34), outline=(255, 255, 255, 150), width=3 * S)
+        def sector(x, y, r=430):
+            c.new_path(); c.move_to(x, y); c.arc(x, y, r, math.radians(22.5), math.radians(157.5)); c.close_path()
+            rgba(c, (255, 255, 255, 34)); c.fill_preserve(); rgba(c, (255, 255, 255, 150)); c.set_line_width(3); c.stroke()
+        if sc.get('sector') == 'own': sector(ox, oy)  # your sternlight sector: she is overtaking when she comes up from inside it
         if sc['risk']:
-            dashed(d, bow(ox, oy, oh), CP, (255, 255, 255, 170), 4); dashed(d, bow(tx, ty, th), CP, (255, 255, 255, 170), 4)
-            p = 0.5 + 0.5 * math.sin(t * 7); r = 26 + 10 * p
-            d.ellipse([(CP[0] - r) * S, (CP[1] - r) * S, (CP[0] + r) * S, (CP[1] + r) * S], outline=RED + (255,), width=6 * S)
-            d.ellipse([(CP[0] - 8) * S, (CP[1] - 8) * S, (CP[0] + 8) * S, (CP[1] + 8) * S], fill=RED + (255,))
-        else:
-            r = 430  # her sternlight sector: you are overtaking when you come up from inside it (more than 22.5 deg abaft her beam)
-            d.pieslice([(tx - r) * S, (ty - r) * S, (tx + r) * S, (ty + r) * S], 22.5, 157.5, fill=(255, 255, 255, 34), outline=(255, 255, 255, 150), width=3 * S)
-            dashed(d, bow(ox, oy, oh), bow(tx, ty, th, -160), (255, 255, 255, 170), 4)
-    else:  # the track still to run, so the manoeuvre reads before it happens
+            # dashes are measured from the crossing point, so they stand still while the ships eat them up
+            dashed(c, CP, bow(ox, oy, oh), (255, 255, 255, 170), 4); dashed(c, CP, bow(tx, ty, th), (255, 255, 255, 170), 4)
+            p = 0.5 + 0.5 * math.sin(t * 7); disc(c, *CP, 26 + 10 * p, line=RED, width=6); disc(c, *CP, 8, fill=RED)
+        else:  # her sternlight sector: you are overtaking when you come up from inside it (more than 22.5 deg abaft her beam)
+            sector(tx, ty); dashed(c, bow(tx, ty, th, -160), bow(ox, oy, oh), (255, 255, 255, 170), 4)
+    else:  # the track still to run, so the manoeuvre reads before it happens; its dashes also stand still
         for trk, col in ((sc['own'], CYAN + (210,)), (sc['tgt'], (255, 255, 255, 150))):
-            pts = [trk.at(t + k * 0.25)[:2] for k in range(1, 12)]
-            for a, b in zip(pts[::2], pts[1::2]):
-                d.line([a[0] * S, a[1] * S, b[0] * S, b[1] * S], fill=col, width=5 * S)
-    hull(d, tx, ty, th, False)
-    if not sc.get('fog'):
-        hull(d, ox, oy, oh, True)
-    im.alpha_composite(L.resize((W, H), Image.LANCZOS))
+            t1 = t + 2.75; k0 = math.ceil(t / 0.25)
+            for k in range(k0 - 1, int(t1 / 0.25) + 1):
+                if k % 2: continue
+                a, b = max(k * 0.25, t + 0.25), min((k + 1) * 0.25, t1)
+                if b > a: seg(c, trk.at(a)[:2], trk.at(b)[:2], col, 5)
+    hull(c, tx, ty, th, False)
     if sc.get('fog'):  # drifting haze over everything but your own ship: she is a radar target, not a ship in sight
-        a = np.clip(0.42 + 0.5 * fog_noise()[280 - sh:280 - sh + H, sh * 2:sh * 2 + W], 0.2, 0.64)[..., None]
-        arr = np.asarray(im.convert('RGB'), float)
-        im = Image.fromarray((arr * (1 - a) + np.array([228, 233, 237.]) * a).astype(np.uint8)).convert('RGBA')
-        L = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); hull(ImageDraw.Draw(L), ox, oy, oh, True)
-        im.alpha_composite(L.resize((W, H), Image.LANCZOS))
-    if t >= T_END:  # the end card stands alone
-        return im
-    d = ImageDraw.Draw(im)
-    chip(d, (ox + 54, oy + 20), 'YOU', INK + (255,), CYAN + (255,), 36)
-    lab, lfg, lbg = sc.get('tgt_name', 'OTHER SHIP'), INK + (255,), (255, 255, 255, 240)
-    if sc['lab'] in ('l', 'r'):  # beside her, never up under the pinned question
-        chip(d, (tx + (54 if sc['lab'] == 'r' else -54), max(ty - 30, 330)), lab, lfg, lbg, 32, 'l' if sc['lab'] == 'r' else 'r')
-    else:
-        lx = tx + sc.get('lab_dx', 0)  # nudged sideways when she runs close alongside your own label
-        chip(d, (min(max(lx, 150), W - 20), ty - 104 - 150 * abs(math.cos(th))), lab, lfg, lbg, 32, 'r' if lx > W - 240 else 'c')
-    if t < T_ANS:
-        note = sc.get('note', 'Bearing steady · range closing' if sc['risk'] else 'More than 22.5° abaft her beam')
-        nx, na = sc.get('note_at', (W / 2, 'c'))  # to one side when a ship comes up through the middle of the bottom band
-        chip(d, (nx, 1500 - 66), note, (255, 255, 255, 255), (15, 18, 23, 225), 34, na)
-    return im
+        sf.flush(); a = np.clip(0.42 + 0.5 * window(fog_noise(), sh * 2, 280 - sh), 0.2, 0.64)[..., None]
+        buf[..., :3] = np.clip(buf[..., :3] * (1 - a) + np.array([237, 233, 228.], np.float32) * a + 0.5, 0, 255).astype(np.uint8); sf.mark_dirty()
+    hull(c, ox, oy, oh, True)
+    if t < T_END:  # the end card stands alone
+        chip(c, (ox + 54, oy + 20), 'YOU', INK + (255,), CYAN + (255,), 36)
+        lab, lfg, lbg = sc.get('tgt_name', 'OTHER SHIP'), INK + (255,), (255, 255, 255, 240)
+        if sc['lab'] in ('l', 'r'):  # beside her, never up under the pinned question
+            chip(c, (tx + (54 if sc['lab'] == 'r' else -54), max(ty - 30, 330)), lab, lfg, lbg, 32, 'l' if sc['lab'] == 'r' else 'r')
+        else:
+            lx = tx + sc.get('lab_dx', 0)  # nudged sideways when she runs close alongside your own label
+            chip(c, (min(max(lx, 150), W - 170), ty - 104 - 150 * abs(math.cos(th))), lab, lfg, lbg, 32, 'c')
+        if t < T_ANS:
+            note = sc.get('note', 'Bearing steady · range closing' if sc['risk'] else 'More than 22.5° abaft her beam')
+            nx, na = sc.get('note_at', (W / 2, 'c'))  # to one side when a ship comes up through the middle of the bottom band
+            chip(c, (nx, 1500 - 66), note, (255, 255, 255, 255), (15, 18, 23, 225), 34, na)
+    sf.flush()
+    return Image.fromarray(buf[..., 2::-1].copy()).convert('RGBA')
 
 
 def countdown(im, t, x0, y0, alpha=1.0):
@@ -403,16 +440,12 @@ def box_xy(sc):
     return (64 if sc['box'] == 'l' else W - 64 - 432, 356)
 
 
-def hook_frames(footage, start, slow, n):
-    vf = 'setpts=%s*PTS,' % slow if slow != 1 else ''
-    if slow not in (1, 2):  # odd factors: blend between source frames instead of stuttering
-        vf += 'minterpolate=fps=%d:mi_mode=blend,' % FPS
-    vf += 'scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,fps=%d,eq=brightness=0.02:saturation=1.08' % (W, H, W, H, FPS)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(start), '-i', footage, '-an', '-vf', vf, '-frames:v', str(n),
-                          '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+def hook_frames(footage, start, n):
+    """n camera pictures, one per frame, from a clip made by social/smooth_clip.py"""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', footage, '-an', '-vf', 'select=gte(n\\,%d),scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d' % (int(round(start * FPS)), W, H, W, H),
+                          '-fps_mode', 'passthrough', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
     fr = [Image.frombytes('RGB', (W, H), raw[i:i + W * H * 3]) for i in range(0, len(raw) - W * H * 3 + 1, W * H * 3)]
-    assert len(fr) >= n - 2, 'footage too short for the hook: %d of %d frames (slow it down or start earlier)' % (len(fr), n)
-    fr += [fr[-1]] * (n - len(fr))
+    assert len(fr) >= n, 'footage too short for the hook: %d of %d frames (make a longer clip with smooth_clip.py)' % (len(fr), n)
     mean = float(np.mean([np.asarray(f.convert('L').resize((54, 96))).mean() for f in fr[::8]]))
     if mean < 118:  # dim clip (bridge interiors): lift the midtones so the hook is never a dark frame
         e = max(0.72, math.log(118 / 255) / math.log(mean / 255))
@@ -438,14 +471,15 @@ def frame(sc, t, base, noise, lay, hook_fr=None):
     return fr
 
 
-def render(name, footage, out, seed=3, start=0.0, slow=1.0):
+def render(name, footage, out, seed=3, start=0.0):
     sc = SC[name]; os.makedirs(out, exist_ok=True)
     base, noise = water()
     lay = hook_layer(sc['hook']), pin_layer(sc['pin']), answer_layer(sc), end_layer()
-    nh = int(round(T_HOOK * FPS)); hf = hook_frames(footage, start, slow, nh)
+    nh = int(round(T_HOOK * FPS)); hf = hook_frames(footage, start, nh)
     silent = os.path.join(out, 'silent.mp4')
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (W, H), '-r', str(FPS), '-i', '-',
-                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', silent], stdin=subprocess.PIPE)
+                            '-vf', 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
+                            '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', silent], stdin=subprocess.PIPE)
     for i in range(int(round(T_ALL * FPS))):
         fr = frame(sc, i / FPS, base, noise, lay, hf[i] if i < nh else None)
         if i == 6:
@@ -457,8 +491,11 @@ def render(name, footage, out, seed=3, start=0.0, slow=1.0):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', wav, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11',
                     '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', os.path.join(out, 'video.mp4')], check=True)
     os.remove(silent); os.remove(wav)  # audio is written at 48 kHz: loudnorm leaves 96 kHz, above what Instagram and Facebook accept
+    import lag_check
+    lag = lag_check.report(os.path.join(out, 'video.mp4'))
+    print('LAGS, do not schedule: %s' % lag['lag'] if lag['lag_seconds'] else 'SMOOTH: 0 laggy seconds'); return 1 if lag['lag_seconds'] else 0
 
 
 if __name__ == '__main__':
     a = sys.argv
-    render(a[1], a[2], a[3], int(a[4]) if len(a) > 4 else 3, float(a[5]) if len(a) > 5 else 0.0, float(a[6]) if len(a) > 6 else 1.0)
+    sys.exit(render(a[1], a[2], a[3], int(a[4]) if len(a) > 4 else 3, float(a[5]) if len(a) > 5 else 0.0))

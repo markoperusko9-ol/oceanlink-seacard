@@ -7,9 +7,10 @@ Measures frame-to-frame camera movement with phase correlation at 270 px wide ov
 The first and last 3 frames are skipped, so a cut at the edge of a window in a finished reel is not counted as shake.
 Exit 0 = STEADY (jitter <= 0.25 px and no jump over 4 px), exit 1 = SHAKY: don't use that part.
 A smooth pan or a ship rolling slowly passes; a hand-held walk or a wobbling phone fails.
-LAGGY (exit 2): the clip's real frame rate x SPEED is under 29.5 fps (slow motion stretched past its frames, or a
-27.7 fps WhatsApp clip at speed 1), or more than 3% of the frames in the window are repeats. Both show as stutter.
-A 60 fps clip is smooth down to speed 0.5; a 30 fps clip only at speed 1.
+LAGGY (exit 2): under 10 real pictures a second at that SPEED, or more than 3% of the camera frames in the window are repeats.
+Slow motion itself is fine: reel.py draws the in-between pictures (smooth_clip.py), so a 60 fps clip works from speed 0.2, a 30 fps
+clip from 0.5. This only helps to choose clips. The finished video is judged by social/lag_check.py (25 Dec 2026: this check, run
+on small blurred frames, passed 18 finished reels that lagged).
 """
 import sys, cv2, numpy as np
 
@@ -48,7 +49,7 @@ if __name__ == '__main__':
     j, mx = jitter(a[0], float(a[1]) if len(a) > 1 else 0, float(a[2]) if len(a) > 2 else None, float(a[3]) if len(a) > 3 else 1)
     sp = float(a[3]) if len(a) > 3 else 1
     ok = j is not None and j <= LIMIT and mx <= JUMP
-    smooth = jitter.fps * sp >= 29.5 and jitter.repeats <= 0.03
+    smooth = jitter.fps * sp >= 10 and jitter.repeats <= 0.03
     word = 'SHAKY ' if not ok else ('LAGGY ' if not smooth else 'STEADY')
-    print(f"{word} jitter {j:.2f}px  max move {mx:.1f}px  {jitter.fps * sp:.1f} fps out  repeats {jitter.repeats:.0%}  {a[0]}")
+    print(f"{word} jitter {j:.2f}px  max move {mx:.1f}px  {jitter.fps * sp:.1f} real pictures a second  repeats {jitter.repeats:.0%}  {a[0]}")
     sys.exit(1 if not ok else (2 if not smooth else 0))

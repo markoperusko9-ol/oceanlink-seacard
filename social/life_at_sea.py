@@ -22,11 +22,14 @@ import numpy as np
 from PIL import Image, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lag_check  # noqa: E402
+import smooth_clip  # noqa: E402
 import who_gives_way as g  # noqa: E402
 
 FOOT = os.environ.get('FOOTAGE', '/home/claude/footage3')
 T_END = 1.8
 SUB = 'Certificates · Sea time · CV · Jobs'
+STEADY = {}  # how strongly to steady a clip, in frames, where 12 is not right
 
 REELS = {  # beat = (clip, start_s, seconds on screen, caption lines)
     'paperwork': [
@@ -65,13 +68,12 @@ REELS = {  # beat = (clip, start_s, seconds on screen, caption lines)
 
 
 def clip_frames(path, start, n):
-    """n camera frames in order from start, untouched in time (see the rule in the header)."""
-    W, H = g.W, g.H
-    vf = 'scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,eq=brightness=0.02:saturation=1.08' % (W, H, W, H)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(start), '-i', path, '-an', '-vf', vf, '-fps_mode', 'passthrough', '-frames:v', str(n),
-                          '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
-    fr = [Image.frombytes('RGB', (W, H), raw[i:i + W * H * 3]) for i in range(0, len(raw) - W * H * 3 + 1, W * H * 3)]
-    assert len(fr) >= n, '%s has only %d of the %d frames this beat needs: shorten the beat' % (os.path.basename(path), len(fr), n)
+    """n pictures from start, one new camera frame each (see the rule in the header), with the hand shake taken out."""
+    _, fps = smooth_clip.probe(path); a = int(round(start * fps))
+    shot = smooth_clip.Shot(path, 'eq=brightness=0.02:saturation=1.08', STEADY.get(os.path.basename(path), 12), a, a + n + 1, maxzoom=1.5)
+    assert shot.last + 1 >= n, '%s has only %d of the %d frames this beat needs: shorten the beat' % (os.path.basename(path), shot.last + 1, n)
+    print('  %s: %d frames, crop %.2f, shake removed %.0f px' % (os.path.basename(path), n, shot.zoom, shot.shake), flush=True)
+    fr = [Image.fromarray(shot.at(k)[:, :, ::-1]) for k in range(n)]
     mean = float(np.mean([np.asarray(f.convert('L').resize((54, 96))).mean() for f in fr[::8]]))
     if mean < 118:  # dim clip: lift the midtones so no beat is a dark picture
         e = max(0.72, math.log(118 / 255) / math.log(mean / 255))
@@ -113,8 +115,10 @@ def render(name, out, seed=5):
                     '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', os.path.join(out, 'video.mp4')], check=True)
     os.remove(silent); os.remove(wav)
     print('%s: %.1f s -> %s' % (name, total, os.path.join(out, 'video.mp4')))
+    lag = lag_check.report(os.path.join(out, 'video.mp4'))
+    print('LAGS, do not schedule: %s' % lag['lag'] if lag['lag_seconds'] else 'SMOOTH: 0 laggy seconds'); return 1 if lag['lag_seconds'] else 0
 
 
 if __name__ == '__main__':
     a = sys.argv
-    render(a[1], a[2], int(a[3]) if len(a) > 3 else 5)
+    sys.exit(render(a[1], a[2], int(a[3]) if len(a) > 3 else 5))

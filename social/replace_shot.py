@@ -13,6 +13,8 @@ then drawn again over the new footage by Chrome in the reel template's own style
 each text against the original frames (best fill-vs-outline contrast), so nothing jumps at the cuts; which words
 are already spoken is read per frame from the original. Frames outside
 T0..T1 are copied unchanged; the audio is copied unchanged. (Marko, 20 Dec 2026: no shaky or laggy shots.)
+Everything outside T0..T1 keeps its faults: reels repaired with this still lagged elsewhere (25 Dec 2026). Build the reel again with smooth_clip.py
+shots and check it with lag_check.py.
 """
 import sys, os, json, subprocess, numpy as np, cv2
 from rapidocr_onnxruntime import RapidOCR

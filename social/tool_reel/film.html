@@ -1,0 +1,244 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: I; src: local('Inter SemiBold'), local('Inter-SemiBold'); font-weight: 600; }
+@font-face { font-family: I; src: local('Inter Medium'), local('Inter-Medium'); font-weight: 500; }
+@font-face { font-family: I; src: local('Inter Regular'), local('Inter-Regular'); font-weight: 400; }
+html, body { margin: 0; background: #050609; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #050609; font-family: I, Inter, sans-serif; }
+.layer { position: absolute; inset: 0; opacity: 0; }
+#endimg { filter: blur(6px); } .foot img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 45%; }
+.shade { position: absolute; inset: 0; }
+.panel { position: absolute; left: 32px; top: 330px; width: 1016px; height: 800px; border-radius: 30px; overflow: hidden; background: #050609; box-shadow: 0 0 0 2px #FFFFFF14; }
+.panel canvas.page { position: absolute; left: 0; top: 0; }
+.tap { position: absolute; border-radius: 50%; background: rgba(255,255,255,.35); border: 4px solid rgba(255,255,255,.9); box-sizing: border-box; opacity: 0; }
+.ring { position: absolute; border: 5px solid #00E5FF; border-radius: 22px; box-sizing: border-box; opacity: 0; }
+.st { position: absolute; color: #fff; font-weight: 600; paint-order: stroke fill; -webkit-text-stroke: 14px rgba(5,6,9,.82); letter-spacing: -.025em; }
+#hook { left: 90px; right: 150px; top: 430px; }
+#hook .a { font-size: 80px; line-height: 1.05; }
+#hook .b { font-size: 196px; line-height: .98; color: #F5A524; }
+#hook .c { font-size: 120px; line-height: 1.0; }
+#pinned { left: 90px; right: 90px; top: 236px; font-size: 60px; line-height: 1.1; -webkit-text-stroke-width: 12px; }
+#cap { left: 80px; right: 80px; top: 1168px; text-align: center; font-size: 76px; line-height: 1.12; letter-spacing: -.02em; }
+#cap span { opacity: .62; } #cap span.on { opacity: 1; }
+#ex { left: 90px; right: 90px; top: 1418px; text-align: center; font-size: 36px; font-weight: 500; color: rgba(255,255,255,.78); -webkit-text-stroke-width: 9px; letter-spacing: 0; }
+#ans { left: 80px; right: 80px; top: 560px; text-align: center; }
+#ans .n { font-size: 132px; line-height: 1.0; color: #F5A524; }
+#ans .s { font-size: 72px; line-height: 1.15; margin-top: 26px; }
+#ans .s2 { font-size: 60px; line-height: 1.15; margin-top: 14px; }
+#end .box { will-change: transform; position: absolute; left: 0; right: 0; top: 430px; text-align: center; color: #F2F4F7; }
+#end svg { width: 250px; height: 250px; }
+#end .wm { font-size: 112px; font-weight: 600; letter-spacing: -.025em; margin-top: 10px; }
+#end .wm b { color: #00E5FF; font-weight: 600; }
+#end .tag { font-size: 54px; font-weight: 500; color: #F2F4F7; margin-top: 18px; letter-spacing: -.02em; }
+#end .feat { font-size: 40px; font-weight: 500; color: #B8C0CC; margin: 34px 90px 0; line-height: 1.4; letter-spacing: -.011em; }
+#end .free { display: inline-block; margin-top: 46px; font-size: 46px; font-weight: 600; color: #050609; background: #00E5FF; padding: 22px 44px; border-radius: 18px; letter-spacing: -.02em; }
+</style></head><body>
+<div id="stage">
+  <div id="foots"></div>
+  <div id="apps"></div>
+  <div class="layer" id="endl"><div class="foot"><img id="endimg"></div><div class="shade" style="background:rgba(5,6,9,.62)"></div>
+    <div id="end"><div class="box">
+      <svg viewBox="0 0 32 32"><rect x="3.4" y="21.6" width="4.6" height="4.6" rx="1.4" fill="#0B5D75"/><rect x="8.2" y="17.4" width="5.2" height="5.2" rx="1.6" fill="#0E86A6"/><rect x="13.6" y="12.4" width="5.8" height="5.8" rx="1.8" fill="#00B0D2"/><rect x="19.6" y="6.6" width="6.6" height="6.6" rx="2" fill="#00E5FF"/><rect x="23.4" y="13.8" width="5.4" height="5.4" rx="1.7" fill="#00B0D2"/><rect x="18.4" y="18.6" width="4.8" height="4.8" rx="1.5" fill="#0E86A6"/></svg>
+      <div class="wm">OCEAN <b>LINK</b></div>
+      <div class="tag">The career app for seafarers</div>
+      <div class="feat">Certificates · Sea time · CV · Jobs · Messages · SeaFeed · 21 seafarer tools</div>
+      <div class="free">Free on the App Store<br>and Google Play</div>
+    </div></div></div>
+  <div class="layer foot" id="loopl"><img id="loopimg"><div class="shade" style="background:linear-gradient(180deg, rgba(5,6,9,.0) 0%, rgba(5,6,9,.25) 25%, rgba(5,6,9,.25) 75%, rgba(5,6,9,.0) 100%)"></div></div>
+  <div class="st" id="ans" style="opacity:0"><div class="n"></div><div class="s"></div><div class="s2"></div></div>
+  <div class="st" id="hook" style="opacity:0"><div class="a"></div><div class="b"></div><div class="c"></div></div>
+  <div class="st" id="pinned" style="opacity:0"></div>
+  <div class="st" id="cap"></div>
+  <div class="st" id="ex" style="opacity:0"></div>
+</div>
+<script>
+const $ = (s) => document.querySelector(s);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = (x) => { x = clamp(x, 0, 1); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+let TL, BASE, imgs = {};
+async function setup(tl, base) {
+  TL = tl; BASE = base;
+  $('#hook .a').textContent = TL.hook.small; $('#hook .b').textContent = TL.hook.big; $('#hook .c').textContent = TL.hook.after;
+  if (TL.hook.csize) $('#hook .c').style.fontSize = TL.hook.csize + 'px'; if (TL.hook.bsize) $('#hook .b').style.fontSize = TL.hook.bsize + 'px';
+  $('#pinned').textContent = TL.hook.pinned; $('#ex').textContent = TL.example;
+  { const pn = $('#pinned'); let fs = 60; pn.style.whiteSpace = 'nowrap'; pn.style.right = 'auto';   // keep the pinned question on one line
+    while (pn.getBoundingClientRect().width > 900 && fs > 42) { fs -= 2; pn.style.fontSize = fs + 'px'; } }
+  { const ex = $('#ex'); let fs = 36; ex.style.whiteSpace = 'nowrap'; ex.style.left = '0'; ex.style.right = '0';
+    ex.style.width = 'max-content'; ex.style.margin = '0 auto'; while (ex.getBoundingClientRect().width > 940 && fs > 30) { fs -= 1; ex.style.fontSize = fs + 'px'; } }
+  for (const s of TL.scenes) {
+    if (s.type === 'footage' || s.type === 'reveal') {
+      const d = document.createElement('div'); d.className = 'layer foot'; d.id = 'L_' + s.id;
+      d.innerHTML = '<img><div class="shade"></div>'; $('#foots').appendChild(d);
+      if (s.type === 'reveal') d.querySelector('.shade').style.background = 'linear-gradient(180deg, rgba(5,6,9,.05) 0%, rgba(5,6,9,.42) 28%, rgba(5,6,9,.42) 60%, rgba(5,6,9,.05) 100%)';
+      else d.querySelector('.shade').style.background = s.id === 's_pain' ? 'rgba(5,6,9,.06)' : 'linear-gradient(180deg, rgba(5,6,9,.0) 0%, rgba(5,6,9,.25) 25%, rgba(5,6,9,.25) 75%, rgba(5,6,9,.0) 100%)';     // the middle shot stays bright: its captions carry their own dark outline
+    }
+    if (s.type === 'app') {
+      const d = document.createElement('div'); d.className = 'layer'; d.id = 'L_' + s.id;
+      d.innerHTML = '<div class="panel"><canvas class="page" width="1016" height="800"></canvas><div class="tap"></div></div>'; $('#apps').appendChild(d);
+      const im = new Image(); im.src = BASE + TL.images[s.image]; await im.decode();
+      imgs[s.id] = im; s.moves = plan(s);
+    }
+  }
+  const R0 = TL.scenes.find(s => s.type === 'reveal') || TL.scenes[0]; const ei = $('#endimg'); ei.src = BASE + 'frames/' + R0.id + '/' + String(R0.nframes || 1).padStart(5, '0') + '.jpg'; await ei.decode();
+  const L0 = TL.scenes[0]; const li = $('#loopimg'); li.src = BASE + 'frames/' + L0.id + '/00001.jpg'; await li.decode();
+  await document.fonts.ready;
+}
+function sceneAlpha(s, t, i) {
+  const h = TL.xf / 2, first = i === 0, last = i === TL.scenes.length - 1;
+  const a = first ? 1 : clamp((t - (s.start - h)) / TL.xf, 0, 1);
+  const b = last ? 1 : clamp(((s.end + h) - t) / TL.xf, 0, 1);
+  return Math.min(a, b);
+}
+const PW = 1016, PH = 800;
+const soft = (x) => { x = clamp(x, 0, 1); return x * x * x * (x * (6 * x - 15) + 10) * 0.35 + (0.5 - 0.5 * Math.cos(Math.PI * x)) * 0.65; };
+const sameBox = (a, b) => a && b && a.every((v, j) => Math.abs(v - b[j]) < 0.5);
+function fit(r) { return Math.min(PW / r[2], PH / r[3], 4.3); }
+function plan(s) {   // holds and moves of one app scene. A move used to last 12% of its scene (0.3 s for 400 px, about 80 px a frame): it strobed
+  const D = s.end - s.start, st = [];
+  for (const k of s.keys) {
+    const p = st[st.length - 1];
+    if (p && sameBox(p.r, k.r)) { p.t1 = k.at * D; if (k.rg) { p.rg = k.rg; if (p.ringAt === undefined) p.ringAt = k.at * D; } }
+    else st.push({ r: k.r, rg: k.rg || null, ringAt: k.rg ? k.at * D : undefined, t0: k.at * D, t1: k.at * D });
+  }
+  const mv = [];
+  for (let i = 0; i + 1 < st.length; i++) {
+    const A = st[i], B = st[i + 1], sa = fit(A.r), sb = fit(B.r);
+    const dist = Math.hypot(((B.r[0] + B.r[2] / 2) - (A.r[0] + A.r[2] / 2)) * sb, ((B.r[1] + B.r[3] / 2) - (A.r[1] + A.r[3] / 2)) * sb) + 400 * Math.abs(Math.log(sb / sa));
+    const mid = (A.t1 + B.t0) / 2, T = Math.max(B.t0 - A.t1, clamp(0.42 + dist / 1500, 0.5, 0.95)); mv.push({ a: mid - T / 2, b: mid + T / 2, i, dist });
+  }
+  const mid = mv.map(m => (m.a + m.b) / 2);
+  for (let i = 0; i < mv.length; i++) {   // several quick stops: shorten the moves so every stop still gets a rest
+    const L = i ? mid[i] - mid[i - 1] : 2 * mid[0], R = i + 1 < mv.length ? mid[i + 1] - mid[i] : 2 * (D - mid[i]);
+    const T = Math.max(0.36, Math.min(mv[i].b - mv[i].a, 0.6 * Math.min(L, R))); mv[i].a = mid[i] - T / 2; mv[i].b = mid[i] + T / 2;
+  }
+  for (const m of mv) {   // more than 30 px a frame strobes at 30 pictures a second, however soft it starts: dissolve to the next stop with a short slide instead
+    if (1.68 * m.dist / ((m.b - m.a) * 30) > 26) { const c = (m.a + m.b) / 2; m.cut = true; m.a = c - 0.15; m.b = c + 0.15; }
+  }
+  for (let i = 0; i < mv.length; i++) {   // moves never overlap and always leave a rest to read in
+    const lo = i ? mv[i - 1].b + 0.12 : 0, hi = i + 1 < mv.length ? (mv[i].b + mv[i + 1].a) / 2 - 0.06 : D;
+    if (mv[i].a < lo) mv[i].a = lo; if (mv[i].b > hi) mv[i].b = Math.max(hi, mv[i].a + 0.3);
+  }
+  return { st, mv, D };
+}
+const SLIDE = 40;
+function camAt(s, t) {   // the camera over the page; .over = the next stop, fading in on top during a dissolve
+  const P = s.moves, u = clamp(t - s.start, 0, P.D); let i = 0, k = 0, cut = false;
+  for (const m of P.mv) { if (u >= m.b) { i = m.i + 1; k = 0; } else if (u > m.a) { i = m.i; k = (u - m.a) / (m.b - m.a); cut = !!m.cut; } }
+  const A = P.st[i], B = P.st[Math.min(i + 1, P.st.length - 1)], e = k > 0 ? soft(k) : 0;
+  const push = 1 + 0.045 * u / P.D;   // slow push-in so the picture never sits still
+  const sa = fit(A.r), sb = fit(B.r);
+  const at = (q) => { const sc = Math.exp(lerp(Math.log(sa), Math.log(sb), q)) * push;
+    return { sc, ox: PW / 2 - lerp(A.r[0] + A.r[2] / 2, B.r[0] + B.r[2] / 2, q) * sc, oy: PH / 2 - lerp(A.r[1] + A.r[3] / 2, B.r[1] + B.r[3] / 2, q) * sc }; };
+  const ringOf = (S) => S.rg ? (S.ringAt > S.t0 + 0.01 ? clamp((u - S.ringAt + 0.25) / 0.25, 0, 1) : 1) : 0;
+  if (k > 0 && cut) {
+    const a = at(0), b = at(1), L = Math.hypot(b.ox - a.ox, b.oy - a.oy) || 1, dx = (b.ox - a.ox) / L, dy = (b.oy - a.oy) / L;
+    a.ox += dx * SLIDE * e; a.oy += dy * SLIDE * e; b.ox -= dx * SLIDE * (1 - e); b.oy -= dy * SLIDE * (1 - e);
+    a.rg = A.rg; a.ra = ringOf(A); b.rg = B.rg; b.ra = ringOf(B); const sm = (x) => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }; a.al = 1; b.al = sm(k);
+    if (k < 0.5) { a.over = b; return a; }
+    b.under = a; return b;
+  }
+  const c = at(e);
+  if (k > 0 && !sameBox(A.rg, B.rg)) { if (k < 0.5) { c.rg = A.rg; c.ra = c.rg ? clamp(1 - k / 0.35, 0, 1) : 0; } else { c.rg = B.rg; c.ra = c.rg ? clamp((k - 0.65) / 0.35, 0, 1) : 0; } }
+  else { c.rg = A.rg; c.ra = ringOf(A); }
+  return c;
+}
+const off = document.createElement('canvas'); off.width = PW; off.height = PH;
+const top2 = document.createElement('canvas'); top2.width = PW; top2.height = PH;
+function drawPage(cv, im, c) {
+  const o = cv.getContext('2d');
+  o.setTransform(1, 0, 0, 1, 0, 0); o.globalAlpha = 1; o.fillStyle = '#050609'; o.fillRect(0, 0, PW, PH);
+  o.imageSmoothingEnabled = true; o.imageSmoothingQuality = 'high'; o.setTransform(c.sc / 4, 0, 0, c.sc / 4, c.ox, c.oy); o.drawImage(im, 0, 0);
+  o.setTransform(1, 0, 0, 1, 0, 0);
+  if (c.rg && c.ra > 0) { o.globalAlpha = c.ra; o.strokeStyle = '#00E5FF'; o.lineWidth = 5; o.beginPath(); o.roundRect(c.ox + c.rg[0] * c.sc + 2.5, c.oy + c.rg[1] * c.sc + 2.5, c.rg[2] * c.sc - 5, c.rg[3] * c.sc - 5, 20); o.stroke(); o.globalAlpha = 1; }
+}
+function drawApp(s, el, t) {
+  const cv = el.querySelector('canvas.page'), g = cv.getContext('2d'), im = imgs[s.id];
+  const half = 0.25 / TL.fps, a = camAt(s, t - half), b = camAt(s, t + half);   // the shutter is open for half a frame, as on a camera
+  const mix = !!(a.over || a.under || b.over || b.under);
+  const far = mix ? 0 : Math.max(Math.hypot(b.ox - a.ox, b.oy - a.oy), Math.hypot(b.ox + PW * b.sc / a.sc - a.ox - PW, b.oy + PH * b.sc / a.sc - a.oy - PH));
+  const n = mix ? 3 : clamp(Math.ceil(far / 1.6), 1, 24);
+  for (let q = 0; q < n; q++) {
+    const c = camAt(s, n === 1 ? t : t - half + 2 * half * (q + 0.5) / n), low = c.under || c, high = c.under ? c : c.over;
+    if (!high) drawPage(off, im, low);
+    else {
+      drawPage(off, im, low); drawPage(top2, im, high);
+      const o = off.getContext('2d'); o.globalAlpha = high.al; o.drawImage(top2, 0, 0); o.globalAlpha = 1;
+    }
+    g.globalAlpha = 1 / (q + 1); g.drawImage(off, 0, 0);
+  }
+  g.globalAlpha = 1;
+}
+async function renderAt(f) {   // f = frame number
+  const t = f / TL.fps;
+  const waits = [];
+  const show = (im, s, n) => { n = clamp(n, 1, s.nframes); const src = BASE + 'frames/' + s.id + '/' + String(n).padStart(5, '0') + '.jpg'; if (!im.src.endsWith(src)) { im.src = src; waits.push(im.decode().catch(() => {})); } };
+  TL.scenes.forEach((s, i) => {
+    const el = document.getElementById('L_' + s.id); if (!el) return;
+    const a = sceneAlpha(s, t, i); el.style.opacity = a;
+    if (a <= 0) return;
+    if (s.type === 'footage' || s.type === 'reveal') {
+      const im = el.querySelector('img'); show(im, s, f - s.f0 + 1);
+      const u = clamp((t - s.start) / (s.end - s.start), 0, 1);
+      im.style.transform = 'scale(' + lerp(s.zoom[0], s.zoom[1], u) + ')';
+    }
+    if (s.type === 'app') {
+      drawApp(s, el, t); const { sc, ox, oy } = camAt(s, t);
+      const tp = el.querySelector('.tap'); const u = clamp((t - s.start) / (s.end - s.start), 0, 1);
+      const tk = s.keys.find(k => k.tp && u >= k.at && u < k.at + 0.5 / (s.end - s.start));
+      if (tk) { const q = (u - tk.at) * (s.end - s.start) / 0.5; const R = 30 + 70 * ease(q);
+        tp.style.opacity = 1 - q; tp.style.left = (ox + tk.tp[0] * sc - R) + 'px'; tp.style.top = (oy + tk.tp[1] * sc - R) + 'px'; tp.style.width = tp.style.height = (2 * R) + 'px'; }
+      else tp.style.opacity = 0;
+    }
+  });
+  // end card and loop back to the opening picture
+  const E = TL.scenes[TL.scenes.length - 1];
+  const ea = clamp((t - (E.start - TL.xf / 2)) / TL.xf, 0, 1);
+  const loopK = clamp((t - (TL.T - 0.5)) / 0.5, 0, 1);
+  $('#endl').style.opacity = ea * (1 - loopK); $('#loopl').style.opacity = loopK;
+  const RV = TL.scenes.find(s => s.type === 'reveal'), HK = TL.scenes[0];
+  if (loopK > 0) { show($('#loopimg'), HK, f - TL.N + HK.lead + 1); $('#loopimg').style.transform = `scale(${HK.zoom[0]})`; }
+  if (ea > 0) {   // the mark builds from its six squares, the card settles, the background drifts
+    const ue = clamp((t - E.start) / (TL.T - E.start), 0, 1);
+    show($('#endimg'), RV, f - RV.f0 + 1); $('#endimg').style.transform = `scale(${1.06 + 0.05 * ue})`;
+    $('#end .box').style.transform = `scale(${0.95 + 0.05 * ease(clamp((t - E.start) / 0.6, 0, 1)) + 0.02 * ue})`;
+    document.querySelectorAll('#end svg rect').forEach((r, i) => { const k = ease(clamp((t - E.start - 0.08 * i) / 0.35, 0, 1));
+      r.style.opacity = k; r.style.transformBox = 'fill-box'; r.style.transformOrigin = 'center'; r.style.transform = `scale(${0.4 + 0.6 * k})`; });
+  }
+  // hook: big from frame 0, shrinks to the pinned question; returns for the loop
+  const hk = t < 2.75 ? 1 : clamp(1 - (t - 2.75) / 0.3, 0, 1);
+  $('#hook').style.opacity = Math.max(hk, loopK);
+  $('#hook').style.transform = t < 2.75 || loopK > 0 ? 'none' : `translateY(${-(t - 2.75) / 0.3 * 120}px) scale(${1 - (t - 2.75) / 0.3 * .15})`;
+  const pin = t < 2.85 ? 0 : (t < 3.1 ? (t - 2.85) / .25 : (t < TL.pinnedEnd - 0.1 ? 1 : clamp(1 - (t - (TL.pinnedEnd - 0.1)) / 0.25, 0, 1)));
+  $('#pinned').style.opacity = pin;
+  // answer reveal
+  const R = TL.scenes.find(s => s.type === 'reveal');
+  if (R) {
+    const ra = clamp((t - (R.start + 0.15)) / 0.3, 0, 1) * clamp(((R.end) - t) / 0.25, 0, 1);
+    const an = $('#ans'); an.style.opacity = ra; an.style.transform = `scale(${0.94 + 0.06 * ease(clamp((t - R.start - 0.15) / 0.45, 0, 1))})`;
+    if (!an.dataset.fit) {   // answer lines: each on one line, shrinking the type rather than wrapping
+      an.querySelector('.n').textContent = R.name; an.querySelector('.n').style.fontSize = (R.nsize || 132) + 'px'; an.querySelector('.s').textContent = R.sub; an.querySelector('.s2').textContent = R.sub2 || '';
+      const prev = an.style.transform; an.style.transform = 'none';
+      for (const [sel, max, min] of [['.n', R.nsize || 132, 96], ['.s', 72, 50], ['.s2', 60, 44]]) {
+        const e = an.querySelector(sel); e.style.whiteSpace = 'nowrap'; e.style.display = 'inline-block'; let fs = max; e.style.fontSize = fs + 'px';
+        while (e.getBoundingClientRect().width > 920 && fs > min) { fs -= 2; e.style.fontSize = fs + 'px'; }
+        if (e.getBoundingClientRect().width > 920) { e.style.whiteSpace = 'normal'; e.style.display = 'block'; }
+        e.insertAdjacentHTML('afterend', '');
+      }
+      an.querySelectorAll('.n, .s, .s2').forEach(e => { if (e.style.display === 'inline-block') { e.style.display = 'block'; e.style.width = 'auto'; } });
+      an.style.transform = prev; an.dataset.fit = 1;
+    }
+  }
+  // example label on app scenes and the reveal
+  const apps = TL.scenes.filter(s => s.type === 'app' || s.type === 'reveal');
+  const ex = apps.length ? clamp(Math.min((t - apps[0].start) / .3, (apps[apps.length - 1].end - t) / .3), 0, 1) : 0;
+  $('#ex').style.opacity = ex;
+  // captions, the word being spoken at full white
+  const c = TL.caps.find(c => t >= c.s && t < c.e);
+  const cap = $('#cap');
+  if (c && t < E.start + 0.05) { cap.innerHTML = c.w.map(w => `<span class="${t >= w[1] - .03 ? 'on' : ''}">${w[0]}</span>`).join(' '); cap.style.opacity = 1; }
+  else cap.style.opacity = 0;
+  await Promise.all(waits);
+  return true;
+}
+</script></body></html>

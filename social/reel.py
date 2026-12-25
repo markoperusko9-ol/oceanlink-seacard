@@ -16,7 +16,9 @@ SPEC (one beat = 0.4 s, the music grid):
 
 cuts play back to back; caps are timed in beats from the start, independent of cuts (text holds while footage cuts).
 " / " in caption text forces a line break; *word* = cyan. The first caption should use "instant": true (hook visible at frame 0).
-Outputs OUTDIR/video.mp4 (1080x1920, 30 fps, -14 LUFS), cover.jpg, contact.jpg. Exit 2 if a caption leaves the safe zone.
+Outputs OUTDIR/video.mp4 (1080x1920, 30 fps, -14 LUFS), cover.jpg, contact.jpg. Exit 2 if a caption leaves the safe zone,
+exit 3 if the finished video lags (lag_check.py): then change that cut's clip or speed, never schedule it.
+Cuts are steadied and slowed by smooth_clip.py: 60 fps clips look right from speed 0.2, 30 fps clips from 0.5.
 """
 import json, os, sys, glob, subprocess, shutil
 import numpy as np, cv2
@@ -26,6 +28,7 @@ from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from music import make_bed
+import smooth_clip, lag_check
 
 BEAT, FPS, W, H = 0.4, 30, 1080, 1920
 MW, MH = 1188, 2112                      # 10 % margin for zoom and shake
@@ -47,26 +50,30 @@ def find(clip):
 
 
 def frames_of(cut, n):
-    """n frames of the cut, scaled to cover MWxMH, graded, as uint8 RGB arrays."""
+    """n frames of the cut, graded, as uint8 RGB arrays: steady and with a new picture in every frame at any speed (smooth_clip.py)."""
     src = find(cut['clip']); sp = float(cut.get('speed', 1.0))
     x, y = cut.get('x', 0.5), cut.get('y', 0.5)
-    need = n / FPS * sp + 0.2
+    grade = f"eq=contrast=1.07:saturation=1.15:brightness=-0.015:gamma={cut.get('gamma', 1.0)}"
+    if not cut.get('fit'):
+        _, fps = smooth_clip.probe(src); per = sp * fps / FPS; a = int(round(float(cut.get('start', 0)) * fps))
+        shot = smooth_clip.Shot(src, grade, 10, a, a + int(np.ceil(per * (n - 1))) + 2, x=x, y=y)
+        if per * (n - 1) > shot.last + 1e-6:     # it used to hold the last frame here, a freeze: play the clip a little slower instead
+            per = shot.last / (n - 1); print(f"{cut['clip']}: slowed from speed {sp} to {per * FPS / fps:.2f} to fill {n / FPS:.2f} s")
+            if per * FPS < 10: sys.exit(f"clip too short: {cut['clip']} from {cut.get('start', 0)} s has {shot.last + 1} camera frames for a cut of {n / FPS:.2f} s; use another clip")
+        for k in range(n): yield shot.at(k * per)[:, :, ::-1]
+        return
+    need = n / FPS * sp + 0.2   # landscape clip: whole frame (x fit zoom) over a blurred, darkened copy; ox = px shift, cy = centre y
     cover = f"scale=w='if(gt(a,{MW}/{MH}),-2,{MW})':h='if(gt(a,{MW}/{MH}),{MH},-2)'"
-    grade = f"eq=contrast=1.07:saturation=1.15:brightness=-0.015:gamma={cut.get('gamma', 1.0)},format=rgb24"
-    if cut.get('fit'):   # landscape clip: whole frame (x fit zoom) over a blurred, darkened copy; ox = px shift, cy = centre y
-        fw = int(MW * float(cut['fit'])) // 2 * 2
-        vf = (f"setpts=PTS/{sp},fps={FPS},split[a][b];[a]{cover},crop={MW}:{MH},boxblur=40:3,eq=brightness=-0.18[bg];"
-              f"[b]scale={fw}:-2[fg];[bg][fg]overlay=x=({MW}-w)/2+{cut.get('ox', 0)}:y={cut.get('cy', MH // 2)}-h/2,{grade}")
-    else:
-        vf = f"setpts=PTS/{sp},fps={FPS},{cover},crop={MW}:{MH}:(iw-{MW})*{x}:(ih-{MH})*{y},{grade}"
+    fw = int(MW * float(cut['fit'])) // 2 * 2
+    vf = (f"setpts=PTS/{sp},fps={FPS},split[a][b];[a]{cover},crop={MW}:{MH},boxblur=40:3,eq=brightness=-0.18[bg];"
+          f"[b]scale={fw}:-2[fg];[bg][fg]overlay=x=({MW}-w)/2+{cut.get('ox', 0)}:y={cut.get('cy', MH // 2)}-h/2,{grade},format=rgb24")
     proc = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(cut.get('start', 0)), '-t', f'{need:.3f}', '-i', src,
                              '-vf', vf, '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
-    size = MW * MH * 3; last = None
-    for _ in range(n):                      # stream frames one by one (low memory); hold the last frame if the clip runs out
+    size = MW * MH * 3
+    for k in range(n):                      # stream frames one by one (low memory)
         buf = proc.stdout.read(size)
-        if len(buf) == size: last = np.frombuffer(buf, np.uint8).reshape(MH, MW, 3)
-        if last is None: sys.exit(f'no frames from {src} at {cut.get("start", 0)}')
-        yield last
+        if len(buf) < size: sys.exit(f"clip too short: {cut['clip']} at {cut.get('start', 0)} s ends {(n - k) / FPS:.2f} s before the cut does")
+        yield np.frombuffer(buf, np.uint8).reshape(MH, MW, 3)
     proc.stdout.close(); proc.kill(); proc.wait()
 
 
@@ -79,7 +86,8 @@ def fx_frame(img, cut, i, n, nxt_whip):
     dx = dy = 0.0
     if 'shake' in fx and t < 0.35:
         a = 22 * (1 - t / 0.35); dx, dy = rng.uniform(-a, a), rng.uniform(-a, a)
-    M = np.float32([[z, 0, (1 - z) * MW / 2 + dx - (MW - W) / 2], [0, z, (1 - z) * MH / 2 + dy - (MH - H) / 2]])
+    ih, iw = img.shape[:2]
+    M = np.float32([[z, 0, (W - z * iw) / 2 + dx], [0, z, (H - z * ih) / 2 + dy]])
     o = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     whip = ('whip' in fx and i < 3) or (nxt_whip and i >= n - 3)
     if whip:
@@ -103,10 +111,10 @@ def _real_fps(src):
     return int(n) / float(d)
 
 
-for c in spec['cuts'] + ([spec['end']] if spec.get('end') else []):   # no laggy cuts (Marko, 20 Dec 2026): never stretch a clip past its frames
-    src = find(c['clip']); f = _real_fps(src) * float(c.get('speed', 1))
-    if f < 29.5:
-        sys.exit(f"laggy cut: {c['clip']} plays at {f:.1f} fps at speed {c.get('speed', 1)}; use speed >= {29.5 / _real_fps(src):.2f} or another clip")
+for c in spec['cuts'] + ([spec['end']] if spec.get('end') else []):   # no laggy cuts (Marko, 20 and 25 Dec 2026): in-between frames carry a clip only so far
+    src = find(c['clip']); f = _real_fps(src) * float(c.get('speed', 1)); low = 29.5 if c.get('fit') else 10
+    if f < low:
+        sys.exit(f"too slow: {c['clip']} has {f:.1f} real pictures a second at speed {c.get('speed', 1)}; use speed >= {low / _real_fps(src):.2f} or another clip")
 cuts = spec['cuts']
 end = spec.get('end')
 segs = list(cuts) + ([dict(end, fx=end.get('fx', ['push']))] if end else [])
@@ -204,3 +212,7 @@ for k in range(10): os.remove(os.path.join(out, f'_c{k}.jpg'))
 print(f'video.mp4 {total:.1f}s, {len(segs)} cuts -> {out}')
 if bad:
     print('CAPTIONS OUTSIDE SAFE ZONE:', bad); sys.exit(2)
+lag = lag_check.report(os.path.join(out, 'video.mp4'))   # the finished file, not the clips: a reel that lags must not be scheduled
+if lag['lag_seconds']:
+    print('LAGS, do not schedule. Change the clip or the speed of the cut at:', [x['t'] for x in lag['lag']], lag); sys.exit(3)
+print(f"SMOOTH: 0 laggy seconds, worst {lag['worst']:.0%} held/skipped, shake {lag['worst_shake']} px")

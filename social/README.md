@@ -38,6 +38,17 @@ python3 social/render.py content/posts/<id>.json /tmp/<id> --video    # AM and P
 ```
 Exit code 2 = text too long → shorten and render again. Open `contact.jpg`, one `story_*.jpg` and two frames of `video.mp4` with the Read tool and look at them before publishing.
 
+## 3b. No lag, ever (every video, every engine)
+Marko, 20 and 25 Dec 2026: no laggy videos in the scheduler. Before any video is scheduled:
+```
+python3 social/lag_check.py VIDEO.mp4      # must print SMOOTH; exit 1 = LAGS: never schedule it
+```
+- What lag is: a picture that stands still for a frame inside a movement (repeated frame), a frame that jumps twice as far (skipped frame), or shake. It comes from slowing a clip by repeating its frames, from picking footage frames by rounding a time instead of counting frames, from moving things in whole-pixel steps, and from app screens that race past at more than about 26 px a frame.
+- Ship clips: `python3 social/smooth_clip.py IN.mp4 OUT.mp4 --speed 0.4` gives a steady 30 fps shot with a new picture in every frame, at any slow-motion speed (60 fps clips from 0.2, 30 fps clips from 0.5). `reel.py`, `life_at_sea.py`, `who_gives_way.py` and `tool_reel/` already use it and run the lag check on the finished file themselves.
+- App screens: short hops glide, longer ones cut softly to the next field (see `plan()` in `tool_reel/film.html`). Slow text zooms need `will-change: transform`, or the letters step a pixel at a time.
+- Don't patch a finished reel (`dejudder.py`, `replace_shot.py`): on 21 Dec that left 18 reels lagging. Build it again from the raw clips.
+- "Seafarer tool" reels: `social/tool_reel/make.py <key>` builds one from its entry in `specs.py` (voice, real tool page, ship shots, captions, sound).
+
 ## 4. Publish media
 Copy outputs to `media/<date>-<am|pm>/` (+ a `ready.txt` containing `ok`), commit (end the message with the Co-Authored-By / Claude-Session lines), `git fetch origin main`, push to `main`.
 GitHub Pages takes ~1–3 minutes: WebFetch `https://card.oceanlinkai.com/media/<folder>/ready.txt?v=<n>` (new `v` each try, ~60 s apart) until it returns `ok`.
