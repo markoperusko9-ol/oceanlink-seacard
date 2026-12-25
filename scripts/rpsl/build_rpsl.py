@@ -218,9 +218,24 @@ def is_open(job, now):
     return joins > now - datetime.timedelta(days=1)
 
 
+def link_new(reg, agencies, fetch=None):
+    """A company that joined the register gets its link once its page exists in the app: the page then carries its licence number."""
+    fetch, added = fetch or get, []
+    for r in reg['active']:
+        if r['no'] and r['no'] not in agencies:
+            slug = re.sub(r'[^a-z0-9]+', '-', r['name'].lower()).strip('-')
+            if lic(r['no']) in (fetch('%s/agency/%s' % (APP, slug)) or ''):
+                agencies[r['no']] = {'slug': slug, 'key': ''}
+                added.append(r['no'])
+    if added:
+        with open(os.path.join(HERE, 'agencies.json'), 'w', encoding='utf-8') as f:
+            f.write('{\n' + ',\n'.join(' %s: %s' % (json.dumps(k), json.dumps(v)) for k, v in sorted(agencies.items())) + '\n}\n')
+        print('new company pages linked: %s' % ', '.join(added))
+
+
 def finder(agencies):
     """job -> licence key: from the company the vacancy belongs to, else from the licence number in its text"""
-    keys = {v['key']: k for k, v in agencies.items()}
+    keys = {v['key']: k for k, v in agencies.items() if v['key']}
     return lambda j: keys.get(hashlib.sha256((j.get('agency') or '').encode()).hexdigest()[:16]) or number(R.licence(j) or '')
 
 
@@ -498,6 +513,8 @@ def main():
     if sum(1 for j in rows if is_open(j, now)) < 100:
         sys.exit('Only %d open vacancies came back. That looks like a broken download, so nothing was changed.' % sum(1 for j in rows if is_open(j, now)))
     agencies = json.load(open(os.path.join(HERE, 'agencies.json'), encoding='utf-8'))
+    if not opt('--register'):
+        link_new(reg, agencies)
     jobs = hiring(rows, agencies, now)
     title, desc, graph, body, facts = build_page(reg, agencies, jobs, today)
     write_page(title, desc, graph, body, today)
