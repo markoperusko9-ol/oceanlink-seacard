@@ -397,6 +397,7 @@ def build_page(reg, agencies, jobs, today):
              'connected with DGMA. Something wrong? Write to <a href="mailto:%s">%s</a>.</p>' % (REGISTER_PAGE, RPSL_PAGE, RULES, APP, C.EMAIL, C.EMAIL))
     b.append('<div class="related"><h2>Read next</h2><a href="/guides/career/how-to-verify-an-rpsl-agency-before-you-apply/">How to verify an RPSL agency before you apply</a>'
              '<a href="/guides/career/fake-shipping-agents-warning-signs-and-how-to-report-them/">Fake shipping agents: warning signs and how to report them</a>'
+             '<a href="/merchant-navy-sponsorship/">Merchant navy sponsorship: dates, marks and fees by company</a>'
              '<a href="/seafarer-jobs-report/">Seafarer jobs in India by rank, ship type and pay</a></div>' + JS)
 
     graph = [A.org(), A.crumbs_ld([('Ocean Link', '/app/'), ('RPSL company list', PATH)]),
@@ -424,7 +425,7 @@ def write_page(title, desc, graph, body, today):
             % (A.e(title), A.attr(desc), URL, A.attr(title), A.attr(desc), URL, A.OG, A.CSS, CSS, A.ld({'@context': 'https://schema.org', '@graph': graph})))
     bar = ('<body>\n<div class="bar"><div class="in"><a class="brand" href="/app/">%s<span>OCEAN <b>LINK</b></span></a>'
            '<a class="btn" href="/get/">Get the app</a></div></div>\n' % A.LOGO)
-    foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="%s">RPSL company list</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · '
+    foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="%s">RPSL company list</a> · <a href="/merchant-navy-sponsorship/">Cadet sponsorship dates</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · '
             '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · '
             '<a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · <a href="mailto:%s">%s</a><br>Updated %s.'
             '<span class="tm">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></footer>\n</body></html>\n'

@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-25",
+ "read": "2026-12-25",
+ "read_text": "25 December 2026",
+ "year": "2027",
+ "url": "https://card.oceanlinkai.com/merchant-navy-sponsorship/",
+ "cadet_vacancies": 8,
+ "vacancies": 1834,
+ "courses": [
+  {
+   "course": "DNS",
+   "company": "Samundra (ESM)",
+   "where": "Samundra Institute of Maritime Studies, Lonavala",
+   "starts": "18 Jan 2027 (tentative)",
+   "by": "15 Jan 2027",
+   "seats": "80",
+   "state": "open",
+   "changed": false,
+   "url": "https://www.samundra.com/SIMS%20PROSPECTUS%20REV0%20-%202026%20-%20DNS%20&%20B.TECH%20(18.11.2026).pdf"
+  },
+  {
+   "course": "ETO",
+   "company": "Fleet Management",
+   "where": "International Maritime Institute (IMI), Greater Noida",
+   "starts": "17 Mar 2027",
+   "by": "January 2027",
+   "seats": "",
+   "state": "open",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/eto-training"
+  },
+  {
+   "course": "GME",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "1 May 2027",
+   "by": "28 Feb 2027",
+   "seats": "40",
+   "state": "open",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-gme/"
+  },
+  {
+   "course": "GME",
+   "company": "Fleet Management",
+   "where": "Fleet Management Training Institute",
+   "starts": "15 Apr 2027",
+   "by": "March 2027",
+   "seats": "",
+   "state": "open",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/gme"
+  },
+  {
+   "course": "B.Tech",
+   "company": "Fleet Management",
+   "where": "Fleet Management Training Institute",
+   "starts": "2 Aug 2027",
+   "by": "June 2027",
+   "seats": "",
+   "state": "open",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/gme"
+  },
+  {
+   "course": "B.Tech",
+   "company": "Samundra (ESM)",
+   "where": "Samundra Institute of Maritime Studies, Lonavala",
+   "starts": "2 Aug 2027 (tentative)",
+   "by": "31 Jul 2027",
+   "seats": "40",
+   "state": "open",
+   "changed": false,
+   "url": "https://www.samundra.com/SIMS%20PROSPECTUS%20REV0%20-%202026%20-%20DNS%20&%20B.TECH%20(18.11.2026).pdf"
+  },
+  {
+   "course": "DNS",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "18 Jan 2027",
+   "by": "30 Nov 2026",
+   "seats": "120",
+   "state": "ask",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-dns/"
+  },
+  {
+   "course": "ETO",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "1 May 2027",
+   "by": "30 Oct 2026",
+   "seats": "40",
+   "state": "ask",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-eto/"
+  },
+  {
+   "course": "ETO",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "1 Sep 2027",
+   "by": "30 Jun 2027",
+   "seats": "40",
+   "state": "later",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-eto/"
+  },
+  {
+   "course": "DNS",
+   "company": "Great Eastern Shipping",
+   "where": "Great Eastern Institute (GEIMS), Lonavala",
+   "starts": "January 2027",
+   "by": "30 Sep 2026",
+   "seats": "40 to 80",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.geinstitute.com/important-notice/news-announcements"
+  },
+  {
+   "course": "DNS",
+   "company": "Bernhard Schulte (BSM)",
+   "where": "HIMT College, Chennai",
+   "starts": "18 Jan 2027",
+   "by": "30 Sep 2026",
+   "seats": "",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.himtcollege.com/bsm-dns/"
+  },
+  {
+   "course": "DNS",
+   "company": "Fleet Management",
+   "where": "selection at IMI, Greater Noida",
+   "starts": "18 Jan 2027",
+   "by": "7 Nov 2026",
+   "seats": "",
+   "state": "closed",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/dns-cadet"
+  },
+  {
+   "course": "GME",
+   "company": "Great Eastern Shipping",
+   "where": "Great Eastern Institute (GEIMS), Lonavala",
+   "starts": "January 2027",
+   "by": "31 Oct 2026",
+   "seats": "40",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.geinstitute.com/important-notice/news-announcements"
+  },
+  {
+   "course": "GME",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "1 Jan 2027",
+   "by": "30 Oct 2026",
+   "seats": "40",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-gme/"
+  },
+  {
+   "course": "GP rating",
+   "company": "Great Eastern Shipping",
+   "where": "Great Eastern Institute (GEIMS), Lonavala",
+   "starts": "January 2027",
+   "by": "31 Oct 2026",
+   "seats": "",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.geinstitute.com/important-notice/news-announcements"
+  },
+  {
+   "course": "GP rating",
+   "company": "Fleet Management",
+   "where": "International Maritime Institute (IMI), Greater Noida",
+   "starts": "4 Jan 2027",
+   "by": "November 2026",
+   "seats": "",
+   "state": "closed",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/gp-ratings"
+  },
+  {
+   "course": "Catering (CCMC)",
+   "company": "Fleet Management",
+   "where": "International Maritime Institute (IMI), Greater Noida",
+   "starts": "4 Jan 2027",
+   "by": "November 2026",
+   "seats": "",
+   "state": "closed",
+   "changed": false,
+   "url": "https://training.fleetship.com/notices/maritime-catering"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-# RPSL company list (card.oceanlinkai.com/rpsl-company-list/) and the sitemap of open vacancies: rebuilt every day.
+# RPSL company list (card.oceanlinkai.com/rpsl-company-list/), cadet sponsorship dates (/merchant-navy-sponsorship/) and the sitemap
+# of open vacancies: rebuilt every day.
 # Reads India's official RPSL register (dgma.gov.in) and the vacancies open on Ocean Link. If the register cannot be read, the last good
 # copy is used. The build scripts refuse a short or broken download and the checks must pass before anything is committed,
 # so a bad day leaves yesterday's page in place.
@@ -52,6 +53,14 @@ jobs:
         if: steps.due.outputs.run == 'yes'
         run: python3 scripts/rpsl/check_rpsl.py
 
+      # On its own: if a company page or the check fails, yesterday's cadet page stays and the rest is still published.
+      - name: Cadet sponsorship dates
+        if: steps.due.outputs.run == 'yes'
+        run: |
+          if python3 scripts/cadets/read_courses.py && python3 scripts/cadets/build_cadets.py --jobs /tmp/jobs.json && python3 scripts/cadets/check_cadets.py; then exit 0; fi
+          echo '::warning::The cadet sponsorship page was not updated today'
+          git checkout -- merchant-navy-sponsorship scripts/cadets/courses.json
+
       - name: Commit and publish
         id: publish
         if: steps.due.outputs.run == 'yes' && inputs.test_only != true
@@ -60,9 +69,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
-          git add rpsl-company-list scripts/rpsl/pdf_mark.txt scripts/rpsl/agencies.json sitemap.xml sitemap-vacancies.xml
+          git add rpsl-company-list scripts/rpsl/pdf_mark.txt scripts/rpsl/agencies.json merchant-navy-sponsorship scripts/cadets/courses.json sitemap.xml sitemap-vacancies.xml
           if git diff --cached --quiet; then echo 'No change'; exit 0; fi
-          git commit -m 'RPSL company list and open vacancies: daily update'
+          git commit -m 'RPSL company list, cadet dates and open vacancies: daily update'
           ok=0
           for i in 1 2 3; do
             if git pull --rebase origin "${GITHUB_REF_NAME}" && git push; then ok=1; break; fi
@@ -77,4 +86,4 @@ jobs:
         continue-on-error: true
         run: |
           sleep 150
-          python3 -c "import sys; sys.path.insert(0, 'scripts'); import indexnow; indexnow.submit(['https://card.oceanlinkai.com/rpsl-company-list/'])"
+          python3 -c "import sys; sys.path.insert(0, 'scripts'); import indexnow; indexnow.submit(['https://card.oceanlinkai.com/rpsl-company-list/', 'https://card.oceanlinkai.com/merchant-navy-sponsorship/'])"

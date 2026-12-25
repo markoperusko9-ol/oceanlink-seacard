@@ -381,7 +381,7 @@ def write_page(title, desc, graph, body, date):
     bar = ('<body>\n<div class="bar"><div class="in"><a class="brand" href="/app/">%s<span>OCEAN <b>LINK</b></span></a>'
            '<a class="btn" href="/get/">Get the app</a></div></div>\n' % A.LOGO)
     foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="/app/best-apps-for-seafarers/">Seafarer apps compared</a> · '
-            '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · <a href="/rpsl-company-list/">RPSL company list</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · '
+            '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · <a href="/rpsl-company-list/">RPSL company list</a> · <a href="/merchant-navy-sponsorship/">Cadet sponsorship dates</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · '
             '<a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · <a href="mailto:%s">%s</a><br>Counted on %s.'
             '<span class="tm">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></footer>\n</body></html>\n'
             % (C.WEB, C.EMAIL, C.EMAIL, long_date(date)))

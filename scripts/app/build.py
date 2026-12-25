@@ -115,7 +115,7 @@ def page(path, title, desc, graph, body, og_type='article'):
            '<a class="btn" href="/get/">Get the app</a></div></div>\n' % LOGO)
     foot = ('<footer><a href="/app/">About the Ocean Link app</a> · <a href="/app/best-apps-for-seafarers/">Seafarer apps compared</a> · '
             '<a href="/app/for-crewing-agencies/">For crewing agencies</a> · '
-            '<a href="/rpsl-company-list/">RPSL company list</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · <a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · '
+            '<a href="/rpsl-company-list/">RPSL company list</a> · <a href="/merchant-navy-sponsorship/">Cadet sponsorship dates</a> · <a href="/seafarer-jobs-report/">Jobs report</a> · <a href="/guides/">Guides</a> · <a href="/tools/">Tools</a> · <a href="/press/">Press</a> · <a href="%s">oceanlinkai.com</a> · '
             '<a href="mailto:%s">%s</a><br>Page updated %s.<span class="tm">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></footer>\n</body></html>\n' % (C.WEB, C.EMAIL, C.EMAIL, C.UPDATED_TEXT))
     out = os.path.join(ROOT, path.strip('/'), 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
