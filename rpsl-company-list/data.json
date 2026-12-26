@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
- "register_date": "2026-12-25",
+ "date": "2026-12-26",
+ "register_date": "2026-12-26",
  "valid": 545,
  "inactive": 401,
  "suspended": 62,
- "hiring": 130,
- "vacancies": 1819,
+ "hiring": 133,
+ "vacancies": 1846,
  "areas": {
   "mumbai": 206,
   "belapur": 93,

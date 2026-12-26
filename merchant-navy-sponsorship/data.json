@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25",
- "read": "2026-12-25",
- "read_text": "25 December 2026",
+ "date": "2026-12-26",
+ "read": "2026-12-26",
+ "read_text": "26 December 2026",
  "year": "2027",
  "url": "https://card.oceanlinkai.com/merchant-navy-sponsorship/",
  "cadet_vacancies": 8,
- "vacancies": 1834,
+ "vacancies": 1860,
  "courses": [
   {
    "course": "DNS",
@@ -72,17 +72,6 @@
    "state": "open",
    "changed": false,
    "url": "https://www.samundra.com/SIMS%20PROSPECTUS%20REV0%20-%202026%20-%20DNS%20&%20B.TECH%20(18.11.2026).pdf"
-  },
-  {
-   "course": "DNS",
-   "company": "Anglo-Eastern",
-   "where": "Anglo-Eastern Maritime Academy, Karjat",
-   "starts": "18 Jan 2027",
-   "by": "30 Nov 2026",
-   "seats": "120",
-   "state": "ask",
-   "changed": false,
-   "url": "https://www.aema.edu.in/admissions-dns/"
   },
   {
    "course": "ETO",
