@@ -1,0 +1,186 @@
+{
+ "stamp": "Ocean Link job board · 21–27 Dec 2026",
+ "source": "Bubble jobpost (live), date_posted 21-27 Dec 2026, not closed, salary ^$NNNN$ = monthly USD; counted 27 Dec 2026. 40 open Master postings, 4 showed pay, 4 agencies by RPSL number, $6,500-14,000.",
+ "spec": {
+  "id": "2026-12-28-pay-master",
+  "seed": 28,
+  "template": "hook.html",
+  "cuts": [
+   {
+    "clip": "16359654-hd_1080_1920_30fps.mp4",
+    "start": 12.0,
+    "beats": 7,
+    "speed": 1.0,
+    "x": 0.5,
+    "gamma": 1.12,
+    "fx": []
+   },
+   {
+    "clip": "11707486-uhd_2160_3840_30fps.mp4",
+    "start": 0.5,
+    "beats": 8,
+    "speed": 1.0,
+    "x": 0.5,
+    "gamma": 1.08,
+    "fx": []
+   },
+   {
+    "clip": "9654558-uhd_3840_2160_24fps.mp4",
+    "start": 1.0,
+    "beats": 8,
+    "speed": 1.0,
+    "x": 0.545,
+    "gamma": 1.12,
+    "fx": []
+   },
+   {
+    "clip": "20260319_135017_1_1.mp4",
+    "start": 0.0,
+    "beats": 4,
+    "speed": 0.8,
+    "x": 0.5,
+    "gamma": 1.0,
+    "fx": []
+   },
+   {
+    "clip": "20260115_120950_1.mp4",
+    "start": 0.05,
+    "beats": 10,
+    "speed": 0.36,
+    "x": 0.5,
+    "gamma": 1.0,
+    "fx": []
+   }
+  ],
+  "caps": [
+   {
+    "from": 0,
+    "to": 7,
+    "style": "hook",
+    "lines": [
+     {
+      "t": "What agencies pay a",
+      "s": 74,
+      "k": false
+     },
+     {
+      "t": "MASTER",
+      "s": 230,
+      "k": true
+     },
+     {
+      "t": "this week",
+      "s": 100,
+      "k": false
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 27,
+    "style": "pin",
+    "text": "What agencies pay / a Master this week?"
+   },
+   {
+    "from": 7.375,
+    "to": 9.875,
+    "style": "cap",
+    "text": "*Chemical tankers*"
+   },
+   {
+    "from": 9.875,
+    "to": 12.0,
+    "style": "cap",
+    "text": "*Product tankers*"
+   },
+   {
+    "from": 12.0,
+    "to": 15,
+    "style": "cap",
+    "text": "and *container ships*"
+   },
+   {
+    "from": 15.125,
+    "to": 18.3,
+    "style": "cap",
+    "text": "*4 jobs* showed the pay"
+   },
+   {
+    "from": 18.3,
+    "to": 23,
+    "style": "cap",
+    "text": "from *4* licensed agencies"
+   },
+   {
+    "from": 23,
+    "to": 27,
+    "style": "cap",
+    "text": "Never *pay* for a job"
+   },
+   {
+    "from": 27,
+    "to": 37,
+    "style": "num",
+    "word": "$6,500–14,000",
+    "size": 150,
+    "label": "Master · monthly pay advertised / 4 jobs · 4 licensed agencies"
+   },
+   {
+    "from": 27.8,
+    "to": 37,
+    "style": "cap",
+    "text": "Ocean Link job board · 21–27 Dec 2026",
+    "size": 44,
+    "y": 1236
+   }
+  ],
+  "end": {
+   "clip": "16359654-hd_1080_1920_30fps.mp4",
+   "start": 18.0,
+   "beats": 7,
+   "speed": 1.0,
+   "x": 0.5,
+   "gamma": 1.15,
+   "fx": [],
+   "line": "Above or below your *last contract?*",
+   "cta": "Free on App Store & Google Play",
+   "scrim": 0.5
+  }
+ },
+ "voice": {
+  "engine": "Kokoro am_fenrir",
+  "lines": [
+   [
+    0.15,
+    "What are agencies paying a Master this week?",
+    1.05
+   ],
+   [
+    2.95,
+    "Chemical tankers, product tankers, and container ships.",
+    1.14
+   ],
+   [
+    5.98,
+    "... Four jobs showed the pay, from four licensed agencies.",
+    1.12
+   ],
+   [
+    9.33,
+    "And never pay for a job.",
+    1.08
+   ],
+   [
+    10.98,
+    "Six and a half thousand, to fourteen thousand dollars a month.",
+    1.08
+   ],
+   [
+    15.15,
+    "Above or below your last contract?",
+    1.05
+   ]
+  ]
+ },
+ "note": "First pay reel with a voice (Marko, 26 Dec 2026: Kokoro am_fenrir for further videos), so the AI flags are on. Rendered with social/reel.py from the spec above; voice mixed over the music afterwards with -c:v copy. Pexels clips from his Stock folder were fetched again from videos.pexels.com because his PC was off."
+}
