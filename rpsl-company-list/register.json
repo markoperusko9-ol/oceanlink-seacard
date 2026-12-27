@@ -1,14 +1,6 @@
 {
-"date": "2026-12-26",
+"date": "2026-12-27",
 "active": [
-{
-"name": "ARCH SHIPPING SERVICES PRIVATE LIMITED",
-"no": "CHN-006",
-"issued": "2021-12-27",
-"until": "2026-12-27",
-"area": "chennai",
-"city": "Chennai"
-},
 {
 "name": "SEAPORT SHIPPING PVT. LTD.",
 "no": "CHN-010",
@@ -4404,6 +4396,14 @@
 "city": "India"
 },
 {
+"name": "ARCH SHIPPING SERVICES PRIVATE LIMITED",
+"no": "CHN-006",
+"issued": "2021-12-27",
+"until": "2026-12-27",
+"area": "chennai",
+"city": "Chennai"
+},
+{
 "name": "CRESCENT SHIPPING AGENCY (I) PVT. LTD., CHENNAI",
 "no": "CHN-007",
 "issued": null,
@@ -5540,18 +5540,18 @@
 "city": "Mumbai"
 },
 {
-"name": "SSA SHIP MANAGEMENT PVT LTD.",
-"no": "MUM-171",
-"issued": null,
-"until": "2020-07-29",
-"area": "mumbai",
-"city": "Mumbai"
-},
-{
 "name": "LOIRRE MARINE SERVICES PVT LTD, MUMBAI",
 "no": "MUM-017",
 "issued": null,
 "until": "2011-04-20",
+"area": "mumbai",
+"city": "Mumbai"
+},
+{
+"name": "SSA SHIP MANAGEMENT PVT LTD.",
+"no": "MUM-171",
+"issued": null,
+"until": "2020-07-29",
 "area": "mumbai",
 "city": "Mumbai"
 },
