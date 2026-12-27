@@ -44,7 +44,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('a[href]').forEach(function (a) {
       var h = a.getAttribute('href');
-      if (h.indexOf('/tools/') === 0 || h.indexOf('/guides/') === 0) { // tools and guides stay inside the app
+      if (/^\/(tools|guides|exams)\//.test(h)) { // tools, guides and exams stay inside the app
         var hash = h.indexOf('#') > -1 ? h.slice(h.indexOf('#')) : '';
         a.setAttribute('href', h.split('#')[0].split('?')[0] + '?embed=1' + hash);
         a.addEventListener('click', function () { // remember where in this page the reader was, for the way back
