@@ -60,4 +60,5 @@
     if (window.ResizeObserver) new ResizeObserver(function () { tell(); }).observe(document.body);
   });
   window.addEventListener('load', function () { tell(); });
+  document.addEventListener('touchstart', function (e) { if (e.touches.length > 1) store('olx:free', '1'); }, { passive: true }); // two fingers: the reader zooms, so a question of an exam opened later must follow the finger (exams)
 })();
