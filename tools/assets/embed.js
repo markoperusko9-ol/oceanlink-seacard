@@ -44,7 +44,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('a[href]').forEach(function (a) {
       var h = a.getAttribute('href');
-      if (h.indexOf('/tools/') === 0 || h.indexOf('/guides/') === 0) { // tools and guides stay inside the app
+      if (/^\/(tools|guides|exams)\//.test(h)) { // tools, guides and exams stay inside the app
         var hash = h.indexOf('#') > -1 ? h.slice(h.indexOf('#')) : '';
         a.setAttribute('href', h.split('#')[0].split('?')[0] + '?embed=1' + hash);
         a.addEventListener('click', function () { // remember where in this page the reader was, for the way back
@@ -60,4 +60,5 @@
     if (window.ResizeObserver) new ResizeObserver(function () { tell(); }).observe(document.body);
   });
   window.addEventListener('load', function () { tell(); });
+  document.addEventListener('touchstart', function (e) { if (e.touches.length > 1) store('olx:free', '1'); }, { passive: true }); // two fingers: the reader zooms, so a question of an exam opened later must follow the finger (exams)
 })();
