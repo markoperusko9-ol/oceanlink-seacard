@@ -1,103 +1,107 @@
 {
- "date": "2026-12-21",
- "open_vacancies": 2102,
- "agencies": 147,
- "vacancies_with_licence_number": 2102,
+ "date": "2026-12-28",
+ "open_vacancies": 2897,
+ "agencies": 166,
+ "vacancies_with_licence_number": 2884,
  "by_rank": [
   {
    "rank": "2nd Engineer",
-   "vacancies": 199
-  },
-  {
-   "rank": "Chief Engineer",
-   "vacancies": 185
+   "vacancies": 277
   },
   {
    "rank": "Chief Officer",
-   "vacancies": 176
+   "vacancies": 253
+  },
+  {
+   "rank": "Chief Engineer",
+   "vacancies": 247
   },
   {
    "rank": "3rd Engineer",
-   "vacancies": 169
+   "vacancies": 243
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "vacancies": 163
+   "vacancies": 233
   },
   {
    "rank": "3rd Officer",
-   "vacancies": 148
-  },
-  {
-   "rank": "2nd Officer",
-   "vacancies": 144
-  },
-  {
-   "rank": "Able Seaman (AB)",
-   "vacancies": 135
-  },
-  {
-   "rank": "4th Engineer",
-   "vacancies": 134
+   "vacancies": 218
   },
   {
    "rank": "Master",
-   "vacancies": 134
+   "vacancies": 202
+  },
+  {
+   "rank": "2nd Officer",
+   "vacancies": 201
+  },
+  {
+   "rank": "4th Engineer",
+   "vacancies": 191
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "vacancies": 181
   },
   {
    "rank": "Oiler",
-   "vacancies": 91
-  },
-  {
-   "rank": "Chief Cook",
-   "vacancies": 65
+   "vacancies": 122
   },
   {
    "rank": "Bosun",
-   "vacancies": 62
+   "vacancies": 88
+  },
+  {
+   "rank": "Chief Cook",
+   "vacancies": 76
   },
   {
    "rank": "Fitter",
-   "vacancies": 58
+   "vacancies": 70
   },
   {
    "rank": "Ordinary Seaman (OS)",
-   "vacancies": 43
+   "vacancies": 55
   },
   {
    "rank": "Pumpman",
-   "vacancies": 38
+   "vacancies": 46
   },
   {
    "rank": "Junior Engineer",
-   "vacancies": 35
-  },
-  {
-   "rank": "Messman",
-   "vacancies": 27
+   "vacancies": 38
   },
   {
    "rank": "Wiper",
-   "vacancies": 24
+   "vacancies": 34
+  },
+  {
+   "rank": "Messman",
+   "vacancies": 32
   },
   {
    "rank": "Junior Officer",
-   "vacancies": 19
+   "vacancies": 26
   },
   {
    "rank": "Crane Operator",
-   "vacancies": 12
+   "vacancies": 15
   },
   {
    "rank": "Motorman",
-   "vacancies": 11
-  },
-  {
-   "rank": "Engine Cadet",
-   "vacancies": 5
+   "vacancies": 13
   },
   {
    "rank": "Gas Engineer",
+   "vacancies": 8
+  },
+  {
+   "rank": "Engine Cadet",
+   "vacancies": 6
+  },
+  {
+   "rank": "Deck Cadet",
    "vacancies": 5
   },
   {
@@ -106,15 +110,7 @@
   },
   {
    "rank": "Welder",
-   "vacancies": 4
-  },
-  {
-   "rank": "Deck Cadet",
-   "vacancies": 3
-  },
-  {
-   "rank": "Technical Superintendent",
-   "vacancies": 3
+   "vacancies": 5
   },
   {
    "rank": "Marine Superintendent",
@@ -122,6 +118,10 @@
   },
   {
    "rank": "Rigger",
+   "vacancies": 2
+  },
+  {
+   "rank": "Technical Superintendent",
    "vacancies": 2
   },
   {
@@ -132,73 +132,77 @@
  "by_department": [
   {
    "department": "Deck officers",
-   "vacancies": 621
+   "vacancies": 900
   },
   {
    "department": "Engineer and electrical officers",
-   "vacancies": 890
+   "vacancies": 1237
   },
   {
    "department": "Ratings and crew",
-   "vacancies": 572
+   "vacancies": 739
   },
   {
    "department": "Cadets and trainees",
-   "vacancies": 14
+   "vacancies": 17
   },
   {
    "department": "Shore staff",
-   "vacancies": 5
+   "vacancies": 4
   }
  ],
  "by_ship_type": [
   {
    "ship_type": "Bulk Carrier",
-   "vacancies": 327
-  },
-  {
-   "ship_type": "Oil Tanker",
-   "vacancies": 323
+   "vacancies": 479
   },
   {
    "ship_type": "Chemical Tanker",
-   "vacancies": 303
+   "vacancies": 446
+  },
+  {
+   "ship_type": "Oil Tanker",
+   "vacancies": 408
   },
   {
    "ship_type": "Container Ship",
-   "vacancies": 215
+   "vacancies": 269
   },
   {
    "ship_type": "LPG Tanker",
-   "vacancies": 197
-  },
-  {
-   "ship_type": "Product Tanker",
-   "vacancies": 113
-  },
-  {
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 93
+   "vacancies": 266
   },
   {
    "ship_type": "LNG Tanker",
-   "vacancies": 89
+   "vacancies": 158
+  },
+  {
+   "ship_type": "Product Tanker",
+   "vacancies": 141
+  },
+  {
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 126
   },
   {
    "ship_type": "General Cargo",
-   "vacancies": 88
+   "vacancies": 120
   },
   {
    "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 82
-  },
-  {
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
-   "vacancies": 34
+   "vacancies": 94
   },
   {
    "ship_type": "Diving Support Vessel (DSV)",
-   "vacancies": 31
+   "vacancies": 42
+  },
+  {
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "vacancies": 42
+  },
+  {
+   "ship_type": "Heavy Lift Vessel",
+   "vacancies": 30
   },
   {
    "ship_type": "Jack-up Rig / Semi-Submersible",
@@ -206,402 +210,546 @@
   },
   {
    "ship_type": "Ro-Ro (Roll-on/Roll-off)",
-   "vacancies": 18
-  },
-  {
-   "ship_type": "Dredger",
-   "vacancies": 17
-  },
-  {
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 17
-  },
-  {
-   "ship_type": "Accommodation Vessel / Flotel",
-   "vacancies": 14
+   "vacancies": 28
   },
   {
    "ship_type": "Research Vessel",
-   "vacancies": 13
+   "vacancies": 23
+  },
+  {
+   "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 19
+  },
+  {
+   "ship_type": "Dredger",
+   "vacancies": 18
+  },
+  {
+   "ship_type": "Cruise Ship",
+   "vacancies": 14
+  },
+  {
+   "ship_type": "Crew Transfer Vessel (CTV)",
+   "vacancies": 12
   },
   {
    "ship_type": "Tugboat",
    "vacancies": 12
   },
   {
-   "ship_type": "Cruise Ship",
+   "ship_type": "Floating Production Storage and Offloading (FPSO)",
    "vacancies": 9
-  },
-  {
-   "ship_type": "Crew Transfer Vessel (CTV)",
-   "vacancies": 8
-  },
-  {
-   "ship_type": "Cable Laying Vessel",
-   "vacancies": 7
   },
   {
    "ship_type": "Barge",
    "vacancies": 6
   },
   {
-   "ship_type": "Floating Production Storage and Offloading (FPSO)",
+   "ship_type": "Cable Laying Vessel",
    "vacancies": 6
   },
   {
    "ship_type": "Reefer Vessel",
-   "vacancies": 4
+   "vacancies": 6
   },
   {
    "ship_type": "Platform Supply Vessel (PSV)",
-   "vacancies": 3
+   "vacancies": 5
+  },
+  {
+   "ship_type": "Cement Carrier",
+   "vacancies": 4
+  },
+  {
+   "ship_type": "Drillship",
+   "vacancies": 2
   },
   {
    "ship_type": "Not stated",
-   "vacancies": 43
+   "vacancies": 82
   }
  ],
  "by_ship_group": [
   {
    "group": "Tankers",
-   "vacancies": 1025
+   "vacancies": 1419
   },
   {
    "group": "Dry cargo ships",
-   "vacancies": 703
+   "vacancies": 974
   },
   {
    "group": "Offshore and special vessels",
-   "vacancies": 322
+   "vacancies": 408
   },
   {
    "group": "Passenger ships",
-   "vacancies": 9
+   "vacancies": 14
   },
   {
    "group": "Ship type not stated",
-   "vacancies": 43
+   "vacancies": 82
   }
  ],
  "by_rank_and_ship_type": [
   {
+   "rank": "2nd Engineer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 46
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 43
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 42
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 42
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 41
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Oil Tanker",
+   "vacancies": 41
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 41
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 40
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Oil Tanker",
+   "vacancies": 39
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "Oil Tanker",
+   "vacancies": 38
+  },
+  {
    "rank": "Electrical Officer (ETO)",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 38
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Oil Tanker",
+   "vacancies": 38
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 37
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 37
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 35
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 35
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 34
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 33
+  },
+  {
+   "rank": "Chief Engineer",
    "ship_type": "Chemical Tanker",
    "vacancies": 33
   },
   {
-   "rank": "2nd Engineer",
-   "ship_type": "Oil Tanker",
+   "rank": "Master",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 33
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Chemical Tanker",
    "vacancies": 32
   },
   {
    "rank": "Chief Engineer",
-   "ship_type": "Bulk Carrier",
+   "ship_type": "Oil Tanker",
    "vacancies": 32
   },
   {
-   "rank": "2nd Engineer",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 31
-  },
-  {
    "rank": "Chief Officer",
-   "ship_type": "Chemical Tanker",
+   "ship_type": "Oil Tanker",
+   "vacancies": 32
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Oil Tanker",
    "vacancies": 31
   },
   {
-   "rank": "Able Seaman (AB)",
+   "rank": "Electrical Officer (ETO)",
    "ship_type": "Bulk Carrier",
    "vacancies": 30
   },
   {
-   "rank": "3rd Engineer",
-   "ship_type": "Oil Tanker",
+   "rank": "Oiler",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 30
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Container Ship",
    "vacancies": 29
   },
   {
-   "rank": "3rd Officer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 28
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "Oil Tanker",
-   "vacancies": 28
-  },
-  {
-   "rank": "3rd Officer",
-   "ship_type": "Oil Tanker",
-   "vacancies": 27
-  },
-  {
-   "rank": "Chief Officer",
+   "rank": "Master",
    "ship_type": "Bulk Carrier",
-   "vacancies": 27
+   "vacancies": 29
   },
   {
    "rank": "2nd Engineer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 26
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 26
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
    "ship_type": "Container Ship",
-   "vacancies": 26
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "Container Ship",
-   "vacancies": 25
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "Oil Tanker",
-   "vacancies": 25
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 24
-  },
-  {
-   "rank": "4th Engineer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 24
+   "vacancies": 28
   },
   {
    "rank": "Chief Officer",
-   "ship_type": "Oil Tanker",
-   "vacancies": 24
+   "ship_type": "Container Ship",
+   "vacancies": 27
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 26
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 23
-  },
-  {
-   "rank": "4th Engineer",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 23
-  },
-  {
-   "rank": "4th Engineer",
    "ship_type": "Oil Tanker",
-   "vacancies": 23
+   "vacancies": 25
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Container Ship",
+   "vacancies": 25
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 24
   },
   {
    "rank": "2nd Engineer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 23
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Container Ship",
+   "vacancies": 23
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Container Ship",
+   "vacancies": 23
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 23
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 23
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "LPG Tanker",
+   "vacancies": 23
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 22
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 22
+  },
+  {
+   "rank": "3rd Engineer",
    "ship_type": "Container Ship",
    "vacancies": 21
   },
   {
-   "rank": "2nd Officer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 20
-  },
-  {
-   "rank": "2nd Officer",
+   "rank": "Able Seaman (AB)",
    "ship_type": "Oil Tanker",
    "vacancies": 20
   },
   {
-   "rank": "Chief Engineer",
-   "ship_type": "Chemical Tanker",
+   "rank": "Master",
+   "ship_type": "Container Ship",
    "vacancies": 20
   },
   {
-   "rank": "2nd Engineer",
-   "ship_type": "LPG Tanker",
-   "vacancies": 19
-  },
-  {
-   "rank": "3rd Officer",
-   "ship_type": "Bulk Carrier",
+   "rank": "2nd Officer",
+   "ship_type": "Container Ship",
    "vacancies": 19
   },
   {
    "rank": "Master",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 19
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 19
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "LPG Tanker",
-   "vacancies": 18
-  },
-  {
-   "rank": "Able Seaman (AB)",
    "ship_type": "Oil Tanker",
-   "vacancies": 18
+   "vacancies": 19
+  },
+  {
+   "rank": "Pumpman",
+   "ship_type": "Oil Tanker",
+   "vacancies": 19
   },
   {
    "rank": "3rd Engineer",
    "ship_type": "Product Tanker",
-   "vacancies": 17
+   "vacancies": 18
   },
   {
-   "rank": "4th Engineer",
-   "ship_type": "Container Ship",
-   "vacancies": 17
+   "rank": "Chief Officer",
+   "ship_type": "Product Tanker",
+   "vacancies": 18
   },
   {
-   "rank": "4th Engineer",
+   "rank": "Master",
    "ship_type": "LPG Tanker",
-   "vacancies": 17
+   "vacancies": 18
   },
   {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 17
+   "rank": "Pumpman",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 18
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Container Ship",
-   "vacancies": 16
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "Container Ship",
-   "vacancies": 16
-  },
-  {
-   "rank": "3rd Officer",
-   "ship_type": "Container Ship",
-   "vacancies": 16
-  },
-  {
-   "rank": "3rd Officer",
    "ship_type": "LPG Tanker",
-   "vacancies": 16
+   "vacancies": 17
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Product Tanker",
+   "vacancies": 15
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Product Tanker",
+   "vacancies": 15
   },
   {
    "rank": "Chief Engineer",
-   "ship_type": "LPG Tanker",
-   "vacancies": 16
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "LPG Tanker",
-   "vacancies": 16
-  },
-  {
-   "rank": "Pumpman",
-   "ship_type": "Oil Tanker",
-   "vacancies": 16
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Container Ship",
+   "ship_type": "General Cargo",
    "vacancies": 15
   },
   {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "LPG Tanker",
-   "vacancies": 15
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 15
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Oil Tanker",
-   "vacancies": 15
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "LPG Tanker",
+   "rank": "Chief Cook",
+   "ship_type": "Bulk Carrier",
    "vacancies": 14
   },
   {
-   "rank": "Able Seaman (AB)",
+   "rank": "Oiler",
    "ship_type": "Chemical Tanker",
    "vacancies": 14
   },
   {
-   "rank": "Pumpman",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 14
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Container Ship",
+   "rank": "2nd Engineer",
+   "ship_type": "LNG Tanker",
    "vacancies": 13
   },
   {
    "rank": "3rd Officer",
-   "ship_type": "Product Tanker",
-   "vacancies": 12
-  },
-  {
-   "rank": "Chief Cook",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 12
-  },
-  {
-   "rank": "Master",
-   "ship_type": "LPG Tanker",
-   "vacancies": 12
-  },
-  {
-   "rank": "Able Seaman (AB)",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 11
+   "ship_type": "General Cargo",
+   "vacancies": 13
   },
   {
    "rank": "Able Seaman (AB)",
    "ship_type": "LPG Tanker",
-   "vacancies": 11
+   "vacancies": 13
   },
   {
    "rank": "Bosun",
-   "ship_type": "Oil Tanker",
-   "vacancies": 11
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "General Cargo",
-   "vacancies": 11
+   "ship_type": "Chemical Tanker",
+   "vacancies": 13
   },
   {
    "rank": "Chief Officer",
-   "ship_type": "Product Tanker",
-   "vacancies": 11
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 11
-  },
-  {
-   "rank": "3rd Officer",
    "ship_type": "General Cargo",
-   "vacancies": 10
+   "vacancies": 13
   },
   {
-   "rank": "Able Seaman (AB)",
-   "ship_type": "Container Ship",
-   "vacancies": 10
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "LNG Tanker",
+   "vacancies": 13
   },
   {
    "rank": "Fitter",
    "ship_type": "Bulk Carrier",
-   "vacancies": 10
+   "vacancies": 13
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "vacancies": 12
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Container Ship",
+   "vacancies": 12
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 12
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "Oil Tanker",
+   "vacancies": 12
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 12
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "LNG Tanker",
+   "vacancies": 12
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 12
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 12
+  },
+  {
+   "rank": "Fitter",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 12
+  },
+  {
+   "rank": "Master",
+   "ship_type": "Product Tanker",
+   "vacancies": 12
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "LPG Tanker",
+   "vacancies": 12
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "General Cargo",
+   "vacancies": 11
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 11
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "LNG Tanker",
+   "vacancies": 11
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 11
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "LNG Tanker",
+   "vacancies": 11
   },
   {
    "rank": "Junior Officer",
    "ship_type": "Chemical Tanker",
+   "vacancies": 11
+  },
+  {
+   "rank": "Master",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "vacancies": 11
+  },
+  {
+   "rank": "Master",
+   "ship_type": "General Cargo",
+   "vacancies": 11
+  },
+  {
+   "rank": "Master",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 11
+  },
+  {
+   "rank": "Ordinary Seaman (OS)",
+   "ship_type": "Oil Tanker",
+   "vacancies": 11
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "vacancies": 10
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "LNG Tanker",
+   "vacancies": 10
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 10
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "LNG Tanker",
+   "vacancies": 10
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Product Tanker",
+   "vacancies": 10
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Product Tanker",
    "vacancies": 10
   },
   {
@@ -610,18 +758,28 @@
    "vacancies": 10
   },
   {
-   "rank": "2nd Engineer",
+   "rank": "3rd Engineer",
    "ship_type": "General Cargo",
    "vacancies": 9
   },
   {
-   "rank": "2nd Engineer",
+   "rank": "3rd Officer",
+   "ship_type": "Not stated",
+   "vacancies": 9
+  },
+  {
+   "rank": "4th Engineer",
    "ship_type": "Product Tanker",
    "vacancies": 9
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "ship_type": "LNG Tanker",
+   "vacancies": 9
+  },
+  {
+   "rank": "Chief Cook",
+   "ship_type": "LPG Tanker",
    "vacancies": 9
   },
   {
@@ -630,43 +788,23 @@
    "vacancies": 9
   },
   {
-   "rank": "Chief Officer",
-   "ship_type": "General Cargo",
-   "vacancies": 9
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "LNG Tanker",
-   "vacancies": 9
-  },
-  {
-   "rank": "Master",
+   "rank": "Chief Engineer",
    "ship_type": "Anchor Handling Tug Supply (AHTS)",
    "vacancies": 9
   },
   {
    "rank": "Master",
-   "ship_type": "General Cargo",
-   "vacancies": 9
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 9
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "LPG Tanker",
+   "ship_type": "LNG Tanker",
    "vacancies": 9
   },
   {
    "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Oil Tanker",
+   "ship_type": "Bulk Carrier",
    "vacancies": 9
   },
   {
-   "rank": "2nd Officer",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "rank": "2nd Engineer",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
    "vacancies": 8
   },
   {
@@ -675,23 +813,18 @@
    "vacancies": 8
   },
   {
-   "rank": "4th Engineer",
-   "ship_type": "Product Tanker",
-   "vacancies": 8
-  },
-  {
-   "rank": "Bosun",
+   "rank": "Chief Cook",
    "ship_type": "Chemical Tanker",
    "vacancies": 8
   },
   {
    "rank": "Chief Cook",
-   "ship_type": "LPG Tanker",
+   "ship_type": "LNG Tanker",
    "vacancies": 8
   },
   {
-   "rank": "Chief Engineer",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "rank": "Chief Officer",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
    "vacancies": 8
   },
   {
@@ -700,123 +833,83 @@
    "vacancies": 8
   },
   {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 8
-  },
-  {
    "rank": "Fitter",
-   "ship_type": "Chemical Tanker",
+   "ship_type": "LPG Tanker",
    "vacancies": 8
   },
   {
    "rank": "Fitter",
    "ship_type": "Oil Tanker",
    "vacancies": 8
-  },
-  {
-   "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 8
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 7
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "LNG Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 7
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 7
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 7
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 7
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "LNG Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "Product Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 7
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 7
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "LNG Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "Junior Engineer",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 7
-  },
-  {
-   "rank": "Master",
-   "ship_type": "LNG Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Product Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
-   "vacancies": 7
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Product Tanker",
-   "vacancies": 7
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "LNG Tanker",
-   "vacancies": 6
   },
   {
    "rank": "3rd Engineer",
-   "ship_type": "General Cargo",
-   "vacancies": 6
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 7
   },
   {
    "rank": "3rd Officer",
    "ship_type": "LNG Tanker",
+   "vacancies": 7
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "General Cargo",
+   "vacancies": 7
+  },
+  {
+   "rank": "Junior Engineer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 7
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "vacancies": 7
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "LNG Tanker",
+   "vacancies": 7
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 7
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "Product Tanker",
+   "vacancies": 7
+  },
+  {
+   "rank": "Wiper",
+   "ship_type": "Oil Tanker",
+   "vacancies": 7
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Not stated",
    "vacancies": 6
   },
   {
    "rank": "4th Engineer",
+   "ship_type": "General Cargo",
+   "vacancies": 6
+  },
+  {
+   "rank": "Bosun",
    "ship_type": "LNG Tanker",
+   "vacancies": 6
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "LPG Tanker",
+   "vacancies": 6
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "Offshore Support Vessel (OSV)",
    "vacancies": 6
   },
   {
@@ -825,13 +918,13 @@
    "vacancies": 6
   },
   {
-   "rank": "Chief Cook",
-   "ship_type": "LNG Tanker",
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "General Cargo",
    "vacancies": 6
   },
   {
    "rank": "Fitter",
-   "ship_type": "LPG Tanker",
+   "ship_type": "LNG Tanker",
    "vacancies": 6
   },
   {
@@ -840,14 +933,54 @@
    "vacancies": 6
   },
   {
+   "rank": "Junior Engineer",
+   "ship_type": "Oil Tanker",
+   "vacancies": 6
+  },
+  {
+   "rank": "Junior Officer",
+   "ship_type": "Oil Tanker",
+   "vacancies": 6
+  },
+  {
    "rank": "Oiler",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "ship_type": "General Cargo",
+   "vacancies": 6
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "Not stated",
+   "vacancies": 6
+  },
+  {
+   "rank": "Pumpman",
+   "ship_type": "Not stated",
    "vacancies": 6
   },
   {
    "rank": "Wiper",
-   "ship_type": "Oil Tanker",
+   "ship_type": "LNG Tanker",
    "vacancies": 6
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Diving Support Vessel (DSV)",
+   "vacancies": 5
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Diving Support Vessel (DSV)",
+   "vacancies": 5
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "General Cargo",
+   "vacancies": 5
+  },
+  {
+   "rank": "3rd Engineer",
+   "ship_type": "Not stated",
+   "vacancies": 5
   },
   {
    "rank": "3rd Engineer",
@@ -855,8 +988,18 @@
    "vacancies": 5
   },
   {
+   "rank": "3rd Officer",
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "vacancies": 5
+  },
+  {
    "rank": "4th Engineer",
-   "ship_type": "General Cargo",
+   "ship_type": "Not stated",
+   "vacancies": 5
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Not stated",
    "vacancies": 5
   },
   {
@@ -865,23 +1008,38 @@
    "vacancies": 5
   },
   {
-   "rank": "Bosun",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 5
-  },
-  {
-   "rank": "Chief Cook",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 5
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "General Cargo",
+   "rank": "Chief Officer",
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
    "vacancies": 5
   },
   {
    "rank": "Junior Engineer",
-   "ship_type": "Oil Tanker",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 5
+  },
+  {
+   "rank": "Junior Engineer",
+   "ship_type": "LPG Tanker",
+   "vacancies": 5
+  },
+  {
+   "rank": "Junior Officer",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 5
+  },
+  {
+   "rank": "Master",
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "vacancies": 5
+  },
+  {
+   "rank": "Messman",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 5
+  },
+  {
+   "rank": "Messman",
+   "ship_type": "LNG Tanker",
    "vacancies": 5
   },
   {
@@ -890,8 +1048,8 @@
    "vacancies": 5
   },
   {
-   "rank": "Oiler",
-   "ship_type": "General Cargo",
+   "rank": "Ordinary Seaman (OS)",
+   "ship_type": "Chemical Tanker",
    "vacancies": 5
   },
   {
@@ -900,8 +1058,8 @@
    "vacancies": 5
   },
   {
-   "rank": "Pumpman",
-   "ship_type": "Not stated",
+   "rank": "Ordinary Seaman (OS)",
+   "ship_type": "LNG Tanker",
    "vacancies": 5
   },
   {
@@ -910,38 +1068,28 @@
    "vacancies": 4
   },
   {
+   "rank": "2nd Officer",
+   "ship_type": "Not stated",
+   "vacancies": 4
+  },
+  {
    "rank": "3rd Engineer",
    "ship_type": "Jack-up Rig / Semi-Submersible",
    "vacancies": 4
   },
   {
-   "rank": "3rd Engineer",
-   "ship_type": "LNG Tanker",
-   "vacancies": 4
-  },
-  {
-   "rank": "3rd Engineer",
+   "rank": "3rd Officer",
    "ship_type": "Offshore Support Vessel (OSV)",
    "vacancies": 4
   },
   {
-   "rank": "3rd Officer",
-   "ship_type": "Not stated",
-   "vacancies": 4
-  },
-  {
-   "rank": "3rd Officer",
+   "rank": "4th Engineer",
    "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
    "vacancies": 4
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "General Cargo",
-   "vacancies": 4
-  },
-  {
-   "rank": "Able Seaman (AB)",
-   "ship_type": "LNG Tanker",
+   "ship_type": "Product Tanker",
    "vacancies": 4
   },
   {
@@ -951,22 +1099,37 @@
   },
   {
    "rank": "Bosun",
-   "ship_type": "LPG Tanker",
+   "ship_type": "General Cargo",
    "vacancies": 4
   },
   {
    "rank": "Chief Cook",
-   "ship_type": "Product Tanker",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "vacancies": 4
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Crew Transfer Vessel (CTV)",
+   "vacancies": 4
+  },
+  {
+   "rank": "Chief Engineer",
+   "ship_type": "Not stated",
    "vacancies": 4
   },
   {
    "rank": "Chief Officer",
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "ship_type": "Not stated",
+   "vacancies": 4
+  },
+  {
+   "rank": "Crane Operator",
+   "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 4
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "ship_type": "Product Tanker",
+   "ship_type": "Not stated",
    "vacancies": 4
   },
   {
@@ -975,28 +1138,43 @@
    "vacancies": 4
   },
   {
-   "rank": "Fitter",
-   "ship_type": "Product Tanker",
-   "vacancies": 4
-  },
-  {
-   "rank": "Junior Engineer",
-   "ship_type": "Chemical Tanker",
-   "vacancies": 4
-  },
-  {
-   "rank": "Junior Engineer",
+   "rank": "Gas Engineer",
    "ship_type": "LPG Tanker",
    "vacancies": 4
   },
   {
+   "rank": "Master",
+   "ship_type": "Not stated",
+   "vacancies": 4
+  },
+  {
    "rank": "Messman",
-   "ship_type": "Bulk Carrier",
+   "ship_type": "Container Ship",
    "vacancies": 4
   },
   {
    "rank": "Messman",
    "ship_type": "Oil Tanker",
+   "vacancies": 4
+  },
+  {
+   "rank": "Motorman",
+   "ship_type": "LNG Tanker",
+   "vacancies": 4
+  },
+  {
+   "rank": "Ordinary Seaman (OS)",
+   "ship_type": "Not stated",
+   "vacancies": 4
+  },
+  {
+   "rank": "Wiper",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 4
+  },
+  {
+   "rank": "Wiper",
+   "ship_type": "Chemical Tanker",
    "vacancies": 4
   },
   {
@@ -1006,17 +1184,12 @@
   },
   {
    "rank": "2nd Engineer",
-   "ship_type": "Diving Support Vessel (DSV)",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 3
   },
   {
    "rank": "2nd Engineer",
    "ship_type": "Jack-up Rig / Semi-Submersible",
-   "vacancies": 3
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "Not stated",
    "vacancies": 3
   },
   {
@@ -1031,12 +1204,7 @@
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Diving Support Vessel (DSV)",
-   "vacancies": 3
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "General Cargo",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
    "vacancies": 3
   },
   {
@@ -1045,13 +1213,18 @@
    "vacancies": 3
   },
   {
-   "rank": "3rd Officer",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "rank": "3rd Engineer",
+   "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 3
   },
   {
-   "rank": "4th Engineer",
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "rank": "3rd Engineer",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "vacancies": 3
+  },
+  {
+   "rank": "3rd Officer",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
    "vacancies": 3
   },
   {
@@ -1061,22 +1234,22 @@
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Not stated",
-   "vacancies": 3
-  },
-  {
-   "rank": "Able Seaman (AB)",
    "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
    "vacancies": 3
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Product Tanker",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
    "vacancies": 3
   },
   {
    "rank": "Bosun",
    "ship_type": "Diving Support Vessel (DSV)",
+   "vacancies": 3
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "Not stated",
    "vacancies": 3
   },
   {
@@ -1086,12 +1259,22 @@
   },
   {
    "rank": "Chief Cook",
-   "ship_type": "Anchor Handling Tug Supply (AHTS)",
+   "ship_type": "Not stated",
+   "vacancies": 3
+  },
+  {
+   "rank": "Chief Cook",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 3
+  },
+  {
+   "rank": "Chief Cook",
+   "ship_type": "Product Tanker",
    "vacancies": 3
   },
   {
    "rank": "Chief Engineer",
-   "ship_type": "Crew Transfer Vessel (CTV)",
+   "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 3
   },
   {
@@ -1120,13 +1303,28 @@
    "vacancies": 3
   },
   {
-   "rank": "Crane Operator",
+   "rank": "Chief Officer",
    "ship_type": "Diving Support Vessel (DSV)",
+   "vacancies": 3
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Heavy Lift Vessel",
+   "vacancies": 3
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 3
   },
   {
    "rank": "Electrical Officer (ETO)",
    "ship_type": "Jack-up Rig / Semi-Submersible",
+   "vacancies": 3
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
    "vacancies": 3
   },
   {
@@ -1150,8 +1348,18 @@
    "vacancies": 3
   },
   {
+   "rank": "Fitter",
+   "ship_type": "Not stated",
+   "vacancies": 3
+  },
+  {
+   "rank": "Fitter",
+   "ship_type": "Product Tanker",
+   "vacancies": 3
+  },
+  {
    "rank": "Gas Engineer",
-   "ship_type": "LPG Tanker",
+   "ship_type": "LNG Tanker",
    "vacancies": 3
   },
   {
@@ -1160,13 +1368,13 @@
    "vacancies": 3
   },
   {
-   "rank": "Junior Officer",
-   "ship_type": "Bulk Carrier",
+   "rank": "Master",
+   "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 3
   },
   {
-   "rank": "Junior Officer",
-   "ship_type": "Oil Tanker",
+   "rank": "Master",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 3
   },
   {
@@ -1176,12 +1384,7 @@
   },
   {
    "rank": "Messman",
-   "ship_type": "Container Ship",
-   "vacancies": 3
-  },
-  {
-   "rank": "Messman",
-   "ship_type": "LNG Tanker",
+   "ship_type": "Chemical Tanker",
    "vacancies": 3
   },
   {
@@ -1190,38 +1393,13 @@
    "vacancies": 3
   },
   {
-   "rank": "Motorman",
-   "ship_type": "LNG Tanker",
-   "vacancies": 3
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Not stated",
-   "vacancies": 3
-  },
-  {
    "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Chemical Tanker",
+   "ship_type": "General Cargo",
    "vacancies": 3
   },
   {
    "rank": "Ordinary Seaman (OS)",
    "ship_type": "LPG Tanker",
-   "vacancies": 3
-  },
-  {
-   "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Not stated",
-   "vacancies": 3
-  },
-  {
-   "rank": "Wiper",
-   "ship_type": "Bulk Carrier",
-   "vacancies": 3
-  },
-  {
-   "rank": "Wiper",
-   "ship_type": "Chemical Tanker",
    "vacancies": 3
   },
   {
@@ -1232,6 +1410,31 @@
   {
    "rank": "2nd Engineer",
    "ship_type": "Dredger",
+   "vacancies": 2
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Reefer Vessel",
+   "vacancies": 2
+  },
+  {
+   "rank": "2nd Engineer",
+   "ship_type": "Research Vessel",
+   "vacancies": 2
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 2
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Crew Transfer Vessel (CTV)",
+   "vacancies": 2
+  },
+  {
+   "rank": "2nd Officer",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 2
   },
   {
@@ -1246,12 +1449,7 @@
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
-   "vacancies": 2
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "Diving Support Vessel (DSV)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
@@ -1261,12 +1459,17 @@
   },
   {
    "rank": "3rd Engineer",
+   "ship_type": "Floating Production Storage and Offloading (FPSO)",
+   "vacancies": 2
+  },
+  {
+   "rank": "3rd Engineer",
    "ship_type": "Heavy Lift Vessel",
    "vacancies": 2
   },
   {
    "rank": "3rd Engineer",
-   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
@@ -1281,12 +1484,27 @@
   },
   {
    "rank": "4th Engineer",
-   "ship_type": "Not stated",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 2
   },
   {
    "rank": "4th Engineer",
    "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 2
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "vacancies": 2
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Cruise Ship",
+   "vacancies": 2
+  },
+  {
+   "rank": "Able Seaman (AB)",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 2
   },
   {
@@ -1296,7 +1514,7 @@
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
@@ -1306,17 +1524,17 @@
   },
   {
    "rank": "Bosun",
+   "ship_type": "Cruise Ship",
+   "vacancies": 2
+  },
+  {
+   "rank": "Bosun",
+   "ship_type": "Heavy Lift Vessel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Bosun",
    "ship_type": "Jack-up Rig / Semi-Submersible",
-   "vacancies": 2
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "LNG Tanker",
-   "vacancies": 2
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "Not stated",
    "vacancies": 2
   },
   {
@@ -1325,18 +1543,18 @@
    "vacancies": 2
   },
   {
+   "rank": "Bosun",
+   "ship_type": "Research Vessel",
+   "vacancies": 2
+  },
+  {
    "rank": "Chief Cook",
    "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 2
   },
   {
    "rank": "Chief Cook",
-   "ship_type": "Not stated",
-   "vacancies": 2
-  },
-  {
-   "rank": "Chief Cook",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
@@ -1346,17 +1564,32 @@
   },
   {
    "rank": "Chief Engineer",
-   "ship_type": "Diving Support Vessel (DSV)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
    "rank": "Chief Officer",
    "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Crew Transfer Vessel (CTV)",
    "vacancies": 2
   },
   {
    "rank": "Chief Officer",
    "ship_type": "Jack-up Rig / Semi-Submersible",
+   "vacancies": 2
+  },
+  {
+   "rank": "Chief Officer",
+   "ship_type": "Research Vessel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Crane Operator",
+   "ship_type": "General Cargo",
    "vacancies": 2
   },
   {
@@ -1365,13 +1598,38 @@
    "vacancies": 2
   },
   {
-   "rank": "Fitter",
-   "ship_type": "LNG Tanker",
+   "rank": "Crane Operator",
+   "ship_type": "Offshore Support Vessel (OSV)",
    "vacancies": 2
   },
   {
-   "rank": "Fitter",
-   "ship_type": "Not stated",
+   "rank": "Crane Operator",
+   "ship_type": "Research Vessel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Deck Cadet",
+   "ship_type": "Bulk Carrier",
+   "vacancies": 2
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Diving Support Vessel (DSV)",
+   "vacancies": 2
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "vacancies": 2
+  },
+  {
+   "rank": "Electrical Officer (ETO)",
+   "ship_type": "Research Vessel",
    "vacancies": 2
   },
   {
@@ -1386,7 +1644,12 @@
   },
   {
    "rank": "Master",
-   "ship_type": "Diving Support Vessel (DSV)",
+   "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 2
+  },
+  {
+   "rank": "Master",
+   "ship_type": "Crew Transfer Vessel (CTV)",
    "vacancies": 2
   },
   {
@@ -1396,27 +1659,7 @@
   },
   {
    "rank": "Master",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 2
-  },
-  {
-   "rank": "Master",
-   "ship_type": "Not stated",
-   "vacancies": 2
-  },
-  {
-   "rank": "Master",
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
-   "vacancies": 2
-  },
-  {
-   "rank": "Master",
    "ship_type": "Research Vessel",
-   "vacancies": 2
-  },
-  {
-   "rank": "Messman",
-   "ship_type": "Chemical Tanker",
    "vacancies": 2
   },
   {
@@ -1431,7 +1674,12 @@
   },
   {
    "rank": "Motorman",
-   "ship_type": "Product Tanker",
+   "ship_type": "LPG Tanker",
+   "vacancies": 2
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "Cruise Ship",
    "vacancies": 2
   },
   {
@@ -1441,17 +1689,17 @@
   },
   {
    "rank": "Oiler",
-   "ship_type": "LNG Tanker",
+   "ship_type": "Floating Production Storage and Offloading (FPSO)",
+   "vacancies": 2
+  },
+  {
+   "rank": "Oiler",
+   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
    "vacancies": 2
   },
   {
    "rank": "Ordinary Seaman (OS)",
-   "ship_type": "General Cargo",
-   "vacancies": 2
-  },
-  {
-   "rank": "Ordinary Seaman (OS)",
-   "ship_type": "LNG Tanker",
+   "ship_type": "Cruise Ship",
    "vacancies": 2
   },
   {
@@ -1465,13 +1713,23 @@
    "vacancies": 2
   },
   {
-   "rank": "Technical Superintendent",
-   "ship_type": "Not stated",
+   "rank": "Welder",
+   "ship_type": "Offshore Support Vessel (OSV)",
    "vacancies": 2
   },
   {
    "rank": "Wiper",
-   "ship_type": "LNG Tanker",
+   "ship_type": "Cruise Ship",
+   "vacancies": 2
+  },
+  {
+   "rank": "Wiper",
+   "ship_type": "Floating Production Storage and Offloading (FPSO)",
+   "vacancies": 2
+  },
+  {
+   "rank": "Wiper",
+   "ship_type": "LPG Tanker",
    "vacancies": 2
   },
   {
@@ -1496,27 +1754,7 @@
   },
   {
    "rank": "2nd Engineer",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Engineer",
    "ship_type": "Platform Supply Vessel (PSV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "Reefer Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Engineer",
-   "ship_type": "Research Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "Accommodation Vessel / Flotel",
    "vacancies": 1
   },
   {
@@ -1531,11 +1769,6 @@
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Crew Transfer Vessel (CTV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Officer",
    "ship_type": "Dredger",
    "vacancies": 1
   },
@@ -1546,17 +1779,7 @@
   },
   {
    "rank": "2nd Officer",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "Not stated",
-   "vacancies": 1
-  },
-  {
-   "rank": "2nd Officer",
-   "ship_type": "Research Vessel",
+   "ship_type": "Reefer Vessel",
    "vacancies": 1
   },
   {
@@ -1581,22 +1804,22 @@
   },
   {
    "rank": "3rd Engineer",
-   "ship_type": "Floating Production Storage and Offloading (FPSO)",
-   "vacancies": 1
-  },
-  {
-   "rank": "3rd Engineer",
-   "ship_type": "Research Vessel",
+   "ship_type": "Platform Supply Vessel (PSV)",
    "vacancies": 1
   },
   {
    "rank": "3rd Officer",
-   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "ship_type": "Accommodation Vessel / Flotel",
    "vacancies": 1
   },
   {
    "rank": "4th Engineer",
-   "ship_type": "Heavy Lift Vessel",
+   "ship_type": "Accommodation Vessel / Flotel",
+   "vacancies": 1
+  },
+  {
+   "rank": "4th Engineer",
+   "ship_type": "Anchor Handling Tug Supply (AHTS)",
    "vacancies": 1
   },
   {
@@ -1616,42 +1839,17 @@
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Cruise Ship",
-   "vacancies": 1
-  },
-  {
-   "rank": "Able Seaman (AB)",
    "ship_type": "Dredger",
    "vacancies": 1
   },
   {
    "rank": "Able Seaman (AB)",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Able Seaman (AB)",
-   "ship_type": "Research Vessel",
+   "ship_type": "Drillship",
    "vacancies": 1
   },
   {
    "rank": "Bosun",
    "ship_type": "Accommodation Vessel / Flotel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "Cruise Ship",
-   "vacancies": 1
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "General Cargo",
-   "vacancies": 1
-  },
-  {
-   "rank": "Bosun",
-   "ship_type": "Research Vessel",
    "vacancies": 1
   },
   {
@@ -1676,11 +1874,6 @@
   },
   {
    "rank": "Chief Cook",
-   "ship_type": "Research Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Cook",
    "ship_type": "Tugboat",
    "vacancies": 1
   },
@@ -1696,17 +1889,12 @@
   },
   {
    "rank": "Chief Engineer",
-   "ship_type": "Not stated",
+   "ship_type": "Cement Carrier",
    "vacancies": 1
   },
   {
    "rank": "Chief Engineer",
    "ship_type": "Platform Supply Vessel (PSV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Engineer",
-   "ship_type": "Research Vessel",
    "vacancies": 1
   },
   {
@@ -1721,27 +1909,12 @@
   },
   {
    "rank": "Chief Officer",
-   "ship_type": "Crew Transfer Vessel (CTV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Diving Support Vessel (DSV)",
+   "ship_type": "Cement Carrier",
    "vacancies": 1
   },
   {
    "rank": "Chief Officer",
    "ship_type": "Dredger",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Not stated",
    "vacancies": 1
   },
   {
@@ -1752,11 +1925,6 @@
   {
    "rank": "Chief Officer",
    "ship_type": "Reefer Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Chief Officer",
-   "ship_type": "Research Vessel",
    "vacancies": 1
   },
   {
@@ -1781,32 +1949,12 @@
   },
   {
    "rank": "Crane Operator",
-   "ship_type": "General Cargo",
-   "vacancies": 1
-  },
-  {
-   "rank": "Crane Operator",
    "ship_type": "Heavy Lift Vessel",
    "vacancies": 1
   },
   {
-   "rank": "Crane Operator",
-   "ship_type": "Not stated",
-   "vacancies": 1
-  },
-  {
-   "rank": "Crane Operator",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Crane Operator",
-   "ship_type": "Research Vessel",
-   "vacancies": 1
-  },
-  {
    "rank": "Deck Cadet",
-   "ship_type": "Bulk Carrier",
+   "ship_type": "General Cargo",
    "vacancies": 1
   },
   {
@@ -1826,12 +1974,12 @@
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "ship_type": "Accommodation Vessel / Flotel",
+   "ship_type": "Cable Laying Vessel",
    "vacancies": 1
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "ship_type": "Cable Laying Vessel",
+   "ship_type": "Cement Carrier",
    "vacancies": 1
   },
   {
@@ -1841,32 +1989,12 @@
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "ship_type": "Diving Support Vessel (DSV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
    "ship_type": "Dredger",
    "vacancies": 1
   },
   {
    "rank": "Electrical Officer (ETO)",
-   "ship_type": "Heavy Lift Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "Research Vessel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Electrical Officer (ETO)",
-   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
+   "ship_type": "Platform Supply Vessel (PSV)",
    "vacancies": 1
   },
   {
@@ -1876,12 +2004,12 @@
   },
   {
    "rank": "Engine Cadet",
-   "ship_type": "Tugboat",
+   "ship_type": "Container Ship",
    "vacancies": 1
   },
   {
-   "rank": "Fitter",
-   "ship_type": "Cable Laying Vessel",
+   "rank": "Engine Cadet",
+   "ship_type": "Tugboat",
    "vacancies": 1
   },
   {
@@ -1902,11 +2030,6 @@
   {
    "rank": "Fitter",
    "ship_type": "Jack-up Rig / Semi-Submersible",
-   "vacancies": 1
-  },
-  {
-   "rank": "Gas Engineer",
-   "ship_type": "LNG Tanker",
    "vacancies": 1
   },
   {
@@ -1941,6 +2064,11 @@
   },
   {
    "rank": "Junior Officer",
+   "ship_type": "Offshore Support Vessel (OSV)",
+   "vacancies": 1
+  },
+  {
+   "rank": "Junior Officer",
    "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
    "vacancies": 1
   },
@@ -1951,17 +2079,12 @@
   },
   {
    "rank": "Master",
-   "ship_type": "Accommodation Vessel / Flotel",
-   "vacancies": 1
-  },
-  {
-   "rank": "Master",
    "ship_type": "Barge",
    "vacancies": 1
   },
   {
    "rank": "Master",
-   "ship_type": "Crew Transfer Vessel (CTV)",
+   "ship_type": "Cement Carrier",
    "vacancies": 1
   },
   {
@@ -1986,7 +2109,7 @@
   },
   {
    "rank": "Messman",
-   "ship_type": "Product Tanker",
+   "ship_type": "Ro-Ro (Roll-on/Roll-off)",
    "vacancies": 1
   },
   {
@@ -2001,6 +2124,11 @@
   },
   {
    "rank": "Motorman",
+   "ship_type": "Chemical Tanker",
+   "vacancies": 1
+  },
+  {
+   "rank": "Motorman",
    "ship_type": "Diving Support Vessel (DSV)",
    "vacancies": 1
   },
@@ -2011,12 +2139,12 @@
   },
   {
    "rank": "Motorman",
-   "ship_type": "LPG Tanker",
+   "ship_type": "Offshore Support Vessel (OSV)",
    "vacancies": 1
   },
   {
    "rank": "Motorman",
-   "ship_type": "Offshore Support Vessel (OSV)",
+   "ship_type": "Product Tanker",
    "vacancies": 1
   },
   {
@@ -2026,17 +2154,7 @@
   },
   {
    "rank": "Oiler",
-   "ship_type": "Cruise Ship",
-   "vacancies": 1
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "Floating Production Storage and Offloading (FPSO)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Oiler",
-   "ship_type": "PCC / PCTC (Pure Car and Truck Carrier)",
+   "ship_type": "Drillship",
    "vacancies": 1
   },
   {
@@ -2051,12 +2169,12 @@
   },
   {
    "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Cruise Ship",
+   "ship_type": "Dredger",
    "vacancies": 1
   },
   {
    "rank": "Ordinary Seaman (OS)",
-   "ship_type": "Dredger",
+   "ship_type": "Heavy Lift Vessel",
    "vacancies": 1
   },
   {
@@ -2095,6 +2213,11 @@
    "vacancies": 1
   },
   {
+   "rank": "Technical Superintendent",
+   "ship_type": "Not stated",
+   "vacancies": 1
+  },
+  {
    "rank": "Trainee",
    "ship_type": "Bulk Carrier",
    "vacancies": 1
@@ -2121,6 +2244,11 @@
   },
   {
    "rank": "Welder",
+   "ship_type": "Dredger",
+   "vacancies": 1
+  },
+  {
+   "rank": "Welder",
    "ship_type": "Jack-up Rig / Semi-Submersible",
    "vacancies": 1
   },
@@ -2130,33 +2258,8 @@
    "vacancies": 1
   },
   {
-   "rank": "Welder",
-   "ship_type": "Offshore Support Vessel (OSV)",
-   "vacancies": 1
-  },
-  {
-   "rank": "Welder",
-   "ship_type": "Product Tanker",
-   "vacancies": 1
-  },
-  {
-   "rank": "Wiper",
-   "ship_type": "Cruise Ship",
-   "vacancies": 1
-  },
-  {
-   "rank": "Wiper",
-   "ship_type": "Floating Production Storage and Offloading (FPSO)",
-   "vacancies": 1
-  },
-  {
    "rank": "Wiper",
    "ship_type": "General Cargo",
-   "vacancies": 1
-  },
-  {
-   "rank": "Wiper",
-   "ship_type": "LPG Tanker",
    "vacancies": 1
   },
   {
@@ -2171,110 +2274,131 @@
   }
  ],
  "pay": {
-  "vacancies_showing_monthly_usd": 195,
-  "vacancies_showing_other_currency": 1,
+  "vacancies_showing_monthly_usd": 265,
+  "vacancies_showing_other_currency": 3,
   "by_rank": [
    {
     "rank": "Master",
-    "vacancies": 12,
-    "low": 9000,
-    "median": 10600,
+    "vacancies": 14,
+    "low": 6500,
+    "median": 11300,
     "high": 14000
    },
    {
     "rank": "Chief Engineer",
-    "vacancies": 19,
-    "low": 8500,
-    "median": 10270,
-    "high": 14000
-   },
-   {
-    "rank": "2nd Engineer",
-    "vacancies": 18,
-    "low": 5500,
-    "median": 8250,
-    "high": 12100
+    "vacancies": 26,
+    "low": 6500,
+    "median": 10500,
+    "high": 15000
    },
    {
     "rank": "Chief Officer",
-    "vacancies": 18,
-    "low": 6000,
+    "vacancies": 20,
+    "low": 2500,
     "median": 8225,
     "high": 12100
    },
    {
+    "rank": "2nd Engineer",
+    "vacancies": 25,
+    "low": 2500,
+    "median": 8199,
+    "high": 12100
+   },
+   {
     "rank": "Electrical Officer (ETO)",
-    "vacancies": 16,
+    "vacancies": 23,
     "low": 1200,
-    "median": 5500,
-    "high": 7600
+    "median": 6000,
+    "high": 12250
    },
    {
     "rank": "2nd Officer",
-    "vacancies": 22,
+    "vacancies": 26,
     "low": 1500,
     "median": 4000,
     "high": 5400
    },
    {
     "rank": "3rd Engineer",
-    "vacancies": 17,
+    "vacancies": 26,
     "low": 1500,
     "median": 4000,
-    "high": 6200
+    "high": 8175
    },
    {
     "rank": "3rd Officer",
-    "vacancies": 9,
+    "vacancies": 18,
     "low": 1200,
-    "median": 2500,
-    "high": 3800
+    "median": 3000,
+    "high": 4350
    },
    {
     "rank": "4th Engineer",
-    "vacancies": 16,
+    "vacancies": 21,
     "low": 1200,
-    "median": 2250,
+    "median": 3000,
     "high": 4700
    },
    {
     "rank": "Fitter",
-    "vacancies": 4,
+    "vacancies": 5,
     "low": 800,
     "median": 2000,
     "high": 2800
    },
    {
     "rank": "Bosun",
-    "vacancies": 6,
+    "vacancies": 8,
     "low": 1300,
     "median": 1750,
     "high": 2000
    },
    {
+    "rank": "Pumpman",
+    "vacancies": 4,
+    "low": 1200,
+    "median": 1600,
+    "high": 2000
+   },
+   {
     "rank": "Messman",
-    "vacancies": 3,
+    "vacancies": 5,
     "low": 800,
     "median": 1500,
     "high": 1650
    },
    {
+    "rank": "Able Seaman (AB)",
+    "vacancies": 15,
+    "low": 900,
+    "median": 1400,
+    "high": 4300
+   },
+   {
     "rank": "Oiler",
-    "vacancies": 10,
+    "vacancies": 11,
     "low": 1000,
     "median": 1400,
     "high": 1900
    },
    {
-    "rank": "Able Seaman (AB)",
-    "vacancies": 10,
-    "low": 1000,
-    "median": 1350,
-    "high": 4300
+    "rank": "Ordinary Seaman (OS)",
+    "vacancies": 3,
+    "low": 1100,
+    "median": 1220,
+    "high": 1900
+   },
+   {
+    "rank": "Wiper",
+    "vacancies": 3,
+    "low": 900,
+    "median": 1220,
+    "high": 1250
    },
    {
     "rank": "Chief Cook",
-    "vacancies": 5,
+    "vacancies": 6,
     "low": 1000,
     "median": 1100,
     "high": 2500
@@ -2283,14 +2407,12 @@
   "ranks_with_fewer_than_3": [
    "Deck Cadet",
    "Engine Cadet",
-   "Junior Engineer",
-   "Ordinary Seaman (OS)",
-   "Pumpman",
-   "Wiper"
+   "Gas Engineer",
+   "Junior Engineer"
   ]
  },
  "contract_months": {
-  "vacancies_stating_length": 159,
+  "vacancies_stating_length": 193,
   "median": 4,
   "by_length": [
    {
@@ -2299,19 +2421,19 @@
    },
    {
     "months": 2,
-    "vacancies": 7
+    "vacancies": 8
    },
    {
     "months": 3,
-    "vacancies": 41
+    "vacancies": 49
    },
    {
     "months": 4,
-    "vacancies": 65
+    "vacancies": 86
    },
    {
     "months": 5,
-    "vacancies": 10
+    "vacancies": 14
    },
    {
     "months": 6,
@@ -2324,11 +2446,11 @@
   ]
  },
  "posted": {
-  "earliest": "2026-11-07",
-  "latest": "2026-12-21",
-  "last_7_days": 357,
-  "last_14_days": 750,
-  "last_30_days": 1719
+  "earliest": "2026-11-17",
+  "latest": "2026-12-28",
+  "last_7_days": 395,
+  "last_14_days": 1000,
+  "last_30_days": 2029
  },
  "source": "https://card.oceanlinkai.com/seafarer-jobs-report/",
  "note": "Counts of vacancies open on the Ocean Link job board. Reuse with credit to Ocean Link and a link to the source page."
