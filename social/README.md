@@ -76,3 +76,7 @@ Metricool copies the media at creation (response shows static.metricool.com URLs
 1. Load `getAnalyticsAvailableMetrics` / `getAnalyticsDataByMetrics` and pull the last 7 days for Instagram, Facebook, TikTok, LinkedIn and YouTube.
 2. Rank posts by saves + shares/sends per reach (Instagram/TikTok), average watch time (videos), comments and impressions (LinkedIn).
 3. Add a dated "Learnings" entry to `content/plan.md`: top 2 and bottom 2 posts with the likely reason (hook style, topic, format), and move similar backlog items up or down. After 30 days of data, adjust slot times to the account's own best hours.
+
+## Weekly pay reel by ship type and rank (`pay_ladder.py`, 28 Dec 2026)
+
+`pick` counts the pay per rank and chooses the ship type whose turn it is, `footage` fetches the shots, `build` makes the Kokoro voice, the video (`reel.py` with the `ladder` style of `hook.html`), the mix and all checks, and swaps a shot that lags or shakes for a spare one. Read its docstring for the commands and the rules.

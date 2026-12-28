@@ -1,0 +1,19 @@
+{
+ "_about": "Shots for social/pay_ladder.py. shot = [clip, start s, longest use s, speed, x (0 left, 1 right), gamma]. Every part is checked STEADY and SMOOTH, bright, without people, readable names or logos. Free Pexels clips are fetched from videos.pexels.com, drive: clips are Marko's own (Raw Ship Footage folder, connector limit 10 MB). Sea, wake and bow shots go with any ship type; a ship or deck shot only with its own type (sea at x 0.52 has a container ship on the horizon, at x 0.05 only water). spare = replacements when a shot fails a check. Not usable: 2943126 and 6857819 (company and ship name readable), 10904397 (too busy under text), 10234812 (borderline shake), the tanker deck after 5 s (so still that it counts as lag).",
+ "clips": {
+  "bow": "https://videos.pexels.com/video-files/16359654/16359654-hd_1080_1920_30fps.mp4",
+  "wake": "https://videos.pexels.com/video-files/11707486/11707486-uhd_2160_3840_30fps.mp4",
+  "sea": "https://videos.pexels.com/video-files/8398549/8398549-uhd_2560_1440_30fps.mp4",
+  "bulker": "https://videos.pexels.com/video-files/1474411/1474411-uhd_4096_2160_24fps.mp4",
+  "tankerdeck": "https://videos.pexels.com/video-files/9654558/9654558-uhd_3840_2160_24fps.mp4",
+  "lngbow": "drive:1YS515QRHFQI6N_R4ecUqGzjoWG7Vtzu7"
+ },
+ "spare": [["wake", 0.4, 6, 1, 0.5, 1.08], ["sea", 16, 9, 1, 0.05, 1.05], ["sea", 5, 9, 1, 0.05, 1.05]],
+ "sets": {
+  "bulk": {"hook": ["bow", 12, 5, 1, 0.5, 1.12], "steps": [["sea", 5, 9, 1, 0.05, 1.05], ["bulker", 0.2, 8, 1, 0.75, 1.5], ["bow", 0.5, 8, 1, 0.5, 1.12]], "final": ["wake", 0.4, 6, 1, 0.5, 1.08], "end": ["bow", 18, 5, 1, 0.5, 1.15]},
+  "neutral": {"hook": ["wake", 0.4, 6, 1, 0.5, 1.08], "steps": [["bow", 0.5, 8, 1, 0.5, 1.12], ["sea", 5, 9, 1, 0.05, 1.05], ["bow", 6, 8, 1, 0.5, 1.12]], "final": ["wake", 5.8, 5.6, 1, 0.5, 1.08], "end": ["bow", 18, 5, 1, 0.5, 1.15]},
+  "container": {"hook": ["sea", 14, 6, 1, 0.52, 1.05], "steps": [["wake", 0.4, 6, 1, 0.5, 1.08], ["sea", 22, 7, 1, 0.52, 1.05], ["bow", 0.5, 8, 1, 0.5, 1.12]], "final": ["wake", 5.8, 5.6, 1, 0.5, 1.08], "end": ["sea", 30, 6, 1, 0.52, 1.05]},
+  "tanker": {"hook": ["tankerdeck", 0.2, 5, 1, 0.545, 1.12], "steps": [["wake", 0.4, 6, 1, 0.5, 1.08], ["bow", 0.5, 8, 1, 0.5, 1.12], ["wake", 5.8, 5.6, 1, 0.5, 1.08]], "final": ["sea", 5, 9, 1, 0.05, 1.05], "end": ["bow", 18, 5, 1, 0.5, 1.15]},
+  "gas": {"hook": ["lngbow", 0.05, 2.9, 0.4, 0.5, 1.0], "steps": [["sea", 5, 9, 1, 0.05, 1.05], ["bow", 0.5, 8, 1, 0.5, 1.12], ["wake", 5.8, 5.6, 1, 0.5, 1.08]], "final": ["wake", 0.4, 6, 1, 0.5, 1.08], "end": ["lngbow", 0.05, 2.9, 0.4, 0.5, 1.0]}
+ }
+}

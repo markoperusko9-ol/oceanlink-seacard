@@ -2,7 +2,8 @@
 <html><head><meta charset="utf-8">
 <!-- Big caption hook template (ocean-link-reel-hooks, 9 Nov 2026). Used by reel.py when a spec sets "template": "hook.html".
      Styles: hook (frame-0 block, key lines huge and amber), pin (question pinned at the top until the reveal),
-     cap (3-5 word captions in the lower band), num (count-up or word reveal with label), plus the logo end card. -->
+     cap (3-5 word captions in the lower band), num (count-up or word reveal with label), ladder (pay by rank: every rank on screen
+     with a "?" and revealed from the bottom up, the current one big above it; social/pay_ladder.py), plus the logo end card. -->
 <style>
   :root{--ink:#050609;--w:#FFFFFF;--amb:#F5A524;--acc:#00E5FF;--t2:#C9CED6}
   *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -12,6 +13,12 @@
   .t{font-weight:600;letter-spacing:-0.03em;line-height:1.04;color:var(--w);white-space:nowrap;paint-order:stroke fill;
      -webkit-text-stroke:14px rgba(5,6,9,.8);font-variant-numeric:tabular-nums}
   .a{color:var(--amb)}
+  .row{position:absolute;left:90px;width:840px;display:flex;justify-content:space-between;align-items:center;padding:0 30px;
+       background:rgba(5,6,9,.66);border-bottom:1px solid rgba(255,255,255,.10);font-weight:600;letter-spacing:-0.02em;color:var(--w);
+       font-variant-numeric:tabular-nums;white-space:nowrap}
+  .row.q{color:#AEB5C0} .row.now{background:rgba(5,6,9,.88);color:var(--amb)}
+  .row.top{border-radius:10px 10px 0 0} .row.bot{border-radius:0 0 10px 10px;border-bottom:0}
+  .stamp{position:absolute;left:90px;width:840px;text-align:center;font-weight:500;font-size:33px;color:#fff;background:rgba(5,6,9,.66);border-radius:10px;padding:12px 0;white-space:nowrap}
   #end{position:absolute;inset:0;display:none}
   #endin{position:absolute;left:120px;right:192px;top:500px;display:flex;flex-direction:column;align-items:flex-start}
   .wm{font-size:64px;font-weight:600;letter-spacing:-0.025em;margin-top:34px;color:#F2F4F7}
@@ -58,6 +65,22 @@ function drawAt(t){
           +String(c.text).split(' / ').map(l=>tline(l,c.size||76,false)).join('')+`</div>`;
       sig.push('cp'+c.text+(lt<0.2?Math.round(lt*30):'H')); continue;
     }
+    if(c.style==='ladder'){          // rows bottom (first revealed) to top; row.at = reveal time in seconds
+      const n=c.rows.length, h=c.h||64, y1=c.y||1340; let cur=-1;
+      c.rows.forEach((r,i)=>{if(t>=r.at) cur=i;});
+      c.rows.forEach((r,i)=>{
+        const open=t>=r.at, p=open?eo((t-r.at)/0.2):0;
+        html+=`<div class="row ld ${open?'':'q'} ${i===cur?'now':''} ${i===n-1?'top':''} ${i===0?'bot':''}" style="top:${y1-(i+1)*h}px;height:${h}px;font-size:${c.size||41}px">`
+            +`<span>${esc(r.rank)}</span><span style="opacity:${open?0.25+0.75*p:1}">${open?esc(r.pay):'?'}</span></div>`;
+      });
+      if(c.stamp) html+=`<div class="stamp ld" style="top:${y1+14}px">${esc(c.stamp)}</div>`;
+      if(cur>=0){const r=c.rows[cur], l=t-r.at;
+        html+=`<div class="blk bg" style="top:${c.by||408}px"><div style="opacity:${clamp(l/0.06,0,1)};transform:scale(${0.86+0.14*eob(l/0.2)})">`
+            +tline(r.rank,r.rank.length>14?92:104,false)+tline(r.pay,150,true,'margin-top:6px')+tline(c.unit||'a month',54,false,'margin-top:10px')+`</div></div>`;
+        sig.push('ld'+cur+(l<0.3?Math.round(l*30):'H'));
+      } else sig.push('ld-');
+      continue;
+    }
     if(c.style==='num'){             // answer reveal: count-up number or a single word, with a label under it
       let val=c.word;
       if(val==null){const d=c.dur||1.1, v=(c.v0||0)+((c.v1||0)-(c.v0||0))*eo(lt/d); val=Math.round(v).toLocaleString('en-US');}
@@ -86,16 +109,16 @@ function drawAt(t){
 }
 // settled-state fit check against the hook skill's bands (phone UI covers the top 220 px and bottom 420 px)
 function check(){
-  const bad=[], band={hk:[360,1010],pn:[220,372],cp:[1140,1410],nm:[380,1130]};
+  const bad=[], band={hk:[360,1010],pn:[220,372],cp:[1140,1410],nm:[380,1130],ld:[760,1430],bg:[380,780]};
   for(const c of CAPS){
-    const t=Math.min(c.t0+0.6,c.t1-0.01); drawAt(t);
+    for(const t of c.style==='ladder'?c.rows.map(r=>r.at+0.4):[Math.min(c.t0+0.6,c.t1-0.01)]){ drawAt(t);
     for(const k of Object.keys(band)){
       for(const b of document.querySelectorAll('#root .'+k)){
         const r=b.getBoundingClientRect();
         if(r.top<band[k][0]||r.bottom>band[k][1]) bad.push(k+' y '+Math.round(r.top)+'-'+Math.round(r.bottom)+' @'+t.toFixed(1)+'s');
         for(const el of b.querySelectorAll('.t')){const q=el.getBoundingClientRect(); if(q.left<86||q.right>934) bad.push(k+' x '+Math.round(q.left)+'-'+Math.round(q.right)+' "'+el.textContent+'"');}
       }
-    }
+    }}
   }
   if(END){ drawAt(END.t0+1.2); const r=document.getElementById('endin').getBoundingClientRect(); if(r.bottom>1500) bad.push('end card bottom '+Math.round(r.bottom)); }
   return [...new Set(bad)];
