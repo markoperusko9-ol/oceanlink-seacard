@@ -7,6 +7,21 @@
   if (!/[?&]embed=1/.test(location.search)) return;
   document.documentElement.classList.add('embed');
   try { if (window.self !== window.top) document.documentElement.classList.add('framed'); } catch (e) { document.documentElement.classList.add('framed'); } // opened directly, the page keeps its own margins
+  var GUIDE = location.pathname.indexOf('/guides/') === 0;
+  if (GUIDE) { // on phones: the app gives the side space, so nothing in a guide may reach past the edge of the frame
+    var fit = document.createElement('style');
+    fit.textContent = '@media(max-width:600px){.embed.framed figure{margin-left:0;margin-right:0}.embed.framed .wrap{overflow-wrap:break-word}.embed.framed .ol-tight th,.embed.framed .ol-tight td{font-size:13px;padding-left:4px;padding-right:4px}.embed.framed .ol-slide{display:block;overflow-x:auto}}';
+    document.head.appendChild(fit);
+  }
+  function fitTables() { // a table that is wider than the screen gets smaller type, and if that is not enough (phones 320 px wide) it slides inside its own box; all other tables stay as they are
+    if (GUIDE) document.querySelectorAll('.wrap>table').forEach(function (t) {
+      function wide() { return t.getBoundingClientRect().width > t.parentNode.clientWidth + 0.5; }
+      t.classList.remove('ol-tight');
+      t.classList.remove('ol-slide');
+      if (wide()) t.classList.add('ol-tight');
+      if (wide()) t.classList.add('ol-slide');
+    });
+  }
   var KEY_Y = 'olY:' + location.pathname, KEY_BACK = 'olBack';
   function store(k, v) { try { if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
   function read(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
@@ -54,11 +69,13 @@
       else if (h.charAt(0) !== '#') { a.target = '_blank'; a.rel = 'noopener'; }
     });
     addBack();
+    fitTables();
     var y = read(KEY_Y);
-    if (cameBack() && y !== null) tell({ y: +y }); // the app scrolls back to the link the reader opened
+    if (cameBack() && y !== null) { tell({ nav: 1 }); tell({ y: +y }); } // nav first: after an exam the app fixes its Learn row again; then it scrolls back to the link the reader opened
     else tell({ nav: 1 });
     if (window.ResizeObserver) new ResizeObserver(function () { tell(); }).observe(document.body);
   });
-  window.addEventListener('load', function () { tell(); });
+  window.addEventListener('load', function () { fitTables(); tell(); });
+  window.addEventListener('resize', fitTables);
   document.addEventListener('touchstart', function (e) { if (e.touches.length > 1) store('olx:free', '1'); }, { passive: true }); // two fingers: the reader zooms, so a question of an exam opened later must follow the finger (exams)
 })();
