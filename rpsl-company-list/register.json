@@ -1,5 +1,5 @@
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "active": [
 {
 "name": "SEAPORT SHIPPING PVT. LTD.",
@@ -16,14 +16,6 @@
 "until": "2028-08-16",
 "area": "kerala",
 "city": "Kavaratti"
-},
-{
-"name": "NAUTILUS SHIPPING INDIA PVT LTD.",
-"no": "CHN-012",
-"issued": "2021-12-29",
-"until": "2026-12-29",
-"area": "chennai",
-"city": "Chennai"
 },
 {
 "name": "LIBRAA OFFSHORE PRIVATE LTD.",
@@ -4424,6 +4416,14 @@
 "no": "CHN-009",
 "issued": null,
 "until": "2018-03-01",
+"area": "chennai",
+"city": "Chennai"
+},
+{
+"name": "NAUTILUS SHIPPING INDIA PVT LTD.",
+"no": "CHN-012",
+"issued": "2021-12-29",
+"until": "2026-12-29",
 "area": "chennai",
 "city": "Chennai"
 },

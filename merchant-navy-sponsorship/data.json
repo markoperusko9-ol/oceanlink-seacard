@@ -1,11 +1,11 @@
 {
- "date": "2026-12-28",
- "read": "2026-12-28",
- "read_text": "28 December 2026",
+ "date": "2026-12-29",
+ "read": "2026-12-29",
+ "read_text": "29 December 2026",
  "year": "2027",
  "url": "https://card.oceanlinkai.com/merchant-navy-sponsorship/",
- "cadet_vacancies": 6,
- "vacancies": 1827,
+ "cadet_vacancies": 7,
+ "vacancies": 2071,
  "courses": [
   {
    "course": "DNS",
@@ -105,6 +105,17 @@
    "state": "closed",
    "changed": false,
    "url": "https://www.geinstitute.com/important-notice/news-announcements"
+  },
+  {
+   "course": "DNS",
+   "company": "Anglo-Eastern",
+   "where": "Anglo-Eastern Maritime Academy, Karjat",
+   "starts": "18 Jan 2027",
+   "by": "30 Nov 2026",
+   "seats": "120",
+   "state": "closed",
+   "changed": false,
+   "url": "https://www.aema.edu.in/admissions-dns/"
   },
   {
    "course": "DNS",
