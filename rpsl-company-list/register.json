@@ -1,5 +1,5 @@
 {
-"date": "2026-12-29",
+"date": "2026-12-30",
 "active": [
 {
 "name": "SEAPORT SHIPPING PVT. LTD.",
@@ -1165,7 +1165,7 @@
 "name": "BRIDGEVIEW MARITIME PVT.LTD.",
 "no": "MUM-218",
 "issued": "2021-12-30",
-"until": "2026-12-30",
+"until": "2031-12-29",
 "area": "belapur",
 "city": "CBD Belapur"
 },
@@ -4964,6 +4964,14 @@
 "city": "Mumbai"
 },
 {
+"name": "LALKAR MARINE PRIVATE LIMITED",
+"no": "MUM-036",
+"issued": "2021-12-30",
+"until": "2026-12-30",
+"area": "mumbai",
+"city": "Andheri"
+},
+{
 "name": "KILLICK MARINE SERVICES PRIVATE LTD., MUMBAI",
 "no": "MUM-039",
 "issued": "2006-10-18",
@@ -7604,14 +7612,6 @@
 "until": "2029-07-16",
 "area": "other",
 "city": "Bhubaneswar"
-},
-{
-"name": "LALKAR MARINE PRIVATE LIMITED",
-"no": "MUM-036",
-"issued": "2021-12-30",
-"until": "2026-12-30",
-"area": "mumbai",
-"city": "Andheri"
 },
 {
 "name": "R.R.SAMUDRIKA MARINE & INFRASTRUCTURE PVT.LTD.",
