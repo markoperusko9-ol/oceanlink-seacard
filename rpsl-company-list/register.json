@@ -1,5 +1,5 @@
 {
-"date": "2026-12-30",
+"date": "2026-12-31",
 "active": [
 {
 "name": "SEAPORT SHIPPING PVT. LTD.",
@@ -1864,6 +1864,14 @@
 "until": "2027-01-27",
 "area": "belapur",
 "city": "CBD Belapur"
+},
+{
+"name": "SWAR INDIA SHIPPING SERVICES PRIVATE LIMITED.",
+"no": "MUM-411",
+"issued": "2024-01-10",
+"until": "2029-01-10",
+"area": "thane",
+"city": "Mira Road"
 },
 {
 "name": "NESSA SHIP MANAGEMENT PRIVATE LIMITED.",
@@ -7652,14 +7660,6 @@
 "until": "2027-02-11",
 "area": "mumbai",
 "city": "Mumbai"
-},
-{
-"name": "SWAR INDIA SHIPPING SERVICES PRIVATE LIMITED.",
-"no": "MUM-411",
-"issued": "2024-01-10",
-"until": "2029-01-10",
-"area": "thane",
-"city": "Mira Road"
 },
 {
 "name": "TRISHIKA MARINE PRIVATE LIMITED",
