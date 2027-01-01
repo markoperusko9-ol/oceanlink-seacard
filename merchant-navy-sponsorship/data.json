@@ -1,11 +1,11 @@
 {
- "date": "2026-12-31",
- "read": "2026-12-31",
- "read_text": "31 December 2026",
+ "date": "2027-01-01",
+ "read": "2027-01-01",
+ "read_text": "1 January 2027",
  "year": "2027",
  "url": "https://card.oceanlinkai.com/merchant-navy-sponsorship/",
- "cadet_vacancies": 6,
- "vacancies": 2096,
+ "cadet_vacancies": 5,
+ "vacancies": 2013,
  "courses": [
   {
    "course": "DNS",
