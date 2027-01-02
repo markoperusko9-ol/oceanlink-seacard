@@ -1,11 +1,11 @@
 {
- "date": "2027-01-01",
- "read": "2027-01-01",
- "read_text": "1 January 2027",
+ "date": "2027-01-02",
+ "read": "2027-01-02",
+ "read_text": "2 January 2027",
  "year": "2027",
  "url": "https://card.oceanlinkai.com/merchant-navy-sponsorship/",
  "cadet_vacancies": 5,
- "vacancies": 2013,
+ "vacancies": 1963,
  "courses": [
   {
    "course": "DNS",
@@ -149,17 +149,6 @@
    "state": "closed",
    "changed": false,
    "url": "https://www.geinstitute.com/important-notice/news-announcements"
-  },
-  {
-   "course": "GME",
-   "company": "Anglo-Eastern",
-   "where": "Anglo-Eastern Maritime Academy, Karjat",
-   "starts": "1 Jan 2027",
-   "by": "30 Oct 2026",
-   "seats": "40",
-   "state": "closed",
-   "changed": false,
-   "url": "https://www.aema.edu.in/admissions-gme/"
   },
   {
    "course": "GP rating",
